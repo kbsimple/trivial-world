@@ -447,6 +447,25 @@
       "downloadUrl": "https://trivial-world.netlify.app/packs/who-said-it-life-wisdom-597a6b21.json",
       "checksum": "7422de7727be8e4224531d398c051c78f2ee893ac53779b294c89eb7e575dbd6",
       "size": 76640
+    },
+    {
+      "id": "0a79c5cf-37c1-418d-be0b-4c75ba2ba16e",
+      "name": "Life Skills for Teen Guys",
+      "description": "Practical know-how for teen guys, from navigation, safety, and money to online smarts, style, health, fitness, and sportsmanship.",
+      "author": "Trivial World Team",
+      "version": "1.0.0",
+      "totalQuestions": 90,
+      "categoryCounts": {
+        "blue": 15,
+        "pink": 15,
+        "yellow": 15,
+        "purple": 15,
+        "green": 15,
+        "orange": 15
+      },
+      "downloadUrl": "https://trivial-world.netlify.app/packs/life-skills-for-teen-guys-0a79c5cf.json",
+      "checksum": "398d92206990d2f2f0cab73ce6ef00b2ca947a3ddf4eac234cef317e29a44a5c",
+      "size": 22919
     }
   ]
 }

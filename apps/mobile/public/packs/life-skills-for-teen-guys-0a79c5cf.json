@@ -1,0 +1,656 @@
+{
+  "metadata": {
+    "id": "0a79c5cf-37c1-418d-be0b-4c75ba2ba16e",
+    "name": "Life Skills for Teen Guys",
+    "description": "Practical know-how for teen guys, from navigation, safety, and money to online smarts, style, health, fitness, and sportsmanship.",
+    "version": "1.0.0",
+    "author": "Trivial World Team",
+    "createdAt": "2026-12-25T11:08:50.132Z",
+    "updatedAt": "2026-12-25T11:08:50.132Z",
+    "categoryCounts": {
+      "blue": 15,
+      "pink": 15,
+      "yellow": 15,
+      "purple": 15,
+      "green": 15,
+      "orange": 15
+    },
+    "totalQuestions": 90,
+    "checksum": "398d92206990d2f2f0cab73ce6ef00b2ca947a3ddf4eac234cef317e29a44a5c",
+    "schemaVersion": "1.0.0",
+    "contentEncoding": "identity",
+    "size": 22919
+  },
+  "questions": [
+    {
+      "id": "blue-001",
+      "category": "blue",
+      "difficulty": "easy",
+      "questionText": "What three-digit number do you call in the United States for police, fire, or medical emergencies?",
+      "answerText": "911"
+    },
+    {
+      "id": "blue-002",
+      "category": "blue",
+      "difficulty": "easy",
+      "questionText": "Which direction does the Sun rise from each morning?",
+      "answerText": "East"
+    },
+    {
+      "id": "blue-003",
+      "category": "blue",
+      "difficulty": "easy",
+      "questionText": "What tool uses a magnetic needle to point toward magnetic north?",
+      "answerText": "Compass"
+    },
+    {
+      "id": "blue-004",
+      "category": "blue",
+      "difficulty": "medium",
+      "questionText": "If you get lost while hiking, what is the safest thing to do instead of wandering farther?",
+      "answerText": "Stay put"
+    },
+    {
+      "id": "blue-005",
+      "category": "blue",
+      "difficulty": "medium",
+      "questionText": "A weather watch means severe weather is possible. What does a weather warning mean?",
+      "answerText": "Severe weather is happening or about to happen"
+    },
+    {
+      "id": "blue-006",
+      "category": "blue",
+      "difficulty": "medium",
+      "questionText": "Roughly how many seconds between a lightning flash and the thunder equal one mile of distance?",
+      "answerText": "5 seconds"
+    },
+    {
+      "id": "blue-007",
+      "category": "blue",
+      "difficulty": "medium",
+      "questionText": "What scale rates hurricanes from Category 1 to Category 5?",
+      "answerText": "Saffir-Simpson scale"
+    },
+    {
+      "id": "blue-008",
+      "category": "blue",
+      "difficulty": "medium",
+      "questionText": "At a crosswalk in the United States, which direction should you look first before stepping off the curb?",
+      "answerText": "Left"
+    },
+    {
+      "id": "blue-009",
+      "category": "blue",
+      "difficulty": "hard",
+      "questionText": "What is the name for the angle difference between magnetic north and true north?",
+      "answerText": "Magnetic declination"
+    },
+    {
+      "id": "blue-010",
+      "category": "blue",
+      "difficulty": "hard",
+      "questionText": "On a topographic map, what do contour lines that are close together tell you about the terrain?",
+      "answerText": "A steep slope"
+    },
+    {
+      "id": "pink-001",
+      "category": "pink",
+      "difficulty": "easy",
+      "questionText": "What is the trail of posts, photos, likes, and comments you leave online called?",
+      "answerText": "Digital footprint"
+    },
+    {
+      "id": "pink-002",
+      "category": "pink",
+      "difficulty": "easy",
+      "questionText": "What two words should you say when someone holds a door or hands you something?",
+      "answerText": "Thank you"
+    },
+    {
+      "id": "pink-003",
+      "category": "pink",
+      "difficulty": "easy",
+      "questionText": "What secret should you never send to someone who messages you claiming to be \"support\" for an app or game?",
+      "answerText": "Your password"
+    },
+    {
+      "id": "pink-004",
+      "category": "pink",
+      "difficulty": "medium",
+      "questionText": "What is the name for a scam email, text, or DM that uses a fake link to steal your login?",
+      "answerText": "Phishing"
+    },
+    {
+      "id": "pink-005",
+      "category": "pink",
+      "difficulty": "medium",
+      "questionText": "Before posting a photo or video of a friend online, what should you get from them?",
+      "answerText": "Their permission"
+    },
+    {
+      "id": "pink-006",
+      "category": "pink",
+      "difficulty": "medium",
+      "questionText": "What is it called when you send your reply to everyone on an email thread instead of just the sender?",
+      "answerText": "Reply all"
+    },
+    {
+      "id": "pink-007",
+      "category": "pink",
+      "difficulty": "medium",
+      "questionText": "What account setting lets only approved followers see your posts?",
+      "answerText": "Private account"
+    },
+    {
+      "id": "pink-008",
+      "category": "pink",
+      "difficulty": "medium",
+      "questionText": "If an online stranger pressures you to meet in person, who should you tell first?",
+      "answerText": "A trusted adult"
+    },
+    {
+      "id": "pink-009",
+      "category": "pink",
+      "difficulty": "hard",
+      "questionText": "What is the term for publishing someone's private address, phone number, or other personal details online to harass them?",
+      "answerText": "Doxxing"
+    },
+    {
+      "id": "pink-010",
+      "category": "pink",
+      "difficulty": "hard",
+      "questionText": "In an email, what does the abbreviation BCC stand for?",
+      "answerText": "Blind carbon copy"
+    },
+    {
+      "id": "yellow-001",
+      "category": "yellow",
+      "difficulty": "easy",
+      "questionText": "What is a written plan for how you will earn, spend, and save money called?",
+      "answerText": "Budget"
+    },
+    {
+      "id": "yellow-002",
+      "category": "yellow",
+      "difficulty": "easy",
+      "questionText": "At what age can a U.S. citizen vote in federal elections?",
+      "answerText": "18"
+    },
+    {
+      "id": "yellow-003",
+      "category": "yellow",
+      "difficulty": "easy",
+      "questionText": "What is money you set aside and don't spend right away called?",
+      "answerText": "Savings"
+    },
+    {
+      "id": "yellow-004",
+      "category": "yellow",
+      "difficulty": "medium",
+      "questionText": "What is interest earned on both your original money and on the interest already added called?",
+      "answerText": "Compound interest"
+    },
+    {
+      "id": "yellow-005",
+      "category": "yellow",
+      "difficulty": "medium",
+      "questionText": "What three-digit number do lenders use to estimate how reliably you repay borrowed money?",
+      "answerText": "Credit score"
+    },
+    {
+      "id": "yellow-006",
+      "category": "yellow",
+      "difficulty": "medium",
+      "questionText": "Most male U.S. citizens and residents must register with what system within 30 days of turning 18?",
+      "answerText": "Selective Service"
+    },
+    {
+      "id": "yellow-007",
+      "category": "yellow",
+      "difficulty": "medium",
+      "questionText": "Besides federal income tax, what two programs are funded by the FICA taxes taken from most paychecks?",
+      "answerText": "Social Security and Medicare"
+    },
+    {
+      "id": "yellow-008",
+      "category": "yellow",
+      "difficulty": "medium",
+      "questionText": "The myth says cracking your knuckles causes arthritis. What actually makes the popping sound?",
+      "answerText": "Gas bubbles in the joint fluid"
+    },
+    {
+      "id": "yellow-009",
+      "category": "yellow",
+      "difficulty": "hard",
+      "questionText": "The \"rule of 72\" gives a quick estimate of how long it takes for what to happen to money growing at a fixed yearly interest rate?",
+      "answerText": "To double"
+    },
+    {
+      "id": "yellow-010",
+      "category": "yellow",
+      "difficulty": "hard",
+      "questionText": "On a credit card or loan, what does APR stand for?",
+      "answerText": "Annual percentage rate"
+    },
+    {
+      "id": "purple-001",
+      "category": "purple",
+      "difficulty": "easy",
+      "questionText": "What is looking directly at the person you're talking to called?",
+      "answerText": "Eye contact"
+    },
+    {
+      "id": "purple-002",
+      "category": "purple",
+      "difficulty": "easy",
+      "questionText": "On a clothing care label, what does a washtub symbol refer to?",
+      "answerText": "Washing"
+    },
+    {
+      "id": "purple-003",
+      "category": "purple",
+      "difficulty": "easy",
+      "questionText": "What do you call standing upright with your shoulders back instead of slouching?",
+      "answerText": "Good posture"
+    },
+    {
+      "id": "purple-004",
+      "category": "purple",
+      "difficulty": "medium",
+      "questionText": "What does a triangle symbol on a clothing care label mean?",
+      "answerText": "Bleaching"
+    },
+    {
+      "id": "purple-005",
+      "category": "purple",
+      "difficulty": "medium",
+      "questionText": "Why should brand-new dark jeans often be washed separately the first few times?",
+      "answerText": "The dye can bleed"
+    },
+    {
+      "id": "purple-006",
+      "category": "purple",
+      "difficulty": "medium",
+      "questionText": "What small electric grooming tool shortens facial hair without shaving it down to the skin?",
+      "answerText": "Trimmer"
+    },
+    {
+      "id": "purple-007",
+      "category": "purple",
+      "difficulty": "medium",
+      "questionText": "What is the practice of altering photos in ads and on social media so people look different from real life?",
+      "answerText": "Retouching"
+    },
+    {
+      "id": "purple-008",
+      "category": "purple",
+      "difficulty": "medium",
+      "questionText": "When you meet someone new, what brief hand gesture is the standard polite greeting?",
+      "answerText": "Handshake"
+    },
+    {
+      "id": "purple-009",
+      "category": "purple",
+      "difficulty": "hard",
+      "questionText": "On a care label, a square means drying. What does a circle inside that square mean?",
+      "answerText": "Tumble dry"
+    },
+    {
+      "id": "purple-010",
+      "category": "purple",
+      "difficulty": "hard",
+      "questionText": "What camera angle, shot from below and looking up, tends to make a person appear more powerful?",
+      "answerText": "Low angle"
+    },
+    {
+      "id": "green-001",
+      "category": "green",
+      "difficulty": "easy",
+      "questionText": "About how many hours of sleep a night do most teenagers need?",
+      "answerText": "8 to 10 hours"
+    },
+    {
+      "id": "green-002",
+      "category": "green",
+      "difficulty": "easy",
+      "questionText": "What hand tool is used to tighten or loosen nuts and bolts?",
+      "answerText": "Wrench"
+    },
+    {
+      "id": "green-003",
+      "category": "green",
+      "difficulty": "easy",
+      "questionText": "For about how many seconds does the CDC recommend scrubbing your hands with soap?",
+      "answerText": "20 seconds"
+    },
+    {
+      "id": "green-004",
+      "category": "green",
+      "difficulty": "medium",
+      "questionText": "What mineral is added to most toothpaste to help prevent cavities?",
+      "answerText": "Fluoride"
+    },
+    {
+      "id": "green-005",
+      "category": "green",
+      "difficulty": "medium",
+      "questionText": "What security step asks for a second proof of identity, like a code on your phone, in addition to your password?",
+      "answerText": "Two-factor authentication"
+    },
+    {
+      "id": "green-006",
+      "category": "green",
+      "difficulty": "medium",
+      "questionText": "What part of a bicycle carries power from the pedals to the rear wheel?",
+      "answerText": "Chain"
+    },
+    {
+      "id": "green-007",
+      "category": "green",
+      "difficulty": "medium",
+      "questionText": "What vitamin does your skin make when it's exposed to sunlight?",
+      "answerText": "Vitamin D"
+    },
+    {
+      "id": "green-008",
+      "category": "green",
+      "difficulty": "medium",
+      "questionText": "What phrase warns that two things happening together doesn't prove one caused the other?",
+      "answerText": "Correlation is not causation"
+    },
+    {
+      "id": "green-009",
+      "category": "green",
+      "difficulty": "hard",
+      "questionText": "What is the main job of motor oil inside a car engine?",
+      "answerText": "Lubricate moving parts"
+    },
+    {
+      "id": "green-010",
+      "category": "green",
+      "difficulty": "hard",
+      "questionText": "What kind of attack tries huge numbers of password guesses very quickly until one works?",
+      "answerText": "Brute-force attack"
+    },
+    {
+      "id": "orange-001",
+      "category": "orange",
+      "difficulty": "easy",
+      "questionText": "What should you do for a few minutes before a workout to raise your heart rate and loosen your muscles?",
+      "answerText": "Warm up"
+    },
+    {
+      "id": "orange-002",
+      "category": "orange",
+      "difficulty": "easy",
+      "questionText": "After a game, shaking hands with the other team is a sign of what?",
+      "answerText": "Sportsmanship"
+    },
+    {
+      "id": "orange-003",
+      "category": "orange",
+      "difficulty": "easy",
+      "questionText": "In strength training, what is one complete movement of an exercise, such as a single push-up, called?",
+      "answerText": "Repetition (rep)"
+    },
+    {
+      "id": "orange-004",
+      "category": "orange",
+      "difficulty": "medium",
+      "questionText": "What does the first-aid acronym RICE stand for when treating a minor sprain?",
+      "answerText": "Rest, ice, compression, elevation"
+    },
+    {
+      "id": "orange-005",
+      "category": "orange",
+      "difficulty": "medium",
+      "questionText": "What type of exercise, such as running or cycling, raises your heart rate and trains your heart and lungs?",
+      "answerText": "Aerobic exercise"
+    },
+    {
+      "id": "orange-006",
+      "category": "orange",
+      "difficulty": "medium",
+      "questionText": "About how many minutes at a time is it typical to apply ice to a minor sprain?",
+      "answerText": "15 to 20 minutes"
+    },
+    {
+      "id": "orange-007",
+      "category": "orange",
+      "difficulty": "medium",
+      "questionText": "If someone is unresponsive and not breathing normally, what should you start right after calling for help?",
+      "answerText": "CPR"
+    },
+    {
+      "id": "orange-008",
+      "category": "orange",
+      "difficulty": "medium",
+      "questionText": "What eye-break guideline says: every 20 minutes, look at something 20 feet away for 20 seconds?",
+      "answerText": "20-20-20 rule"
+    },
+    {
+      "id": "orange-009",
+      "category": "orange",
+      "difficulty": "hard",
+      "questionText": "What measurement of the most oxygen your body can use during intense exercise is a common marker of aerobic fitness?",
+      "answerText": "VO2 max"
+    },
+    {
+      "id": "orange-010",
+      "category": "orange",
+      "difficulty": "hard",
+      "questionText": "What training principle says you get stronger by gradually increasing the demand on your muscles over time?",
+      "answerText": "Progressive overload"
+    },
+    {
+      "id": "blue-011",
+      "category": "blue",
+      "difficulty": "hard",
+      "questionText": "What is the name of the 0\u00b0 line of longitude that runs through Greenwich, England?",
+      "answerText": "Prime meridian"
+    },
+    {
+      "id": "blue-012",
+      "category": "blue",
+      "difficulty": "hard",
+      "questionText": "What dangerous ocean current pulls swimmers away from shore and is best escaped by swimming parallel to the beach?",
+      "answerText": "Rip current"
+    },
+    {
+      "id": "blue-013",
+      "category": "blue",
+      "difficulty": "hard",
+      "questionText": "What three-letter Morse code distress signal is sent as three dots, three dashes, three dots?",
+      "answerText": "SOS"
+    },
+    {
+      "id": "blue-014",
+      "category": "blue",
+      "difficulty": "hard",
+      "questionText": "What is the term for the ratio between a distance on a map and the matching distance on the ground?",
+      "answerText": "Map scale"
+    },
+    {
+      "id": "blue-015",
+      "category": "blue",
+      "difficulty": "hard",
+      "questionText": "A hiker in cold weather becomes confused, slurs their speech, and shivers uncontrollably. What dangerous condition may be starting?",
+      "answerText": "Hypothermia"
+    },
+    {
+      "id": "pink-011",
+      "category": "pink",
+      "difficulty": "hard",
+      "questionText": "What is it called when someone creates a fake online persona to deceive another person into a relationship or to scam them?",
+      "answerText": "Catfishing"
+    },
+    {
+      "id": "pink-012",
+      "category": "pink",
+      "difficulty": "hard",
+      "questionText": "What term describes a realistic fake video or audio clip, often made with AI, that shows a real person saying or doing something they never did?",
+      "answerText": "Deepfake"
+    },
+    {
+      "id": "pink-013",
+      "category": "pink",
+      "difficulty": "hard",
+      "questionText": "What is phishing carried out through text messages called?",
+      "answerText": "Smishing"
+    },
+    {
+      "id": "pink-014",
+      "category": "pink",
+      "difficulty": "hard",
+      "questionText": "Online, what is typing an entire message in ALL CAPITAL LETTERS generally understood to mean?",
+      "answerText": "Shouting"
+    },
+    {
+      "id": "pink-015",
+      "category": "pink",
+      "difficulty": "hard",
+      "questionText": "What kind of encryption ensures that only the sender and the intended recipient can read a message, not even the service carrying it?",
+      "answerText": "End-to-end encryption"
+    },
+    {
+      "id": "yellow-011",
+      "category": "yellow",
+      "difficulty": "hard",
+      "questionText": "Which amendment to the U.S. Constitution lowered the voting age to 18?",
+      "answerText": "26th Amendment"
+    },
+    {
+      "id": "yellow-012",
+      "category": "yellow",
+      "difficulty": "hard",
+      "questionText": "What fee does a bank charge when you spend more money than is in your account?",
+      "answerText": "Overdraft fee"
+    },
+    {
+      "id": "yellow-013",
+      "category": "yellow",
+      "difficulty": "hard",
+      "questionText": "On a paycheck, what is the amount you actually take home after taxes and other deductions called?",
+      "answerText": "Net pay"
+    },
+    {
+      "id": "yellow-014",
+      "category": "yellow",
+      "difficulty": "hard",
+      "questionText": "What tax form does an employer send you each year showing your wages and the taxes withheld?",
+      "answerText": "W-2"
+    },
+    {
+      "id": "yellow-015",
+      "category": "yellow",
+      "difficulty": "hard",
+      "questionText": "A popular myth says people use only 10 percent of their brains. About how much of the brain do people actually use?",
+      "answerText": "Virtually all of it"
+    },
+    {
+      "id": "purple-011",
+      "category": "purple",
+      "difficulty": "hard",
+      "questionText": "On a clothing care label, what does a circle symbol mean?",
+      "answerText": "Dry cleaning"
+    },
+    {
+      "id": "purple-012",
+      "category": "purple",
+      "difficulty": "hard",
+      "questionText": "Which necktie knot is the larger, more formal one, often worn with a spread collar?",
+      "answerText": "Windsor knot"
+    },
+    {
+      "id": "purple-013",
+      "category": "purple",
+      "difficulty": "hard",
+      "questionText": "In photography and design, what guideline divides an image into nine equal parts using two horizontal and two vertical lines?",
+      "answerText": "Rule of thirds"
+    },
+    {
+      "id": "purple-014",
+      "category": "purple",
+      "difficulty": "hard",
+      "questionText": "On a two-button suit jacket, which button is traditionally fastened while standing?",
+      "answerText": "The top button"
+    },
+    {
+      "id": "purple-015",
+      "category": "purple",
+      "difficulty": "hard",
+      "questionText": "On a clothing care label, an iron symbol shows how hot the iron may be. What does an iron symbol with three dots inside it allow?",
+      "answerText": "High heat"
+    },
+    {
+      "id": "green-011",
+      "category": "green",
+      "difficulty": "hard",
+      "questionText": "What do the padlock icon and \"https\" at the start of a web address indicate about your connection to that site?",
+      "answerText": "It is encrypted"
+    },
+    {
+      "id": "green-012",
+      "category": "green",
+      "difficulty": "hard",
+      "questionText": "What software stores your logins in an encrypted vault so you can use a different strong password for every account?",
+      "answerText": "Password manager"
+    },
+    {
+      "id": "green-013",
+      "category": "green",
+      "difficulty": "hard",
+      "questionText": "What stage of sleep, marked by rapid eye movement, is when most vivid dreaming happens?",
+      "answerText": "REM sleep"
+    },
+    {
+      "id": "green-014",
+      "category": "green",
+      "difficulty": "hard",
+      "questionText": "What thinking bias is the tendency to seek out and favor information that confirms what you already believe?",
+      "answerText": "Confirmation bias"
+    },
+    {
+      "id": "green-015",
+      "category": "green",
+      "difficulty": "hard",
+      "questionText": "What safety device in a home's electrical panel trips and cuts power when a circuit is overloaded?",
+      "answerText": "Circuit breaker"
+    },
+    {
+      "id": "orange-011",
+      "category": "orange",
+      "difficulty": "hard",
+      "questionText": "What is the injury called when a ligament is stretched or torn, as opposed to a strain, which involves a muscle or tendon?",
+      "answerText": "Sprain"
+    },
+    {
+      "id": "orange-012",
+      "category": "orange",
+      "difficulty": "hard",
+      "questionText": "A common estimate of maximum heart rate is found by subtracting your age from what number?",
+      "answerText": "220"
+    },
+    {
+      "id": "orange-013",
+      "category": "orange",
+      "difficulty": "hard",
+      "questionText": "What is the term for muscle soreness that shows up a day or two after unfamiliar or intense exercise, often abbreviated DOMS?",
+      "answerText": "Delayed onset muscle soreness"
+    },
+    {
+      "id": "orange-014",
+      "category": "orange",
+      "difficulty": "hard",
+      "questionText": "After a blow to the head, symptoms like headache, confusion, dizziness, or memory problems may signal what type of brain injury?",
+      "answerText": "Concussion"
+    },
+    {
+      "id": "orange-015",
+      "category": "orange",
+      "difficulty": "hard",
+      "questionText": "In gaming, what slang term describes getting so frustrated that your emotions take over and your play gets worse?",
+      "answerText": "Tilt"
+    }
+  ]
+}
