@@ -466,6 +466,25 @@
       "downloadUrl": "https://trivial-world.netlify.app/packs/life-skills-for-teen-guys-0a79c5cf.json",
       "checksum": "398d92206990d2f2f0cab73ce6ef00b2ca947a3ddf4eac234cef317e29a44a5c",
       "size": 22919
+    },
+    {
+      "id": "01f67733-84bf-4778-8f8c-faa31285d87b",
+      "name": "Mainstream Media Manipulation",
+      "description": "How headlines, framing, omissions, visuals, and algorithms shape public perception—from selective edits and misleading stats to access journalism and viral narratives.",
+      "author": "Trivial World Team",
+      "version": "1.0.0",
+      "totalQuestions": 60,
+      "categoryCounts": {
+        "blue": 10,
+        "pink": 10,
+        "yellow": 10,
+        "purple": 10,
+        "green": 10,
+        "orange": 10
+      },
+      "downloadUrl": "https://trivial-world.netlify.app/packs/mainstream-media-manipulation-01f67733.json",
+      "checksum": "7824cb16a0396664a61009a0545b66821e5d3e7aeb93a65ca888d430589f7c90",
+      "size": 27686
     }
   ]
 }

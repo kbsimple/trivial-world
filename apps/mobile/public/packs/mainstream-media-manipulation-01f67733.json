@@ -1,0 +1,446 @@
+{
+  "metadata": {
+    "id": "01f67733-84bf-4778-8f8c-faa31285d87b",
+    "name": "Mainstream Media Manipulation",
+    "description": "How headlines, framing, omissions, visuals, and algorithms shape public perception\u2014from selective edits and misleading stats to access journalism and viral narratives.",
+    "version": "1.0.0",
+    "author": "Trivial World Team",
+    "createdAt": "2026-12-25T12:04:50.627Z",
+    "updatedAt": "2026-12-25T12:04:50.627Z",
+    "categoryCounts": {
+      "blue": 10,
+      "pink": 10,
+      "yellow": 10,
+      "purple": 10,
+      "green": 10,
+      "orange": 10
+    },
+    "totalQuestions": 60,
+    "checksum": "7824cb16a0396664a61009a0545b66821e5d3e7aeb93a65ca888d430589f7c90",
+    "schemaVersion": "1.0.0",
+    "contentEncoding": "identity",
+    "size": 27686
+  },
+  "questions": [
+    {
+      "id": "blue-001",
+      "category": "blue",
+      "difficulty": "easy",
+      "questionText": "In December 2023, NBC News reported a Gallup poll finding 77% of Americans believed U.S. crime was worsening, even though FBI data showed violent crime fell 8% in the third quarter of 2023; criminologist Jeff Asher pointed to \"an overwhelming number of news media stories and viral videos.\" What mental shortcut judges how common something is by how easily examples come to mind?",
+      "answerText": "Availability heuristic"
+    },
+    {
+      "id": "blue-002",
+      "category": "blue",
+      "difficulty": "easy",
+      "questionText": "In an August 2024 report, Pew Research Center noted that Americans were more likely to get local news about crime than about any other local topic except the weather, and cited an old journalism clich\u00e9 that begins \"If it bleeds...\" What two words finish that saying?",
+      "answerText": "It leads"
+    },
+    {
+      "id": "blue-003",
+      "category": "blue",
+      "difficulty": "easy",
+      "questionText": "In June 2024, The New Humanitarian noted that CNN's Christiane Amanpour told The Daily Show \"journalists are not on the ground in Gaza,\" and host Jon Stewart pointed out that Palestinian reporters were working there. What term describes outside reporters flying briefly into a foreign crisis, often with limited local knowledge?",
+      "answerText": "Parachute journalism"
+    },
+    {
+      "id": "blue-004",
+      "category": "blue",
+      "difficulty": "medium",
+      "questionText": "A Council on Criminal Justice analysis of Gallup data found that from 2005 to 2024, about 69 percent of Americans on average said crime was higher than the year before, even though crime rates fell in most of those years. What syndrome, described by researcher George Gerbner, is the belief that the world is more dangerous than it really is, linked to heavy exposure to violent media?",
+      "answerText": "Mean world syndrome"
+    },
+    {
+      "id": "blue-005",
+      "category": "blue",
+      "difficulty": "medium",
+      "questionText": "In October 2025, UK regulator Ofcom ruled the BBC documentary \"Gaza: How to Survive a Warzone\" \"materially misleading.\" What key fact about the teenage narrator's father had the program failed to disclose?",
+      "answerText": "His Hamas administration role"
+    },
+    {
+      "id": "blue-006",
+      "category": "blue",
+      "difficulty": "medium",
+      "questionText": "When the U.S. froze foreign aid in early 2025, Reporters Without Borders cited a USAID fact sheet, since taken offline, showing the agency had funded training and support for how many journalists worldwide in 2023?",
+      "answerText": "6,200"
+    },
+    {
+      "id": "blue-007",
+      "category": "blue",
+      "difficulty": "medium",
+      "questionText": "In September 2024, the U.S. Justice Department alleged that employees of the Russian state outlet RT covertly funneled nearly $10 million to a Tennessee company that paid right-wing American influencers. What was that company called?",
+      "answerText": "Tenet Media"
+    },
+    {
+      "id": "blue-008",
+      "category": "blue",
+      "difficulty": "medium",
+      "questionText": "On November 1, 2024, statistician Nate Silver wrote that 193 of 249 October polls in the seven core battleground states, or 78%, showed Kamala Harris and Donald Trump within 2.5 points, and questioned whether some pollsters were shading results toward the consensus. What is this suspected practice called?",
+      "answerText": "Herding"
+    },
+    {
+      "id": "blue-009",
+      "category": "blue",
+      "difficulty": "hard",
+      "questionText": "A BBC Panorama documentary aired before the 2024 U.S. election joined two parts of Donald Trump's January 6, 2021, speech so they appeared continuous, making it seem he urged supporters to march and \"fight like hell.\" According to The Guardian, how many minutes apart were the two sentences actually spoken?",
+      "answerText": "54 minutes"
+    },
+    {
+      "id": "blue-010",
+      "category": "blue",
+      "difficulty": "hard",
+      "questionText": "In an April 2023 BBC interview streamed on X, Elon Musk pressed reporter James Clayton, who had said he personally saw more hateful content on Twitter, to name one example. Clayton could not, and said he had not used which Twitter feed for three or four weeks?",
+      "answerText": "The \"For You\" feed"
+    },
+    {
+      "id": "pink-001",
+      "category": "pink",
+      "difficulty": "easy",
+      "questionText": "In June 2023, The Guardian reported that UK campaigns such as We Vape UK presented themselves as grassroots efforts \"for vapers by vapers,\" but We Vape UK was set up by a fellow at the Adam Smith Institute, a free-market lobby group with long-running ties to the tobacco industry. What is this fake-grassroots tactic called?",
+      "answerText": "Astroturfing"
+    },
+    {
+      "id": "pink-002",
+      "category": "pink",
+      "difficulty": "easy",
+      "questionText": "In February 2022, ABC News reported that several regional newspapers in Victoria, Australia, ran stories that appeared mostly or entirely copied from media releases written by politicians' staff, presenting them as news. What term, popularized by journalist Nick Davies, describes republishing PR material with little or no independent reporting?",
+      "answerText": "Churnalism"
+    },
+    {
+      "id": "pink-003",
+      "category": "pink",
+      "difficulty": "easy",
+      "questionText": "In June 2024, White House press secretary Karine Jean-Pierre dismissed viral videos that critics said showed President Joe Biden appearing confused by calling them what?",
+      "answerText": "Cheap fakes"
+    },
+    {
+      "id": "pink-004",
+      "category": "pink",
+      "difficulty": "medium",
+      "questionText": "In April 2018, a Deadspin video compilation showed anchors at dozens of Sinclair Broadcast Group stations reading the same script warning that \"the sharing of biased and false news\" was \"extremely dangerous to our democracy.\" What term describes many outlets delivering identical messaging at the same time?",
+      "answerText": "Synchronized talking points"
+    },
+    {
+      "id": "pink-005",
+      "category": "pink",
+      "difficulty": "medium",
+      "questionText": "Court filings by Dominion Voting Systems, reported by AP in February 2023, showed numerous Fox News personalities privately doubted 2020 election-fraud claims aired on the network. What term describes a creator or outlet shifting its content to match what its audience wants to hear?",
+      "answerText": "Audience capture"
+    },
+    {
+      "id": "pink-006",
+      "category": "pink",
+      "difficulty": "medium",
+      "questionText": "In December 2025, Oxford University Press chose as its Word of the Year a term for online content \"deliberately designed to elicit anger or outrage\" in order to increase traffic or engagement. What was that term?",
+      "answerText": "Rage bait"
+    },
+    {
+      "id": "pink-007",
+      "category": "pink",
+      "difficulty": "medium",
+      "questionText": "In August 2006, Washington Monthly blogger Kevin Drum ran a contest to name the \"moronic practice\" of trawling comment threads for a few extreme voices and holding them up as proof that a whole political side is unreasonable. What winning name did the contest's judge choose?",
+      "answerText": "Nutpicking"
+    },
+    {
+      "id": "pink-008",
+      "category": "pink",
+      "difficulty": "medium",
+      "questionText": "In March 2024, Donald Trump said \"it's going to be a bloodbath for the country,\" and the Biden campaign accused him of fomenting \"political violence.\" FactCheck.org noted he was speaking about threats to which U.S. industry?",
+      "answerText": "The auto industry"
+    },
+    {
+      "id": "pink-009",
+      "category": "pink",
+      "difficulty": "hard",
+      "questionText": "In their 2025 book \"Original Sin,\" CNN's Jake Tapper and Axios's Alex Thompson argued that President Joe Biden's decline had been covered up. Critics of Biden-era coverage said some reporters avoided tough scrutiny of his fitness to keep access to sources. What is this kind of reporting called?",
+      "answerText": "Access journalism"
+    },
+    {
+      "id": "pink-010",
+      "category": "pink",
+      "difficulty": "hard",
+      "questionText": "In an April 2024 essay in The Free Press, NPR senior business editor Uri Berliner argued that NPR's newsroom had become ideologically uniform and had mishandled stories such as the Hunter Biden laptop. What term describes an environment where people mostly encounter views that reinforce their own?",
+      "answerText": "Echo chamber"
+    },
+    {
+      "id": "yellow-001",
+      "category": "yellow",
+      "difficulty": "easy",
+      "questionText": "In October 2024, PolitiFact reviewed a closing TV ad from Kamala Harris's campaign and said it left out that Americans with average incomes would also receive some tax breaks under Donald Trump's plans. What is the term for misleading people by leaving out relevant facts rather than stating something false?",
+      "answerText": "Lie by omission"
+    },
+    {
+      "id": "yellow-002",
+      "category": "yellow",
+      "difficulty": "easy",
+      "questionText": "A 2018 study by Gordon Pennycook, Tyrone Cannon and David Rand, published in the Journal of Experimental Psychology: General, found that even a single prior viewing made people rate fake-news headlines as more accurate, even when fact-checkers had labeled them contested. What is this effect called?",
+      "answerText": "Illusory truth effect"
+    },
+    {
+      "id": "yellow-003",
+      "category": "yellow",
+      "difficulty": "easy",
+      "questionText": "In a study of undecided voters in Chapel Hill, North Carolina, during the 1968 presidential election, published in 1972, Maxwell McCombs and Donald Shaw found that the issues voters named as most important closely matched the issues the news media emphasized. What theory grew out of that finding?",
+      "answerText": "Agenda-setting theory"
+    },
+    {
+      "id": "yellow-004",
+      "category": "yellow",
+      "difficulty": "medium",
+      "questionText": "What 1988 book by Edward Herman and Noam Chomsky laid out a \"propaganda model\" arguing that ownership, advertising, sourcing, flak and ideology filter the news in ways that favor powerful interests?",
+      "answerText": "Manufacturing Consent"
+    },
+    {
+      "id": "yellow-005",
+      "category": "yellow",
+      "difficulty": "medium",
+      "questionText": "The Mackinac Center, which promotes a model named for its late vice president Joseph Overton, uses Prohibition as an example of how the range of acceptable policies can change: banning alcohol was once law, and later unthinkable. What is that range of currently acceptable policies called?",
+      "answerText": "Overton window"
+    },
+    {
+      "id": "yellow-006",
+      "category": "yellow",
+      "difficulty": "medium",
+      "questionText": "In March 2024, the Federal Reserve Bank of St. Louis explained why a shopper who reads that the inflation rate fell from 8% to 4% may still see milk prices rising at the grocery store. What is the economic term for a slowdown in the rate of inflation, when prices are still rising but more slowly?",
+      "answerText": "Disinflation"
+    },
+    {
+      "id": "yellow-007",
+      "category": "yellow",
+      "difficulty": "medium",
+      "questionText": "In August 2024, the Bureau of Labor Statistics said U.S. employers had added how many fewer jobs than first reported over the year through March 2024, a revision that drew far less attention than the monthly jobs headlines?",
+      "answerText": "818,000"
+    },
+    {
+      "id": "yellow-008",
+      "category": "yellow",
+      "difficulty": "medium",
+      "questionText": "In a 2002 speech, novelist Michael Crichton described reading a newspaper story about a subject you know well, such as physics or show business, finding it badly wrong, then turning the page and trusting its coverage of distant affairs. What effect did he name after physicist Murray Gell-Mann?",
+      "answerText": "Gell-Mann amnesia effect"
+    },
+    {
+      "id": "yellow-009",
+      "category": "yellow",
+      "difficulty": "hard",
+      "questionText": "Harvard Business School researchers studying political deception cited a January 1998 PBS NewsHour interview in which Jim Lehrer asked Bill Clinton whether he had had a sexual relationship with Monica Lewinsky, and Clinton replied, \"There is not a sexual relationship,\" using the present tense. What is the term for using literally true statements to create a false impression?",
+      "answerText": "Paltering"
+    },
+    {
+      "id": "yellow-010",
+      "category": "yellow",
+      "difficulty": "hard",
+      "questionText": "Philosopher Nicholas Shackel illustrated a fallacy with the statement \"morality is socially constructed,\" which can slide between the modest claim that beliefs about right and wrong are shaped by society and the far bolder claim that there is no such thing as right and wrong. What is this fallacy called?",
+      "answerText": "Motte-and-bailey fallacy"
+    },
+    {
+      "id": "purple-001",
+      "category": "purple",
+      "difficulty": "easy",
+      "questionText": "In February 2023, the UK's Office for Statistics Regulation wrote to HM Treasury that an inflation bar chart posted on the Treasury's Twitter account gave \"a misleading impression of the scale of the deceleration in inflation.\" What chart trick did the regulator object to, noting the vertical axis began at 8%?",
+      "answerText": "Truncated y-axis"
+    },
+    {
+      "id": "purple-002",
+      "category": "purple",
+      "difficulty": "easy",
+      "questionText": "In June 2023, the Los Angeles Times reported that Fox News parted ways with the producer behind an on-screen banner reading \"Wannabe Dictator Speaks At the White House After Having His Political Rival Arrested,\" shown during President Joe Biden's speech on the night of Donald Trump's arraignment. What is this on-screen text banner called?",
+      "answerText": "Chyron"
+    },
+    {
+      "id": "purple-003",
+      "category": "purple",
+      "difficulty": "easy",
+      "questionText": "In October 2024, Full Fact reported that pictures appearing to show Walt Disney World flooded after Hurricane Milton were not real and were likely generated by artificial intelligence, noting inconsistent reflections and a castle with the wrong number of spires. What is the term for such synthetic images or video shared as real?",
+      "answerText": "Deepfake"
+    },
+    {
+      "id": "purple-004",
+      "category": "purple",
+      "difficulty": "medium",
+      "questionText": "In January 2025, New York magazine's cover showed an inauguration-eve party, but the image had been cut so that Black attendees, including the event's Black co-host CJ Pearson, were left out. What visual technique changed the picture's story this way?",
+      "answerText": "Selective cropping"
+    },
+    {
+      "id": "purple-005",
+      "category": "purple",
+      "difficulty": "medium",
+      "questionText": "In a famous Soviet film experiment, the same shot of an actor's neutral face seemed to show hunger, grief, or desire depending on whether it was followed by a bowl of soup, a coffin, or a child. What is this editing effect called?",
+      "answerText": "Kuleshov effect"
+    },
+    {
+      "id": "purple-006",
+      "category": "purple",
+      "difficulty": "medium",
+      "questionText": "In March 2024, AP, Reuters, Getty Images and AFP withdrew a Mother's Day photo of the Princess of Wales and her children after spotting signs it had been edited. What is the photo-agency term for an order telling clients not to use an image?",
+      "answerText": "Kill notice"
+    },
+    {
+      "id": "purple-007",
+      "category": "purple",
+      "difficulty": "medium",
+      "questionText": "In a 2018 Stanford study of more than one million front-page website images from around the 2016 election, economist Levi Boxell found that websites portrayed politicians aligned with their users' partisan preferences with more positive facial expressions. What is the term for choosing an unflattering still, such as a mid-blink or grimace, to shape how a public figure looks?",
+      "answerText": "Unflattering freeze-frame"
+    },
+    {
+      "id": "purple-008",
+      "category": "purple",
+      "difficulty": "medium",
+      "questionText": "In June 2023, VOA reported that Chinese state media and nationalist users accused the BBC and The Washington Post of darkening footage of Secretary of State Antony Blinken's arrival in Beijing, while VOA found China's own CGTN used footage with a similar tone. What is this adjustment of an image's colors and tones called?",
+      "answerText": "Color grading"
+    },
+    {
+      "id": "purple-009",
+      "category": "purple",
+      "difficulty": "hard",
+      "questionText": "In July 2025, The New York Times appended an editors' note to a front-page story about an emaciated toddler in Gaza, whose mother had said he was born healthy. What did the newspaper say it had learned the child had, affecting his muscle development?",
+      "answerText": "Underlying medical issues"
+    },
+    {
+      "id": "purple-010",
+      "category": "purple",
+      "difficulty": "hard",
+      "questionText": "In January 2024, Full Fact found that the Guardian, Telegraph, MailOnline, Sky and ITV had used a video of a September 2023 explosion at a gas station in Sanaa in reports on that month's US and UK airstrikes in Yemen; several outlets removed it after Full Fact got in touch. What is this reused footage from another time or event called?",
+      "answerText": "File footage"
+    },
+    {
+      "id": "green-001",
+      "category": "green",
+      "difficulty": "easy",
+      "questionText": "Cancer Research UK has explained that headlines such as \"CT scans in childhood can triple the chance of developing brain cancer\" tell readers how much more likely a disease is in one group than another, but not how likely it is overall. What kind of risk are such headlines reporting, rather than the absolute risk?",
+      "answerText": "Relative risk"
+    },
+    {
+      "id": "green-002",
+      "category": "green",
+      "difficulty": "easy",
+      "questionText": "In June 2023, FactCheck.org reported that social media posts misrepresented a Cleveland Clinic study of more than 50,000 staff as proving that more COVID-19 vaccine doses raised infection risk, though the researchers had not found that more doses caused higher risk. What phrase warns against this leap?",
+      "answerText": "Correlation is not causation"
+    },
+    {
+      "id": "green-003",
+      "category": "green",
+      "difficulty": "easy",
+      "questionText": "In February 2018, BuzzFeed News published emails showing Cornell food researcher Brian Wansink and his colleagues reworking low-quality data into headline-friendly studies, including his note that he didn't think he'd \"ever done an interesting study where the data 'came out' the first time\" he looked at it. What is the term for trying many analyses until one looks statistically significant?",
+      "answerText": "P-hacking"
+    },
+    {
+      "id": "green-004",
+      "category": "green",
+      "difficulty": "medium",
+      "questionText": "In October 2025, Full Fact reported that the Daily Mail corrected an article saying Korean researchers had found \"proof\" COVID vaccines raised cancer risk. What did the researchers say they had actually found?",
+      "answerText": "An association"
+    },
+    {
+      "id": "green-005",
+      "category": "green",
+      "difficulty": "medium",
+      "questionText": "Health stories often present promising results from mice or rats as a coming cure for people. A 2024 PLOS Biology review found that only about what percentage of animal-tested treatments went on to receive regulatory approval for human use?",
+      "answerText": "5 percent"
+    },
+    {
+      "id": "green-006",
+      "category": "green",
+      "difficulty": "medium",
+      "questionText": "A 2008 New England Journal of Medicine study by Erick Turner and colleagues found that, based on published papers, 94% of trials of 12 antidepressants appeared positive, while FDA reviews of the same trials found only 51% were positive. What is this problem, in which positive results are more likely to be published, called?",
+      "answerText": "Publication bias"
+    },
+    {
+      "id": "green-007",
+      "category": "green",
+      "difficulty": "medium",
+      "questionText": "In November 2024, PolitiFact rated Sen. Bernie Sanders's claim on CNN that inflation-adjusted weekly wages were lower than 50 years earlier as relying on \"cherry-picked\" data, noting his office's comparison started in February 1973, an unusual wage high point under Nixon-era price controls. What is this choice of starting point called?",
+      "answerText": "Cherry-picked baseline"
+    },
+    {
+      "id": "green-008",
+      "category": "green",
+      "difficulty": "medium",
+      "questionText": "In 2016, a JAMA Internal Medicine analysis of internal documents found that a 1960s review funded by one industry's trade group downplayed that product's role in heart disease and pointed to saturated fat instead. Which industry funded the review?",
+      "answerText": "The sugar industry"
+    },
+    {
+      "id": "green-009",
+      "category": "green",
+      "difficulty": "hard",
+      "questionText": "In May 2025, the Chicago Sun-Times and the Philadelphia Inquirer printed a syndicated summer reading list that recommended books that do not exist, without telling readers how it was produced. What tool had been used to create the list?",
+      "answerText": "AI"
+    },
+    {
+      "id": "green-010",
+      "category": "green",
+      "difficulty": "hard",
+      "questionText": "A sensational 2024 Nature paper projected climate change would cost about $38 trillion a year by 2049 and drew wide coverage. When its authors retracted it in December 2025, the follow-up drew far less attention. What kind of notice did the journal publish to withdraw the paper?",
+      "answerText": "A retraction notice"
+    },
+    {
+      "id": "orange-001",
+      "category": "orange",
+      "difficulty": "easy",
+      "questionText": "ESPN's \"Around the Horn,\" which signed off in May 2025 after a 23-year run, was built on the vision of then-ESPN executive Mark Shapiro, who championed daytime shows that would encourage bold, controversial opinions, Sports Media Watch recalled in 2026. What is the common term for such a quick, provocative opinion?",
+      "answerText": "Hot take"
+    },
+    {
+      "id": "orange-002",
+      "category": "orange",
+      "difficulty": "easy",
+      "questionText": "Chicago White Sox rookie Yermin Mercedes hit .415 in a historic April 2021, becoming the first player since at least 1900 to start a season with eight straight hits, but then hit .221 in May and .159 in June and was sent to Triple-A in July, the New York Post reported. What statistical problem undermined the early hype?",
+      "answerText": "Small sample size"
+    },
+    {
+      "id": "orange-003",
+      "category": "orange",
+      "difficulty": "easy",
+      "questionText": "In a 2022 eye-tracking experiment published in the Journal of Broadcasting & Electronic Media, Texas Tech's R. Glenn Cummins and TCU's Dustin Hahn found that viewers watching sports highlights shown alongside players' statistics paid more overall attention to the highlight clips than to the numbers. What is this bias toward memorable moments, which can make a player look better than the stats show, called?",
+      "answerText": "Highlight-reel bias"
+    },
+    {
+      "id": "orange-004",
+      "category": "orange",
+      "difficulty": "medium",
+      "questionText": "In January 2016, ESPN analyst Jeff Van Gundy told the Columbia Journalism Review that many sports reporters are \"beholden\" to their sources in what he called what kind of exchange, trading favorable coverage for scoops?",
+      "answerText": "Quid pro quo"
+    },
+    {
+      "id": "orange-005",
+      "category": "orange",
+      "difficulty": "medium",
+      "questionText": "In a 2008 NPR commentary, sportswriter Frank Deford mocked broadcast records such as \"the first teenager in the last 33 years with three triples and two intentional walks in one season,\" which combine unrelated numbers to sound important. What are these arbitrary statistical conditions called?",
+      "answerText": "Stat filters"
+    },
+    {
+      "id": "orange-006",
+      "category": "orange",
+      "difficulty": "medium",
+      "questionText": "In May 2025, Gamers Nexus and Hardware Unboxed said NVIDIA withheld pre-release drivers for its GeForce RTX 5060 from some reviewers, limiting independent testing before launch. What term describes the period before launch when reviewers have a product but cannot publish?",
+      "answerText": "Review embargo"
+    },
+    {
+      "id": "orange-007",
+      "category": "orange",
+      "difficulty": "medium",
+      "questionText": "In February 2025, the Norwegian gaming site Gamer.no removed its Civilization VII review after learning its reviewer had a separate, undisclosed agreement to make sponsored content for the game's publisher. What is the term for a clash between a reviewer's private interests and their duty to be impartial?",
+      "answerText": "Conflict of interest"
+    },
+    {
+      "id": "orange-008",
+      "category": "orange",
+      "difficulty": "medium",
+      "questionText": "In October 2025, ESPN's Scott Van Pelt apologized for an \"incomplete reaction\" after he and Ryan Clark declared former LSU player Kyren Lacy innocent based on a video released by Lacy's attorney, before Louisiana State Police released video defending its findings. What kind of clip-driven conclusion did the apology address?",
+      "answerText": "Rush to judgment"
+    },
+    {
+      "id": "orange-009",
+      "category": "orange",
+      "difficulty": "hard",
+      "questionText": "In May 2024, Reuters and PolitiFact reported that a viral quote attributed to Chiefs kicker Harrison Butker, claiming women have more babies than thoughts, came from what kind of account?",
+      "answerText": "A satirical account"
+    },
+    {
+      "id": "orange-010",
+      "category": "orange",
+      "difficulty": "hard",
+      "questionText": "In April 2023, as Nikola Jokic sought a third NBA MVP award, GQ's Howard Beck wrote that fans and some media members kept invoking a supposed tendency of voters to pass over repeat winners out of boredom, which he called \"mostly a myth.\" What is this tendency called?",
+      "answerText": "Voter fatigue"
+    }
+  ]
+}
