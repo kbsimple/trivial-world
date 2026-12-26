@@ -1,0 +1,378 @@
+{
+  "metadata": {
+    "id": "482b5bb7-6dd0-4cb4-ba2d-135531e4946c",
+    "name": "Bookmarked Playbook",
+    "description": "36 quote questions drawn from your X bookmarks: fill in the missing word, name who said it, or answer what the quote referred to. Coaching, sports, mindset, business, and famous voices.",
+    "version": "1.0.0",
+    "author": "kbsimple",
+    "createdAt": "2026-12-26T05:17:45.000Z",
+    "updatedAt": "2026-12-26T05:17:45.000Z",
+    "categoryCounts": {
+      "blue": 6,
+      "pink": 6,
+      "yellow": 6,
+      "purple": 6,
+      "green": 6,
+      "orange": 6
+    },
+    "totalQuestions": 36,
+    "checksum": "da4eb424d63ca5b395b1267ca6a7bfb011042f65c7d112c927e91fe2f97e6b08",
+    "schemaVersion": "1.0.0",
+    "contentEncoding": "identity",
+    "size": 18379
+  },
+  "questions": [
+    {
+      "id": "blue-001",
+      "category": "blue",
+      "difficulty": "easy",
+      "questionText": "Clint Eastwood: \"I get up every day and don't let the _____ in.\"",
+      "answerText": "Old man",
+      "tidbits": "The line is the title idea behind Eastwood's 2018 song and film 'Cry Macho.' Bookmark from @TheGentsGuild.",
+      "source": "https://x.com/TheGentsGuild/status/2115579626705613134"
+    },
+    {
+      "id": "blue-002",
+      "category": "blue",
+      "difficulty": "easy",
+      "questionText": "An old maxim, often linked to Oliver Cromwell: \"Trust in God and keep your _____ dry.\"",
+      "answerText": "Powder",
+      "tidbits": "The bookmark calls it an 'American pioneer proverb.' The phrase is traditionally attributed to Cromwell, though it first appeared in print in an 1834 poem, 'Oliver's Advice.' It means: have faith, but stay prepared.",
+      "source": "https://x.com/HannahofYore/status/2069044212847239191"
+    },
+    {
+      "id": "blue-003",
+      "category": "blue",
+      "difficulty": "medium",
+      "questionText": "Albert Camus: \"Sometimes, carrying on, just carrying on, is the _____ achievement.\"",
+      "answerText": "Superhuman",
+      "tidbits": "Bookmark from @Saganismm, which attributes the line to Camus.",
+      "source": "https://x.com/Saganismm/status/1999166755080650979"
+    },
+    {
+      "id": "blue-004",
+      "category": "blue",
+      "difficulty": "medium",
+      "questionText": "Kobe Bryant: \"Always keep going. The storm eventually _____.\"",
+      "answerText": "Ends",
+      "tidbits": "Kobe described riding out hard stretches as one of the key lessons of his 20 NBA seasons.",
+      "source": "https://x.com/Men_Of_Purpose/status/2037673521321746670"
+    },
+    {
+      "id": "blue-005",
+      "category": "blue",
+      "difficulty": "medium",
+      "questionText": "\"If it's endurable, then endure it. Stop complaining.\" A bookmark says this was written over 1,800 years ago. Who wrote it?",
+      "answerText": "Marcus Aurelius",
+      "choices": [
+        "Seneca",
+        "Marcus Aurelius",
+        "Epictetus",
+        "Cicero"
+      ],
+      "correctChoiceIndex": 1,
+      "tidbits": "From the Roman emperor's 'Meditations,' a core Stoic text.",
+      "source": "https://x.com/readswithravi/status/2079575373151715732"
+    },
+    {
+      "id": "blue-006",
+      "category": "blue",
+      "difficulty": "hard",
+      "questionText": "Navy SEALs are trained to respond to adversity with two words, treating hardship as something to extract value and growth from. What are those two words?",
+      "answerText": "Full Benefit",
+      "tidbits": "The bookmark describes the 'Full Benefit' mindset as turning challenging experiences into fuel for development.",
+      "source": "https://x.com/VeraJoBustos/status/2048522332231422234"
+    },
+    {
+      "id": "pink-001",
+      "category": "pink",
+      "difficulty": "easy",
+      "questionText": "\"If facts hurt your feelings, you need new feelings, not new facts.\" Who posted this?",
+      "answerText": "Ricky Gervais",
+      "choices": [
+        "Ricky Gervais",
+        "Bill Maher",
+        "Dave Chappelle",
+        "Joe Rogan"
+      ],
+      "correctChoiceIndex": 0,
+      "tidbits": "Gervais posted it in April 2025.",
+      "source": "https://x.com/rickygervais/status/1913507092683514050"
+    },
+    {
+      "id": "pink-002",
+      "category": "pink",
+      "difficulty": "easy",
+      "questionText": "Arnold Schwarzenegger posted a three-word motto: \"Old, not _____.\"",
+      "answerText": "Obsolete",
+      "tidbits": "Arnold posted 'Old, not obsolete.' in March 2026.",
+      "source": "https://x.com/Schwarzenegger/status/2029933459754361041"
+    },
+    {
+      "id": "pink-003",
+      "category": "pink",
+      "difficulty": "medium",
+      "questionText": "Elon Musk: \"What's the difference between a 'right-wing conspiracy' and reality? About _____ months.\"",
+      "answerText": "6",
+      "tidbits": "Musk posted this in December 2024.",
+      "source": "https://x.com/elonmusk/status/1867361926793376138"
+    },
+    {
+      "id": "pink-004",
+      "category": "pink",
+      "difficulty": "medium",
+      "questionText": "Elon Musk wrote that the biggest lie legacy media tells is choosing what to talk about in the first place, calling this the primary tool of what?",
+      "answerText": "Propaganda",
+      "tidbits": "Musk: 'Choosing the narrative is the primary tool of propaganda. It is not technically a falsehood, which is what makes it so effective.' He was responding to Joe Scarborough's claim that legacy media gets it right '90-95% of the time.'",
+      "source": "https://x.com/elonmusk/status/2128547579759591611"
+    },
+    {
+      "id": "pink-005",
+      "category": "pink",
+      "difficulty": "medium",
+      "questionText": "The White House posted a line from President Trump's January 2025 inaugural address: success is measured not only by the battles we win but also by the wars we end and, most importantly, the wars we never do what?",
+      "answerText": "Get into",
+      "tidbits": "'We will measure our success not only by the battles we win but also by the wars that we end. And, perhaps most importantly, the wars we never get into.' Posted by @WhiteHouse on January 21, 2025.",
+      "source": "https://x.com/WhiteHouse/status/1881549782377800095"
+    },
+    {
+      "id": "pink-006",
+      "category": "pink",
+      "difficulty": "hard",
+      "questionText": "The world's No. 1 golfer, quoted in a post shared by Bill Ackman as 'powerful advice for life,' said: \"I'd much rather be a great _____ than be a great golfer.\"",
+      "answerText": "Father",
+      "tidbits": "Scottie Scheffler, in a clip Charlie Kirk posted and Bill Ackman shared.",
+      "source": "https://x.com/BillAckman/status/1945674969389969888"
+    },
+    {
+      "id": "yellow-001",
+      "category": "yellow",
+      "difficulty": "easy",
+      "questionText": "Nick Saban: \"Mediocre people don't like high achievers and high achievers don't like _____ people.\"",
+      "answerText": "Mediocre",
+      "tidbits": "Shared by @GregBerge: 'Standards sort a locker room faster than any speech.'",
+      "source": "https://x.com/GregBerge/status/2131728273076052166"
+    },
+    {
+      "id": "yellow-002",
+      "category": "yellow",
+      "difficulty": "easy",
+      "questionText": "Christian Yelich: \"The standard creates the _____.\"",
+      "answerText": "Culture",
+      "tidbits": "@thewinningdiff1 adds: when coaches enforce it, it's a rule; when players own it, it's a standard; when everyone lives it, it's a culture.",
+      "source": "https://x.com/thewinningdiff1/status/2115836451094933517"
+    },
+    {
+      "id": "yellow-003",
+      "category": "yellow",
+      "difficulty": "medium",
+      "questionText": "\"Losers assemble in little groups and complain about the coaches and the players in other little groups. But winners assemble as a team.\" Which Hall of Fame coach said this?",
+      "answerText": "Bill Parcells",
+      "choices": [
+        "Bill Parcells",
+        "Bill Belichick",
+        "Tom Landry",
+        "Don Shula"
+      ],
+      "correctChoiceIndex": 0,
+      "tidbits": "Two bookmarked posts carry this quote; @coachajkings attributes it to Bill Parcells.",
+      "source": "https://x.com/coachajkings/status/2086784123775979981"
+    },
+    {
+      "id": "yellow-004",
+      "category": "yellow",
+      "difficulty": "medium",
+      "questionText": "Nick Saban: \"Negative experiences without _____ kill morale.\"",
+      "answerText": "Teaching",
+      "tidbits": "Shared by @GregBerge: players will fail and make mistakes; the question is what coaches do with it.",
+      "source": "https://x.com/GregBerge/status/2113835669562839175"
+    },
+    {
+      "id": "yellow-005",
+      "category": "yellow",
+      "difficulty": "medium",
+      "questionText": "Sean McVay: \"Winning is a _____; let's make it ours.\"",
+      "answerText": "Habit",
+      "tidbits": "Shared by @GregBerge alongside '6 Habits of Winners.'",
+      "source": "https://x.com/GregBerge/status/2041717038498906426"
+    },
+    {
+      "id": "yellow-006",
+      "category": "yellow",
+      "difficulty": "hard",
+      "questionText": "Mike Vrabel on building a program: \"My goal was to build a program that you guys and the coaches and the staff wanted to be a part of, that they wanted to _____, and that you were proud of.\"",
+      "answerText": "Protect",
+      "tidbits": "@coachajkings: 'Your culture is reinforced by how you act and what you tolerate.'",
+      "source": "https://x.com/coachajkings/status/1990083248538403291"
+    },
+    {
+      "id": "purple-001",
+      "category": "purple",
+      "difficulty": "easy",
+      "questionText": "Coach K on getting beaten badly: \"When you're getting your butt kicked, it's called changing a _____.\"",
+      "answerText": "Limit",
+      "tidbits": "Coach K argues kids learn by pushing past limits rather than being shielded from failure.",
+      "source": "https://x.com/coachajkings/status/2078822411651436753"
+    },
+    {
+      "id": "purple-002",
+      "category": "purple",
+      "difficulty": "easy",
+      "questionText": "A viral Little League World Series mound visit: \"If you walk the next 5 batters Jesus is still lord, if you strikeout the next 5 batters Jesus is still _____.\"",
+      "answerText": "Lord",
+      "tidbits": "The bookmark calls it 'the greatest LL mound visit of all time.'",
+      "source": "https://x.com/RyanF786/status/2087724860264874309"
+    },
+    {
+      "id": "purple-003",
+      "category": "purple",
+      "difficulty": "medium",
+      "questionText": "Coach Shep: \"You gotta stop living in the past. You can't unscramble _____!\"",
+      "answerText": "Eggs",
+      "tidbits": "Shared by @GregBerge as 'Pure Coaching GOLD from @Shep71.'",
+      "source": "https://x.com/GregBerge/status/2048004570983329926"
+    },
+    {
+      "id": "purple-004",
+      "category": "purple",
+      "difficulty": "medium",
+      "questionText": "Kobe Bryant, asked what characteristic all elite athletes share, answered 'storytelling': \"Tell yourself, don't _____ to yourself.\"",
+      "answerText": "Listen",
+      "tidbits": "The post ties this to athletes adopting an alter ego, the 'Batman Effect.'",
+      "source": "https://x.com/steeder10/status/2019084191854715137"
+    },
+    {
+      "id": "purple-005",
+      "category": "purple",
+      "difficulty": "medium",
+      "questionText": "Michael Phelps said the biggest thing that separated him was his mental game. His coach Bob Bowman said the brain cannot distinguish between reality and something that is vividly what?",
+      "answerText": "Visualized",
+      "tidbits": "Bowman: 'By the time Michael steps up on the block at the Olympics, he's swum that race hundreds of times in his mind.'",
+      "source": "https://x.com/jaynitx/status/2078157268357685620"
+    },
+    {
+      "id": "purple-006",
+      "category": "purple",
+      "difficulty": "hard",
+      "questionText": "In his 2024 Dartmouth commencement speech, Roger Federer said he won nearly 80% of his singles matches. About what percentage of the individual points he played did he win?",
+      "answerText": "54%",
+      "tidbits": "Federer's lesson: even the best lose almost half their points, so don't dwell on the last one.",
+      "source": "https://x.com/newstart_2024/status/2062638349408673959"
+    },
+    {
+      "id": "green-001",
+      "category": "green",
+      "difficulty": "easy",
+      "questionText": "Jensen Huang, Nvidia CEO: \"If you want to be successful, I would encourage you to grow a tolerance for _____.\"",
+      "answerText": "Failure",
+      "tidbits": "Bookmark from @readswithravi.",
+      "source": "https://x.com/readswithravi/status/2080724439159754963"
+    },
+    {
+      "id": "green-002",
+      "category": "green",
+      "difficulty": "easy",
+      "questionText": "Peter Thiel: \"Strategy is just euphemism for _____.\"",
+      "answerText": "Procrastination",
+      "tidbits": "The bookmark adds: 'the best strategy is simply to execute.'",
+      "source": "https://x.com/BoringBiz_/status/2003323096485548172"
+    },
+    {
+      "id": "green-003",
+      "category": "green",
+      "difficulty": "medium",
+      "questionText": "In a 2015 Columbia commencement speech, Ben Horowitz told graduates not to follow their passion. What did he tell them to follow instead?",
+      "answerText": "Your contribution",
+      "tidbits": "Horowitz: 'Find the thing that you're great at, put that into the world, contribute to others... That is the thing to follow.'",
+      "source": "https://x.com/StartupArchive_/status/1995112896116961705"
+    },
+    {
+      "id": "green-004",
+      "category": "green",
+      "difficulty": "medium",
+      "questionText": "Steve Jobs said the greatest people are self-managing and need a common vision. What did he call the most important job of someone like himself?",
+      "answerText": "Recruiting",
+      "tidbits": "Jobs: 'I consider the most important job of someone like myself is recruiting.'",
+      "source": "https://x.com/StartupArchive_/status/1855231680237474259"
+    },
+    {
+      "id": "green-005",
+      "category": "green",
+      "difficulty": "medium",
+      "questionText": "Peter Thiel: \"Instead of pursuing many-sided mediocrity and calling it 'well-roundedness,' a definite person determines the one best thing to do and then _____ it.\"",
+      "answerText": "Does",
+      "tidbits": "Bookmark from @BenWilsonTweets.",
+      "source": "https://x.com/BenWilsonTweets/status/1983171718161244201"
+    },
+    {
+      "id": "green-006",
+      "category": "green",
+      "difficulty": "hard",
+      "questionText": "Elon Musk's advice for young people begins: \"try to be useful.\" Which should be greater: what you contribute, or what you consume?",
+      "answerText": "Contribute",
+      "tidbits": "His list: (i) try to be useful; contribute > consume; (ii) learn as much as possible; (iii) find the overlap between talent and enjoyment; (iv) think positive-sum; (v) apply the mental tools of physics.",
+      "source": "https://x.com/BUILD_OR_DIE/status/1721343132921462822"
+    },
+    {
+      "id": "orange-001",
+      "category": "orange",
+      "difficulty": "easy",
+      "questionText": "Bill Belichick: \"You experience the Pain of _____ or the Pain of Failure. It's pain either way.\"",
+      "answerText": "Preparation",
+      "tidbits": "'You have to decide if you want pain at the beginning or pain at the end.'",
+      "source": "https://x.com/MLFootball/status/2033998937514725736"
+    },
+    {
+      "id": "orange-002",
+      "category": "orange",
+      "difficulty": "easy",
+      "questionText": "At Michigan, backup QB Tom Brady got only 2 practice reps while the starter got 20. Which sports psychologist told him to make those 2 reps as perfect as he could?",
+      "answerText": "Greg Harden",
+      "tidbits": "Brady: 'It went from 2 reps to getting 4 reps because those 2 were pretty good.'",
+      "source": "https://x.com/coachajkings/status/2043319560003097022"
+    },
+    {
+      "id": "orange-003",
+      "category": "orange",
+      "difficulty": "medium",
+      "questionText": "Explaining why he never panicked when the Patriots fell behind 28-3 in Super Bowl LI, Bill Belichick said his team felt it had control of the _____, even though it didn't have control of the score.",
+      "answerText": "Game",
+      "tidbits": "Belichick: 'Sometimes you play a game and you feel like you have control of the game, but you don't have control of the score.'",
+      "source": "https://x.com/12gee_man/status/2128873570499514536"
+    },
+    {
+      "id": "orange-004",
+      "category": "orange",
+      "difficulty": "medium",
+      "questionText": "Drew Brees says a 2003 film session changed his career. After he said he 'couldn't see' a wide-open receiver, his coach glared at him and said what five words?",
+      "answerText": "It's your job to see",
+      "tidbits": "The coach was Marty Schottenheimer. Brees says he never made that excuse again and believes he might not have reached the Hall of Fame otherwise.",
+      "source": "https://x.com/JoshChambers/status/2086534455108473048"
+    },
+    {
+      "id": "orange-005",
+      "category": "orange",
+      "difficulty": "medium",
+      "questionText": "A former Patriots receiver said what made Tom Brady great wasn't his arm talent but his mind, praising Brady's ability to compartmentalize \u2014 even when Brady's mom was battling cancer, \"you couldn't tell when he was at work.\" Who said this?",
+      "answerText": "Julian Edelman",
+      "choices": [
+        "Rob Gronkowski",
+        "Julian Edelman",
+        "Wes Welker",
+        "Danny Amendola"
+      ],
+      "correctChoiceIndex": 1,
+      "tidbits": "Edelman recalled that even when Brady's mother was battling cancer, 'you couldn't tell when he was at work.'",
+      "source": "https://x.com/JoshChambers/status/2129221881697825187"
+    },
+    {
+      "id": "orange-006",
+      "category": "orange",
+      "difficulty": "hard",
+      "questionText": "Steve Kerr told a story about inviting Roger Federer to speak to the Warriors in China in 2017. Which Warriors star asked Federer how he had sustained success for 20 years?",
+      "answerText": "Draymond Green",
+      "tidbits": "Federer's answer surprised them: a daily routine of family breakfasts, school drop-offs, about two hours of practice, and dinner together. 'Man, that was just a great day.'",
+      "source": "https://x.com/JoshChambers/status/2096776782993055746"
+    }
+  ]
+}
