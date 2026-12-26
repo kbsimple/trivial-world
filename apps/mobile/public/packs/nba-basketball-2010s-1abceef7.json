@@ -1,0 +1,506 @@
+{
+  "metadata": {
+    "id": "1abceef7-6b88-4c4c-961f-ab0bcf594b16",
+    "name": "NBA Basketball (2010s)",
+    "description": "The 2010-2019 NBA decade \u2014 the Heatles, Spurs motion offense, Warriors dynasty, Cleveland's 3-1 comeback, iconic shots, MVPs, and unforgettable draft classes.",
+    "version": "1.0.0",
+    "author": "Trivial World Team",
+    "createdAt": "2026-12-26T06:09:55.000Z",
+    "updatedAt": "2026-12-26T06:09:55.000Z",
+    "categoryCounts": {
+      "blue": 10,
+      "pink": 10,
+      "yellow": 10,
+      "purple": 10,
+      "green": 10,
+      "orange": 10
+    },
+    "totalQuestions": 60,
+    "checksum": "ea6d5c05a2f24d0893c10024ead9be3d2f77471593b6fe1168b1fe0f6f76d1c5",
+    "schemaVersion": "1.0.0",
+    "contentEncoding": "identity",
+    "size": 23018
+  },
+  "questions": [
+    {
+      "id": "blue-001",
+      "category": "blue",
+      "difficulty": "easy",
+      "questionText": "At which Oakland arena did the Golden State Warriors win three championships during the 2010s?",
+      "answerText": "Oracle Arena",
+      "tidbits": "Known as 'Roaracle' for its deafening playoff crowd, Oracle Arena hosted the Warriors from 1971 to 2019."
+    },
+    {
+      "id": "blue-002",
+      "category": "blue",
+      "difficulty": "easy",
+      "questionText": "Which Canadian franchise won its first NBA championship in 2019?",
+      "answerText": "Toronto Raptors",
+      "tidbits": "Toronto defeated Golden State in six games in the 2019 NBA Finals."
+    },
+    {
+      "id": "blue-003",
+      "category": "blue",
+      "difficulty": "easy",
+      "questionText": "Which franchise relocated from New Jersey to Brooklyn in 2012?",
+      "answerText": "The Nets",
+      "tidbits": "The Brooklyn Nets opened Barclays Center in November 2012 after 35 seasons in New Jersey."
+    },
+    {
+      "id": "blue-004",
+      "category": "blue",
+      "difficulty": "medium",
+      "questionText": "In 2013, the New Orleans NBA franchise changed its nickname from the Hornets to what?",
+      "answerText": "The Pelicans",
+      "tidbits": "That move freed up the Hornets name for Charlotte to reclaim in 2014."
+    },
+    {
+      "id": "blue-005",
+      "category": "blue",
+      "difficulty": "medium",
+      "questionText": "Which Miami arena hosted the Heat during LeBron James, Dwyane Wade, and Chris Bosh's four straight Finals runs?",
+      "answerText": "American Airlines Arena",
+      "tidbits": "The arena opened in 1999 and was later renamed Kaseya Center."
+    },
+    {
+      "id": "blue-006",
+      "category": "blue",
+      "difficulty": "medium",
+      "questionText": "Which franchise did the Charlotte Bobcats rebrand back to in 2014?",
+      "answerText": "Charlotte Hornets",
+      "tidbits": "Charlotte regained the original Hornets name and franchise history from 1988 to 2002."
+    },
+    {
+      "id": "blue-007",
+      "category": "blue",
+      "difficulty": "medium",
+      "questionText": "In 2010, LeBron James announced his move to Miami in a televised ESPN special filmed at a Boys & Girls Club in which Connecticut town?",
+      "answerText": "Greenwich",
+      "tidbits": "The Decision aired on July 8, 2010, and raised millions for the Boys & Girls Clubs of America."
+    },
+    {
+      "id": "blue-008",
+      "category": "blue",
+      "difficulty": "medium",
+      "questionText": "Which arena in Cleveland hosted Game 3, Game 4, and Game 6 of the 2016 NBA Finals?",
+      "answerText": "Quicken Loans Arena",
+      "tidbits": "Known as 'The Q,' the arena was renamed Rocket Mortgage FieldHouse in 2019."
+    },
+    {
+      "id": "blue-009",
+      "category": "blue",
+      "difficulty": "hard",
+      "questionText": "In which Oklahoma City arena did the Thunder host the 2012 NBA Finals against the Miami Heat?",
+      "answerText": "Chesapeake Energy Arena",
+      "tidbits": "Now called Paycom Center, the venue was famously loud during the Durant-Westbrook-Harden era."
+    },
+    {
+      "id": "blue-010",
+      "category": "blue",
+      "difficulty": "hard",
+      "questionText": "In 2019, the NBA Finals featured a game outside the United States for the first time in which Toronto arena?",
+      "answerText": "Scotiabank Arena",
+      "tidbits": "Formerly known as Air Canada Centre, Scotiabank Arena hosted Games 1, 2, and 5 of the 2019 Finals."
+    },
+    {
+      "id": "pink-001",
+      "category": "pink",
+      "difficulty": "easy",
+      "questionText": "What famous nickname was given to Golden State's backcourt duo of Stephen Curry and Klay Thompson?",
+      "answerText": "The Splash Brothers",
+      "tidbits": "The nickname was coined in 2012 to celebrate their historic three-point shooting."
+    },
+    {
+      "id": "pink-002",
+      "category": "pink",
+      "difficulty": "easy",
+      "questionText": "What viral nickname described Jeremy Lin's February 2012 breakout run with the New York Knicks?",
+      "answerText": "Linsanity",
+      "tidbits": "Lin scored 38 points against Kobe Bryant's Lakers during the peak of Linsanity."
+    },
+    {
+      "id": "pink-003",
+      "category": "pink",
+      "difficulty": "easy",
+      "questionText": "What nickname did the Los Angeles Clippers earn in the 2010s with Chris Paul, Blake Griffin, and DeAndre Jordan?",
+      "answerText": "Lob City",
+      "tidbits": "Blake Griffin reportedly coined the phrase immediately after learning Chris Paul was traded to the Clippers in 2011."
+    },
+    {
+      "id": "pink-004",
+      "category": "pink",
+      "difficulty": "medium",
+      "questionText": "Which Milwaukee Bucks star earned the nickname 'The Greek Freak' and won his first MVP award in 2019?",
+      "answerText": "Giannis Antetokounmpo",
+      "tidbits": "Drafted 15th overall in 2013, Giannis went on to win back-to-back MVPs in 2019 and 2020."
+    },
+    {
+      "id": "pink-005",
+      "category": "pink",
+      "difficulty": "medium",
+      "questionText": "What motto became synonymous with Sam Hinkie's rebuilding era with the Philadelphia 76ers?",
+      "answerText": "Trust the Process",
+      "tidbits": "Joel Embiid even adopted 'The Process' as his own nickname."
+    },
+    {
+      "id": "pink-006",
+      "category": "pink",
+      "difficulty": "medium",
+      "questionText": "Which bearded Houston Rockets guard won the 2018 NBA MVP award?",
+      "answerText": "James Harden",
+      "tidbits": "Harden led the league in scoring three straight seasons from 2017-18 through 2019-20."
+    },
+    {
+      "id": "pink-007",
+      "category": "pink",
+      "difficulty": "medium",
+      "questionText": "What five-word rallying cry did LeBron James scream into the camera right after winning the 2016 NBA Finals?",
+      "answerText": "Cleveland, this is for you!",
+      "tidbits": "LeBron's emotional postgame cry ended Cleveland's 52-year major pro sports championship drought."
+    },
+    {
+      "id": "pink-008",
+      "category": "pink",
+      "difficulty": "medium",
+      "questionText": "Which 2011 NBA Slam Dunk Contest winner jumped over the hood of a Kia Optima to win the trophy?",
+      "answerText": "Blake Griffin",
+      "tidbits": "Baron Davis tossed the alley-oop pass through the car's sunroof."
+    },
+    {
+      "id": "pink-009",
+      "category": "pink",
+      "difficulty": "hard",
+      "questionText": "Which Warriors lineup featuring Draymond Green at center was nicknamed the 'Death Lineup'?",
+      "answerText": "Curry, Thompson, Iguodala, Barnes, and Green",
+      "tidbits": "When Kevin Durant replaced Harrison Barnes in 2016, the upgraded unit was nicknamed the 'Hamptons Five.'"
+    },
+    {
+      "id": "pink-010",
+      "category": "pink",
+      "difficulty": "hard",
+      "questionText": "What was the nickname of the Memphis Grizzlies' physical, defense-first era led by Marc Gasol, Zach Randolph, Mike Conley, and Tony Allen?",
+      "answerText": "Grit and Grind",
+      "tidbits": "Tony Allen coined the phrase in a 2011 postgame interview, and it became the franchise's identity."
+    },
+    {
+      "id": "yellow-001",
+      "category": "yellow",
+      "difficulty": "easy",
+      "questionText": "Which team won the 2011 NBA Championship by upsetting the Miami Heat in six games?",
+      "answerText": "Dallas Mavericks",
+      "tidbits": "Dirk Nowitzki won Finals MVP, securing the franchise's first and only title."
+    },
+    {
+      "id": "yellow-002",
+      "category": "yellow",
+      "difficulty": "easy",
+      "questionText": "Which franchise won the 2016 NBA Championship after becoming the first team to rally from a 3-1 Finals deficit?",
+      "answerText": "Cleveland Cavaliers",
+      "tidbits": "Cleveland defeated the 73-9 Golden State Warriors in seven games."
+    },
+    {
+      "id": "yellow-003",
+      "category": "yellow",
+      "difficulty": "easy",
+      "questionText": "Which player won two NBA Championships and two Finals MVPs with the Golden State Warriors in 2017 and 2018?",
+      "answerText": "Kevin Durant",
+      "tidbits": "Durant signed with Golden State as a free agent in July 2016 after nine seasons with the Thunder/SuperSonics."
+    },
+    {
+      "id": "yellow-004",
+      "category": "yellow",
+      "difficulty": "medium",
+      "questionText": "Which team won the 2010 NBA Championship by defeating the Boston Celtics in Game 7?",
+      "answerText": "Los Angeles Lakers",
+      "tidbits": "It was Kobe Bryant's fifth and final championship and his second straight Finals MVP."
+    },
+    {
+      "id": "yellow-005",
+      "category": "yellow",
+      "difficulty": "medium",
+      "questionText": "Which team won the 2014 NBA Championship with a record-setting team passing attack against the Miami Heat?",
+      "answerText": "San Antonio Spurs",
+      "tidbits": "San Antonio won the series 4-1 with the largest average point differential (+14.0) in NBA Finals history."
+    },
+    {
+      "id": "yellow-006",
+      "category": "yellow",
+      "difficulty": "medium",
+      "questionText": "Which player did the San Antonio Spurs trade to the Toronto Raptors in July 2018 for DeMar DeRozan?",
+      "answerText": "Kawhi Leonard",
+      "tidbits": "Leonard delivered Toronto's first championship in his lone season there before signing with the Clippers."
+    },
+    {
+      "id": "yellow-007",
+      "category": "yellow",
+      "difficulty": "medium",
+      "questionText": "Which NBA Finals MVP won the award in 2015 after moving into the starting lineup in Game 4 to guard LeBron James?",
+      "answerText": "Andre Iguodala",
+      "tidbits": "Iguodala became the first Finals MVP in NBA history who did not start a single regular-season game that year."
+    },
+    {
+      "id": "yellow-008",
+      "category": "yellow",
+      "difficulty": "medium",
+      "questionText": "Why was the 2011-12 NBA regular season shortened from 82 games to 66 games?",
+      "answerText": "An NBA lockout",
+      "tidbits": "The lockout lasted 161 days before games tipped off on Christmas Day 2011."
+    },
+    {
+      "id": "yellow-009",
+      "category": "yellow",
+      "difficulty": "hard",
+      "questionText": "Which veteran coach guided the Golden State Warriors to three titles in the 2010s after being hired in 2014?",
+      "answerText": "Steve Kerr",
+      "tidbits": "Kerr won 67 games in his rookie coaching season in 2014-15 and 73 games the next year."
+    },
+    {
+      "id": "yellow-010",
+      "category": "yellow",
+      "difficulty": "hard",
+      "questionText": "Which general manager traded James Harden from Oklahoma City to Houston in October 2012?",
+      "answerText": "Sam Presti",
+      "tidbits": "The Thunder sent Harden to Houston for Kevin Martin, Jeremy Lamb, and draft picks after contract extension talks stalled."
+    },
+    {
+      "id": "purple-001",
+      "category": "purple",
+      "difficulty": "easy",
+      "questionText": "Which Miami Heat guard hit the game-tying corner three-pointer with 5.2 seconds left in Game 6 of the 2013 NBA Finals?",
+      "answerText": "Ray Allen",
+      "tidbits": "Chris Bosh grabbed the offensive rebound and kicked it out to Allen, whose shot forced overtime and saved Miami's season."
+    },
+    {
+      "id": "purple-002",
+      "category": "purple",
+      "difficulty": "easy",
+      "questionText": "Which Cleveland Cavaliers point guard hit the go-ahead three-pointer over Stephen Curry in the final minute of Game 7 of the 2016 Finals?",
+      "answerText": "Kyrie Irving",
+      "tidbits": "Irving's step-back three with 53 seconds left broke an 89-89 tie."
+    },
+    {
+      "id": "purple-003",
+      "category": "purple",
+      "difficulty": "easy",
+      "questionText": "Which Portland Trail Blazers guard waved goodbye to the Oklahoma City Thunder after hitting a 37-foot series-winning three in 2019?",
+      "answerText": "Damian Lillard",
+      "tidbits": "Lillard scored 50 points in Game 5 of that 2019 first-round series."
+    },
+    {
+      "id": "purple-004",
+      "category": "purple",
+      "difficulty": "medium",
+      "questionText": "Which player's four-bounce corner buzzer-beater eliminated the Philadelphia 76ers in Game 7 of the 2019 Eastern Conference Semifinals?",
+      "answerText": "Kawhi Leonard",
+      "tidbits": "It was the first Game 7 buzzer-beater in NBA playoff history."
+    },
+    {
+      "id": "purple-005",
+      "category": "purple",
+      "difficulty": "medium",
+      "questionText": "Whose layup did LeBron James famously chase down and pin against the backboard in the final two minutes of Game 7 of the 2016 Finals?",
+      "answerText": "Andre Iguodala",
+      "tidbits": "Known simply as 'The Block,' LeBron sprinted at roughly 20 mph to preserve the 89-89 tie."
+    },
+    {
+      "id": "purple-006",
+      "category": "purple",
+      "difficulty": "medium",
+      "questionText": "How many points did Kobe Bryant score in his final NBA game against the Utah Jazz on April 13, 2016?",
+      "answerText": "60",
+      "tidbits": "Bryant scored 23 points in the fourth quarter to lead a Lakers comeback win at Staples Center."
+    },
+    {
+      "id": "purple-007",
+      "category": "purple",
+      "difficulty": "medium",
+      "questionText": "Which young Chicago Bulls point guard became the youngest MVP in NBA history in 2011 at age 22?",
+      "answerText": "Derrick Rose",
+      "tidbits": "Rose led Chicago to a league-best 62-20 record in 2010-11."
+    },
+    {
+      "id": "purple-008",
+      "category": "purple",
+      "difficulty": "medium",
+      "questionText": "Which Cleveland guard mistakenly dribbled out the clock at the end of regulation in Game 1 of the 2018 NBA Finals thinking the Cavs were ahead?",
+      "answerText": "J.R. Smith",
+      "tidbits": "Smith grabbed George Hill's missed free throw with the score tied 107-107, and Golden State won in overtime."
+    },
+    {
+      "id": "purple-009",
+      "category": "purple",
+      "difficulty": "hard",
+      "questionText": "Who was the first unanimous NBA MVP in league history, winning all 131 first-place votes in 2016?",
+      "answerText": "Stephen Curry",
+      "tidbits": "Curry led the NBA in both scoring (30.1 PPG) and steals (2.1 SPG) while making 402 three-pointers."
+    },
+    {
+      "id": "purple-010",
+      "category": "purple",
+      "difficulty": "hard",
+      "questionText": "Which 2016 NBA Slam Dunk Contest duel between Aaron Gordon and Zach LaVine ended with LaVine winning in how many overtime dunk-offs?",
+      "answerText": "Two",
+      "tidbits": "Gordon's sit-down dunk over Stuff the Magic Dragon became one of the most iconic dunks in contest history."
+    },
+    {
+      "id": "green-001",
+      "category": "green",
+      "difficulty": "easy",
+      "questionText": "What record-breaking regular-season win-loss record did the Golden State Warriors post in 2015-16?",
+      "answerText": "73-9",
+      "tidbits": "Golden State broke the 1995-96 Chicago Bulls' 72-10 mark on the final night of the regular season."
+    },
+    {
+      "id": "green-002",
+      "category": "green",
+      "difficulty": "easy",
+      "questionText": "Which Oklahoma City Thunder guard became the first player since Oscar Robertson to average a triple-double for a full season in 2016-17?",
+      "answerText": "Russell Westbrook",
+      "tidbits": "Westbrook averaged 31.6 points, 10.7 rebounds, and 10.4 assists and won the 2017 MVP award."
+    },
+    {
+      "id": "green-003",
+      "category": "green",
+      "difficulty": "easy",
+      "questionText": "How many three-pointers did Stephen Curry make during his 2015-16 regular season, becoming the first player to surpass 400?",
+      "answerText": "402",
+      "tidbits": "Curry shattered his own previous single-season record of 286 set just one year earlier."
+    },
+    {
+      "id": "green-004",
+      "category": "green",
+      "difficulty": "medium",
+      "questionText": "How many points did Klay Thompson score in an NBA-record single quarter against the Sacramento Kings in January 2015?",
+      "answerText": "37",
+      "tidbits": "Thompson went 13-for-13 from the field and 9-for-9 from three in the third quarter."
+    },
+    {
+      "id": "green-005",
+      "category": "green",
+      "difficulty": "medium",
+      "questionText": "Which Warriors guard set the NBA single-game record with 14 three-pointers against the Chicago Bulls in October 2018?",
+      "answerText": "Klay Thompson",
+      "tidbits": "Thompson broke Stephen Curry's previous mark of 13 threes in just 27 minutes of play."
+    },
+    {
+      "id": "green-006",
+      "category": "green",
+      "difficulty": "medium",
+      "questionText": "How many consecutive games did the 2012-13 Miami Heat win during the second-longest winning streak in NBA history?",
+      "answerText": "27",
+      "tidbits": "Only the 1971-72 Los Angeles Lakers (33 straight) have ever had a longer single-season streak."
+    },
+    {
+      "id": "green-007",
+      "category": "green",
+      "difficulty": "medium",
+      "questionText": "In the 2016 NBA Finals, LeBron James became the first player in Finals history to lead both teams in all five major statistical categories. Name those five categories.",
+      "answerText": "Points, rebounds, assists, steals, and blocks",
+      "tidbits": "LeBron averaged 29.7 points, 11.3 rebounds, 8.9 assists, 2.6 steals, and 2.3 blocks across the seven-game series."
+    },
+    {
+      "id": "green-008",
+      "category": "green",
+      "difficulty": "medium",
+      "questionText": "How many consecutive missed three-pointers did the Houston Rockets shoot in Game 7 of the 2018 Western Conference Finals?",
+      "answerText": "27",
+      "tidbits": "Houston went 7-for-44 from deep overall in a 101-92 loss to Golden State."
+    },
+    {
+      "id": "green-009",
+      "category": "green",
+      "difficulty": "hard",
+      "questionText": "Which Phoenix Suns guard scored 70 points against the Boston Celtics in March 2017 at just 20 years old?",
+      "answerText": "Devin Booker",
+      "tidbits": "Booker became the youngest player in NBA history to score 60 or more points in a game."
+    },
+    {
+      "id": "green-010",
+      "category": "green",
+      "difficulty": "hard",
+      "questionText": "In 2014-15, which Atlanta Hawks starting lineup won Eastern Conference Player of the Month together as all five starters?",
+      "answerText": "Jeff Teague, Kyle Korver, DeMarre Carroll, Paul Millsap, and Al Horford",
+      "tidbits": "Atlanta went 17-0 in January 2015, the first team ever to go undefeated across 17 games in a calendar month."
+    },
+    {
+      "id": "orange-001",
+      "category": "orange",
+      "difficulty": "easy",
+      "questionText": "Who was selected first overall in the 2012 NBA Draft by the New Orleans Hornets?",
+      "answerText": "Anthony Davis",
+      "tidbits": "Davis led Kentucky to the 2012 NCAA championship before being drafted No. 1."
+    },
+    {
+      "id": "orange-002",
+      "category": "orange",
+      "difficulty": "easy",
+      "questionText": "Who was selected first overall in the 2011 NBA Draft by the Cleveland Cavaliers?",
+      "answerText": "Kyrie Irving",
+      "tidbits": "Irving won Rookie of the Year in 2012 after playing just 11 college games at Duke."
+    },
+    {
+      "id": "orange-003",
+      "category": "orange",
+      "difficulty": "easy",
+      "questionText": "Who was selected first overall in the 2019 NBA Draft by the New Orleans Pelicans?",
+      "answerText": "Zion Williamson",
+      "tidbits": "Ja Morant went second overall to Memphis in the same 2019 draft."
+    },
+    {
+      "id": "orange-004",
+      "category": "orange",
+      "difficulty": "medium",
+      "questionText": "Which Slovenian guard won 2019 NBA Rookie of the Year after being traded on draft night from Atlanta to Dallas for Trae Young?",
+      "answerText": "Luka Doncic",
+      "tidbits": "Doncic was drafted third overall in 2018 after winning EuroLeague MVP with Real Madrid."
+    },
+    {
+      "id": "orange-005",
+      "category": "orange",
+      "difficulty": "medium",
+      "questionText": "How many consecutive NBA Finals did LeBron James reach during the 2010s (from 2011 to 2018)?",
+      "answerText": "Eight",
+      "tidbits": "He reached four straight with Miami (2011-2014) and four straight with Cleveland (2015-2018)."
+    },
+    {
+      "id": "orange-006",
+      "category": "orange",
+      "difficulty": "medium",
+      "questionText": "Who won NBA Defensive Player of the Year in both 2015 and 2016?",
+      "answerText": "Kawhi Leonard",
+      "tidbits": "Leonard became the first non-center to win back-to-back Defensive Player of the Year awards since Dennis Rodman."
+    },
+    {
+      "id": "orange-007",
+      "category": "orange",
+      "difficulty": "medium",
+      "questionText": "Which 2010 NBA Draft No. 1 overall pick spent nine seasons with the Washington Wizards?",
+      "answerText": "John Wall",
+      "tidbits": "Wall was a five-time All-Star and won the 2014 NBA Slam Dunk Contest."
+    },
+    {
+      "id": "orange-008",
+      "category": "orange",
+      "difficulty": "medium",
+      "questionText": "Which 2013 NBA Draft No. 1 overall pick by Cleveland is widely considered one of the biggest draft busts of the decade?",
+      "answerText": "Anthony Bennett",
+      "tidbits": "Bennett played just four NBA seasons across four teams."
+    },
+    {
+      "id": "orange-009",
+      "category": "orange",
+      "difficulty": "hard",
+      "questionText": "Which 2014 second-round pick (41st overall) was drafted by Denver during a Taco Bell commercial and later became a multi-time MVP?",
+      "answerText": "Nikola Jokic",
+      "tidbits": "Jokic joined the Nuggets in 2015 and earned his first All-Star selection in 2019."
+    },
+    {
+      "id": "orange-010",
+      "category": "orange",
+      "difficulty": "hard",
+      "questionText": "Who won the 2017 NBA Sixth Man of the Year award while playing for the Houston Rockets?",
+      "answerText": "Eric Gordon",
+      "tidbits": "Gordon beat out teammate Lou Williams and Warriors forward Andre Iguodala for the 2017 trophy."
+    }
+  ]
+}

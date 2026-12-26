@@ -1,0 +1,506 @@
+{
+  "metadata": {
+    "id": "c6dcd673-0aac-47f8-8ec8-2d0bd8d0e5ed",
+    "name": "Metabolism",
+    "description": "Cellular respiration, ATP, macronutrient pathways, metabolic hormones, BMR and TDEE, exercise adaptations, and metabolism myths vs. science.",
+    "version": "1.0.0",
+    "author": "Trivial World Team",
+    "createdAt": "2026-12-26T06:09:55.000Z",
+    "updatedAt": "2026-12-26T06:09:55.000Z",
+    "categoryCounts": {
+      "blue": 10,
+      "pink": 10,
+      "yellow": 10,
+      "purple": 10,
+      "green": 10,
+      "orange": 10
+    },
+    "totalQuestions": 60,
+    "checksum": "711cddd4154bbbb79721f8500bc9c7bb2a8e18824cbb4146a24609adcb5104e3",
+    "schemaVersion": "1.0.0",
+    "contentEncoding": "identity",
+    "size": 24689
+  },
+  "questions": [
+    {
+      "id": "blue-001",
+      "category": "blue",
+      "difficulty": "easy",
+      "questionText": "Which organelle inside human cells is known as the 'powerhouse of the cell' because it produces most of the body's ATP?",
+      "answerText": "Mitochondria",
+      "tidbits": "Mitochondria run the citric acid cycle and oxidative phosphorylation to generate large amounts of ATP."
+    },
+    {
+      "id": "blue-002",
+      "category": "blue",
+      "difficulty": "easy",
+      "questionText": "Which major organ is the primary hub for regulating blood glucose, storing glycogen, and synthesizing ketones?",
+      "answerText": "The liver",
+      "tidbits": "The liver acts as the body's metabolic traffic controller, releasing glucose during fasting and storing it after meals."
+    },
+    {
+      "id": "blue-003",
+      "category": "blue",
+      "difficulty": "easy",
+      "questionText": "Which organ in the abdomen contains beta cells that secrete insulin?",
+      "answerText": "The pancreas",
+      "tidbits": "The islets of Langerhans in the pancreas house both insulin-producing beta cells and glucagon-producing alpha cells."
+    },
+    {
+      "id": "blue-004",
+      "category": "blue",
+      "difficulty": "medium",
+      "questionText": "In which part of the cell does glycolysis take place?",
+      "answerText": "The cytoplasm (cytosol)",
+      "tidbits": "Because glycolysis occurs in the cytosol, it does not require mitochondria or oxygen."
+    },
+    {
+      "id": "blue-005",
+      "category": "blue",
+      "difficulty": "medium",
+      "questionText": "Which type of adipose (fat) tissue is rich in mitochondria and burns calories to generate heat?",
+      "answerText": "Brown fat (brown adipose tissue)",
+      "tidbits": "Brown fat uses uncoupling protein-1 (UCP1) to release energy as heat rather than storing it as ATP."
+    },
+    {
+      "id": "blue-006",
+      "category": "blue",
+      "difficulty": "medium",
+      "questionText": "Which butterfly-shaped gland in the neck sets the body's overall baseline metabolic rate through T3 and T4 hormones?",
+      "answerText": "The thyroid gland",
+      "tidbits": "Hypothyroidism slows basal metabolic rate, while hyperthyroidism accelerates it."
+    },
+    {
+      "id": "blue-007",
+      "category": "blue",
+      "difficulty": "medium",
+      "questionText": "Which organ consumes roughly 20% of the body's resting energy despite making up only about 2% of total body weight?",
+      "answerText": "The brain",
+      "tidbits": "At rest, the brain relies heavily on glucose \u2014 and can adapt to use ketone bodies during prolonged fasting."
+    },
+    {
+      "id": "blue-008",
+      "category": "blue",
+      "difficulty": "medium",
+      "questionText": "Where in the body is the largest total quantity of glycogen stored?",
+      "answerText": "Skeletal muscle",
+      "tidbits": "While the liver has a higher concentration of glycogen, skeletal muscle stores roughly 300-500 grams because of its larger total mass."
+    },
+    {
+      "id": "blue-009",
+      "category": "blue",
+      "difficulty": "hard",
+      "questionText": "Across which specific mitochondrial membrane is the proton gradient established to drive ATP synthase?",
+      "answerText": "The inner mitochondrial membrane",
+      "tidbits": "The electron transport chain pumps protons into the intermembrane space, creating the electrochemical gradient across the inner membrane."
+    },
+    {
+      "id": "blue-010",
+      "category": "blue",
+      "difficulty": "hard",
+      "questionText": "Which region of the brain integrates signals from leptin, ghrelin, and insulin to regulate hunger and energy expenditure?",
+      "answerText": "The hypothalamus",
+      "tidbits": "Specifically, the arcuate nucleus of the hypothalamus balances appetite-stimulating and appetite-suppressing neurons."
+    },
+    {
+      "id": "pink-001",
+      "category": "pink",
+      "difficulty": "easy",
+      "questionText": "What unit of energy is commonly used on food labels to measure the energy content of food?",
+      "answerText": "Calorie (kilocalorie)",
+      "tidbits": "One dietary Calorie (capital C) equals 1 kilocalorie, or 1,000 small scientific calories."
+    },
+    {
+      "id": "pink-002",
+      "category": "pink",
+      "difficulty": "easy",
+      "questionText": "Which macronutrient has the highest Thermic Effect of Food (TEF), burning roughly 20% to 30% of its calories during digestion?",
+      "answerText": "Protein",
+      "tidbits": "By comparison, carbohydrates have a TEF of about 5-10%, and dietary fats are around 0-3%."
+    },
+    {
+      "id": "pink-003",
+      "category": "pink",
+      "difficulty": "easy",
+      "questionText": "True or false: Eating late at night automatically turns food directly into body fat regardless of total daily calories.",
+      "answerText": "False",
+      "tidbits": "Body fat gain is governed primarily by total energy balance over time, though late eating can affect sleep and circadian rhythms."
+    },
+    {
+      "id": "pink-004",
+      "category": "pink",
+      "difficulty": "medium",
+      "questionText": "What does the acronym BMR stand for in metabolism and nutrition?",
+      "answerText": "Basal Metabolic Rate",
+      "tidbits": "BMR is the minimum energy your body needs at complete rest just to sustain vital functions like breathing and circulation."
+    },
+    {
+      "id": "pink-005",
+      "category": "pink",
+      "difficulty": "medium",
+      "questionText": "What does the acronym TDEE stand for?",
+      "answerText": "Total Daily Energy Expenditure",
+      "tidbits": "TDEE equals BMR plus the thermic effect of food, planned exercise, and non-exercise activity thermogenesis (NEAT)."
+    },
+    {
+      "id": "pink-006",
+      "category": "pink",
+      "difficulty": "medium",
+      "questionText": "What does the acronym NEAT stand for, referring to calories burned from fidgeting, walking, and daily movement outside formal workouts?",
+      "answerText": "Non-Exercise Activity Thermogenesis",
+      "tidbits": "NEAT can vary by hundreds of calories per day between individuals and plays a huge role in weight maintenance."
+    },
+    {
+      "id": "pink-007",
+      "category": "pink",
+      "difficulty": "medium",
+      "questionText": "Which component makes up the largest single share (typically 60% to 70%) of a sedentary adult's daily calorie burn?",
+      "answerText": "Basal Metabolic Rate (BMR)",
+      "tidbits": "Even if you sit still all day, your organs and cells burn the majority of your daily calories."
+    },
+    {
+      "id": "pink-008",
+      "category": "pink",
+      "difficulty": "medium",
+      "questionText": "True or false: Eating six small meals a day significantly speeds up your metabolism compared to eating three larger meals with the same total calories.",
+      "answerText": "False",
+      "tidbits": "Controlled studies show total thermic effect of food depends on total calories and macronutrients consumed, not meal frequency."
+    },
+    {
+      "id": "pink-009",
+      "category": "pink",
+      "difficulty": "hard",
+      "questionText": "According to large-scale doubly labeled water studies (Pontzer et al., 2021), around what age does adult fat-free-mass-adjusted metabolic rate actually begin to decline?",
+      "answerText": "Around age 60",
+      "tidbits": "Surprisingly, adjusted adult energy expenditure stays remarkably stable from age 20 through 60 before declining gradually."
+    },
+    {
+      "id": "pink-010",
+      "category": "pink",
+      "difficulty": "hard",
+      "questionText": "What phenomenon describes the greater-than-expected drop in resting energy expenditure and NEAT that occurs during prolonged calorie restriction?",
+      "answerText": "Adaptive thermogenesis (metabolic adaptation)",
+      "tidbits": "The body conserves energy during weight loss by subtly reducing fidgeting, hormone output, and cellular efficiency."
+    },
+    {
+      "id": "yellow-001",
+      "category": "yellow",
+      "difficulty": "easy",
+      "questionText": "Which German-born British biochemist discovered the citric acid cycle that bears his name?",
+      "answerText": "Hans Krebs",
+      "tidbits": "Hans Krebs won the 1953 Nobel Prize in Physiology or Medicine for elucidating the Krebs cycle."
+    },
+    {
+      "id": "yellow-002",
+      "category": "yellow",
+      "difficulty": "easy",
+      "questionText": "Which hormone was discovered in 1921 by Frederick Banting and Charles Best, transforming diabetes treatment?",
+      "answerText": "Insulin",
+      "tidbits": "Before insulin's discovery, Type 1 diabetes was almost always fatal."
+    },
+    {
+      "id": "yellow-003",
+      "category": "yellow",
+      "difficulty": "easy",
+      "questionText": "What two broad branches make up metabolism \u2014 one that builds molecules up and one that breaks them down?",
+      "answerText": "Anabolism and catabolism",
+      "tidbits": "Catabolism breaks down fuel to release energy; anabolism uses that energy to build proteins, tissues, and stores."
+    },
+    {
+      "id": "yellow-004",
+      "category": "yellow",
+      "difficulty": "medium",
+      "questionText": "Which 18th-century French chemist is called the 'Father of Nutrition and Metabolism' after showing respiration is a form of slow combustion?",
+      "answerText": "Antoine Lavoisier",
+      "tidbits": "Lavoisier used an ice calorimeter with Pierre-Simon Laplace to measure heat produced by a living guinea pig."
+    },
+    {
+      "id": "yellow-005",
+      "category": "yellow",
+      "difficulty": "medium",
+      "questionText": "Which British biochemist won the 1978 Nobel Prize for proposing the chemiosmotic theory of how proton gradients power ATP synthesis?",
+      "answerText": "Peter Mitchell",
+      "tidbits": "Initially controversial, Mitchell's chemiosmotic hypothesis became a cornerstone of modern cell biology."
+    },
+    {
+      "id": "yellow-006",
+      "category": "yellow",
+      "difficulty": "medium",
+      "questionText": "Which husband-and-wife Nobel laureates discovered the Cori cycle, showing how lactate from muscle is recycled into glucose in the liver?",
+      "answerText": "Carl and Gerty Cori",
+      "tidbits": "In 1947, Gerty Cori became the first woman to win the Nobel Prize in Physiology or Medicine."
+    },
+    {
+      "id": "yellow-007",
+      "category": "yellow",
+      "difficulty": "medium",
+      "questionText": "Which classic 1944-1945 study led by Ancel Keys documented how severe calorie restriction lowers basal metabolic rate and alters psychology?",
+      "answerText": "The Minnesota Starvation Experiment",
+      "tidbits": "Thirty-six volunteers lost about 25% of their body weight, showing a sharp drop in resting metabolic rate and voluntary movement."
+    },
+    {
+      "id": "yellow-008",
+      "category": "yellow",
+      "difficulty": "medium",
+      "questionText": "What is the gold-standard laboratory method for measuring free-living human daily energy expenditure using stable isotopes of hydrogen and oxygen?",
+      "answerText": "Doubly labeled water",
+      "tidbits": "By tracking how fast oxygen-18 and deuterium leave the body, scientists calculate carbon dioxide production and total calorie burn."
+    },
+    {
+      "id": "yellow-009",
+      "category": "yellow",
+      "difficulty": "hard",
+      "questionText": "Which American chemist developed the classic 4-9-4 calorie-per-gram factors for carbohydrates, fats, and proteins still used on food labels?",
+      "answerText": "Wilbur Olin Atwater",
+      "tidbits": "The Atwater system was established in the late 1890s using bomb calorimetry and human digestion studies."
+    },
+    {
+      "id": "yellow-010",
+      "category": "yellow",
+      "difficulty": "hard",
+      "questionText": "In 1994, Jeffrey Friedman's lab discovered which fat-cell hormone that signals long-term energy stores to the brain?",
+      "answerText": "Leptin",
+      "tidbits": "Named from the Greek word 'leptos' (thin), leptin decreases appetite when fat stores are plentiful."
+    },
+    {
+      "id": "purple-001",
+      "category": "purple",
+      "difficulty": "easy",
+      "questionText": "What does the abbreviation ATP stand for?",
+      "answerText": "Adenosine triphosphate",
+      "tidbits": "ATP is the universal energy currency of living cells, releasing energy when its terminal phosphate bond is cleaved."
+    },
+    {
+      "id": "purple-002",
+      "category": "purple",
+      "difficulty": "easy",
+      "questionText": "Which hormone secreted after eating lowers blood sugar by helping cells take up glucose?",
+      "answerText": "Insulin",
+      "tidbits": "Insulin promotes glucose uptake in muscle and fat cells and inhibits fat breakdown."
+    },
+    {
+      "id": "purple-003",
+      "category": "purple",
+      "difficulty": "easy",
+      "questionText": "Which hormone, often called the 'hunger hormone,' is released mainly by the stomach before meals to stimulate appetite?",
+      "answerText": "Ghrelin",
+      "tidbits": "Ghrelin levels rise during fasting and drop shortly after eating."
+    },
+    {
+      "id": "purple-004",
+      "category": "purple",
+      "difficulty": "medium",
+      "questionText": "Which pancreatic hormone opposes insulin by signaling the liver to break down glycogen and raise blood glucose?",
+      "answerText": "Glucagon",
+      "tidbits": "Glucagon protects the brain from low blood sugar between meals and during overnight fasting."
+    },
+    {
+      "id": "purple-005",
+      "category": "purple",
+      "difficulty": "medium",
+      "questionText": "What is the metabolic process of making brand-new glucose from non-carbohydrate sources like amino acids, lactate, and glycerol?",
+      "answerText": "Gluconeogenesis",
+      "tidbits": "Gluconeogenesis happens primarily in the liver (and partly in the kidneys) during fasting or low-carb states."
+    },
+    {
+      "id": "purple-006",
+      "category": "purple",
+      "difficulty": "medium",
+      "questionText": "What is the name of the storage form of glucose found in human liver and muscle cells?",
+      "answerText": "Glycogen",
+      "tidbits": "Glycogen is a branched polymer of glucose that can be rapidly mobilized for quick energy."
+    },
+    {
+      "id": "purple-007",
+      "category": "purple",
+      "difficulty": "medium",
+      "questionText": "What term describes the body's ability to smoothly switch between burning carbohydrates and burning fat depending on fuel availability?",
+      "answerText": "Metabolic flexibility",
+      "tidbits": "Healthy, active individuals switch easily to glucose after a carb-rich meal and to fatty acids during fasting or low-intensity exercise."
+    },
+    {
+      "id": "purple-008",
+      "category": "purple",
+      "difficulty": "medium",
+      "questionText": "Which stress hormone released by the adrenal glands raises blood glucose during prolonged stress or fasting?",
+      "answerText": "Cortisol",
+      "tidbits": "Cortisol stimulates gluconeogenesis and mobilizes amino acids and fatty acids for energy."
+    },
+    {
+      "id": "purple-009",
+      "category": "purple",
+      "difficulty": "hard",
+      "questionText": "What is the metabolic state in which the liver converts fatty acids into beta-hydroxybutyrate and acetoacetate for fuel during low carbohydrate availability?",
+      "answerText": "Ketosis (ketogenesis)",
+      "tidbits": "Ketone bodies cross the blood-brain barrier and can supply a large share of the brain's energy during fasting."
+    },
+    {
+      "id": "purple-010",
+      "category": "purple",
+      "difficulty": "hard",
+      "questionText": "Which cellular energy-sensing enzyme acts like a fuel gauge, turning on fat oxidation and glucose uptake when cellular AMP rises relative to ATP?",
+      "answerText": "AMPK (AMP-activated protein kinase)",
+      "tidbits": "Exercise activates AMPK in skeletal muscle, promoting mitochondrial biogenesis and insulin sensitivity."
+    },
+    {
+      "id": "green-001",
+      "category": "green",
+      "difficulty": "easy",
+      "questionText": "How many Calories (kcal) are in 1 gram of dietary fat?",
+      "answerText": "9",
+      "tidbits": "Fat is the most energy-dense macronutrient at 9 kcal/g, compared to 4 kcal/g for carbs and protein."
+    },
+    {
+      "id": "green-002",
+      "category": "green",
+      "difficulty": "easy",
+      "questionText": "How many Calories (kcal) are in 1 gram of carbohydrate or 1 gram of protein?",
+      "answerText": "4",
+      "tidbits": "Both carbohydrates and proteins yield roughly 4 kcal per gram, while alcohol provides 7 kcal per gram."
+    },
+    {
+      "id": "green-003",
+      "category": "green",
+      "difficulty": "easy",
+      "questionText": "What is the first 10-step pathway that breaks one 6-carbon glucose molecule into two 3-carbon pyruvate molecules?",
+      "answerText": "Glycolysis",
+      "tidbits": "Glycolysis yields a net of 2 ATP and 2 NADH per molecule of glucose without needing oxygen."
+    },
+    {
+      "id": "green-004",
+      "category": "green",
+      "difficulty": "medium",
+      "questionText": "What two-carbon molecule enters the citric acid (Krebs) cycle after pyruvate is processed or fatty acids undergo beta-oxidation?",
+      "answerText": "Acetyl-CoA",
+      "tidbits": "Acetyl-CoA is the central convergence point for carbohydrate, fat, and amino acid oxidation."
+    },
+    {
+      "id": "green-005",
+      "category": "green",
+      "difficulty": "medium",
+      "questionText": "What is the name of the process that breaks fatty acids down two carbons at a time inside the mitochondria?",
+      "answerText": "Beta-oxidation",
+      "tidbits": "Each cycle of beta-oxidation produces Acetyl-CoA, NADH, and FADH2 to feed aerobic ATP production."
+    },
+    {
+      "id": "green-006",
+      "category": "green",
+      "difficulty": "medium",
+      "questionText": "Roughly how many net molecules of ATP are produced from the complete aerobic oxidation of one molecule of glucose?",
+      "answerText": "30 to 32 ATP",
+      "tidbits": "Modern biochemistry estimates 30-32 ATP per glucose, far more than the 2 ATP from anaerobic glycolysis alone."
+    },
+    {
+      "id": "green-007",
+      "category": "green",
+      "difficulty": "medium",
+      "questionText": "In the electron transport chain, which molecule serves as the final electron acceptor, combining with protons to form water?",
+      "answerText": "Oxygen (O2)",
+      "tidbits": "Without oxygen to accept electrons at Complex IV, the entire electron transport chain backs up and halts."
+    },
+    {
+      "id": "green-008",
+      "category": "green",
+      "difficulty": "medium",
+      "questionText": "What is the name of the molecular rotary turbine embedded in the inner mitochondrial membrane that synthesizes ATP?",
+      "answerText": "ATP synthase",
+      "tidbits": "Protons flowing back down their gradient spin ATP synthase like a hydroelectric turbine."
+    },
+    {
+      "id": "green-009",
+      "category": "green",
+      "difficulty": "hard",
+      "questionText": "In the Respiratory Exchange Ratio (RER = VCO2 / VO2), what RER value indicates pure carbohydrate oxidation versus pure fat oxidation?",
+      "answerText": "1.0 for carbohydrate and 0.7 for fat",
+      "tidbits": "Measuring oxygen consumed and carbon dioxide exhaled lets physiologists estimate the exact mix of fat and carbs being burned."
+    },
+    {
+      "id": "green-010",
+      "category": "green",
+      "difficulty": "hard",
+      "questionText": "What molecule shuttles long-chain fatty acids across the inner mitochondrial membrane so they can undergo beta-oxidation?",
+      "answerText": "Carnitine",
+      "tidbits": "The carnitine palmitoyltransferase (CPT) shuttle is a key rate-limiting step in fat oxidation."
+    },
+    {
+      "id": "orange-001",
+      "category": "orange",
+      "difficulty": "easy",
+      "questionText": "Which energy system powers an all-out 5-to-10 second sprint or heavy one-rep-max lift?",
+      "answerText": "The ATP-PCr (phosphocreatine) system",
+      "tidbits": "Phosphocreatine donates a phosphate group directly to ADP to regenerate ATP almost instantaneously."
+    },
+    {
+      "id": "orange-002",
+      "category": "orange",
+      "difficulty": "easy",
+      "questionText": "What type of exercise \u2014 aerobic or anaerobic \u2014 relies primarily on oxygen to sustain longer-duration activity like distance running?",
+      "answerText": "Aerobic exercise",
+      "tidbits": "Aerobic metabolism dominates any continuous effort lasting longer than about two minutes."
+    },
+    {
+      "id": "orange-003",
+      "category": "orange",
+      "difficulty": "easy",
+      "questionText": "Why does adding lean skeletal muscle mass slightly increase your resting metabolic rate?",
+      "answerText": "Muscle tissue is more metabolically active than fat tissue at rest",
+      "tidbits": "Each pound of muscle burns roughly 6 kcal/day at rest compared to about 2 kcal/day per pound of fat."
+    },
+    {
+      "id": "orange-004",
+      "category": "orange",
+      "difficulty": "medium",
+      "questionText": "What does the acronym VO2 max measure in exercise physiology?",
+      "answerText": "The maximum rate of oxygen consumption during intense exercise",
+      "tidbits": "VO2 max is a gold-standard indicator of cardiorespiratory fitness and aerobic capacity."
+    },
+    {
+      "id": "orange-005",
+      "category": "orange",
+      "difficulty": "medium",
+      "questionText": "What does the acronym EPOC stand for, describing elevated oxygen consumption after a tough workout?",
+      "answerText": "Excess Post-Exercise Oxygen Consumption",
+      "tidbits": "EPOC reflects the energy needed to restore phosphocreatine, clear lactate, cool the body, and repair tissue."
+    },
+    {
+      "id": "orange-006",
+      "category": "orange",
+      "difficulty": "medium",
+      "questionText": "True or false: Lactic acid directly causes delayed-onset muscle soreness (DOMS) 24 to 48 hours after a workout.",
+      "answerText": "False",
+      "tidbits": "Lactate is cleared within an hour after exercise and actually serves as a useful fuel; DOMS is caused by microscopic muscle fiber damage and inflammation."
+    },
+    {
+      "id": "orange-007",
+      "category": "orange",
+      "difficulty": "medium",
+      "questionText": "What low-to-moderate intensity aerobic training zone is famous for maximizing mitochondrial biogenesis and fat oxidation?",
+      "answerText": "Zone 2",
+      "tidbits": "Zone 2 is typically performed at a conversational pace just below the first lactate threshold."
+    },
+    {
+      "id": "orange-008",
+      "category": "orange",
+      "difficulty": "medium",
+      "questionText": "What happens in endurance athletes' muscles over months of aerobic training that allows them to burn more fat and spare glycogen?",
+      "answerText": "Mitochondrial biogenesis (more and larger mitochondria)",
+      "tidbits": "Higher mitochondrial density improves aerobic efficiency and delays fatigue."
+    },
+    {
+      "id": "orange-009",
+      "category": "orange",
+      "difficulty": "hard",
+      "questionText": "What physiological threshold marks the exercise intensity at which blood lactate begins to accumulate faster than the body can clear it?",
+      "answerText": "The lactate threshold",
+      "tidbits": "Improving lactate threshold allows endurance athletes to hold a faster pace without fatiguing."
+    },
+    {
+      "id": "orange-010",
+      "category": "orange",
+      "difficulty": "hard",
+      "questionText": "What glucose transporter protein moves to the surface of skeletal muscle cells during muscle contraction even without insulin?",
+      "answerText": "GLUT4",
+      "tidbits": "Contraction-stimulated GLUT4 translocation is why a walk after a meal rapidly lowers blood glucose."
+    }
+  ]
+}

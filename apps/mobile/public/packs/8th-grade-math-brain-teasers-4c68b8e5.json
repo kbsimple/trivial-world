@@ -1,0 +1,506 @@
+{
+  "metadata": {
+    "id": "4c68b8e5-2aca-4f94-a016-e46e0fb2c8c2",
+    "name": "8th Grade Math Brain Teasers",
+    "description": "60 crisp 8th-grade math puzzles and brain teasers across algebra, geometry, number theory, probability, logic word problems, and patterns \u2014 every answer explained.",
+    "version": "1.0.0",
+    "author": "Trivial World Team",
+    "createdAt": "2026-12-26T06:09:55.000Z",
+    "updatedAt": "2026-12-26T06:09:55.000Z",
+    "categoryCounts": {
+      "blue": 10,
+      "pink": 10,
+      "yellow": 10,
+      "purple": 10,
+      "green": 10,
+      "orange": 10
+    },
+    "totalQuestions": 60,
+    "checksum": "fd35e20c95c560b4cf08c61739c416e007b0275c33c06cb005578963ed341834",
+    "schemaVersion": "1.0.0",
+    "contentEncoding": "identity",
+    "size": 21361
+  },
+  "questions": [
+    {
+      "id": "blue-001",
+      "category": "blue",
+      "difficulty": "easy",
+      "questionText": "A right triangle has legs of length 6 cm and 8 cm. How long is its hypotenuse?",
+      "answerText": "10 cm",
+      "tidbits": "By the Pythagorean theorem, 6^2 + 8^2 = 36 + 64 = 100, and the square root of 100 is 10."
+    },
+    {
+      "id": "blue-002",
+      "category": "blue",
+      "difficulty": "easy",
+      "questionText": "If you double the side length of a square, by what factor does its area increase?",
+      "answerText": "4",
+      "tidbits": "If a square has side s, its area is s^2. Doubling the side gives (2s)^2 = 4s^2, which is 4 times as large."
+    },
+    {
+      "id": "blue-003",
+      "category": "blue",
+      "difficulty": "easy",
+      "questionText": "Two angles of a triangle measure 45 degrees and 75 degrees. What is the measure of the third angle?",
+      "answerText": "60 degrees",
+      "tidbits": "The interior angles of any triangle always sum to 180 degrees: 180 - 45 - 75 = 60."
+    },
+    {
+      "id": "blue-004",
+      "category": "blue",
+      "difficulty": "medium",
+      "questionText": "A 13-foot ladder leans against a vertical wall with its base 5 feet from the wall. How high up the wall does the ladder reach?",
+      "answerText": "12 feet",
+      "tidbits": "Using a^2 + 5^2 = 13^2 gives a^2 = 169 - 25 = 144, so a = 12 feet (a classic 5-12-13 right triangle)."
+    },
+    {
+      "id": "blue-005",
+      "category": "blue",
+      "difficulty": "medium",
+      "questionText": "A rectangle's length is 3 times its width, and its perimeter is 48 units. What is its area?",
+      "answerText": "108 square units",
+      "tidbits": "Perimeter 2(w + 3w) = 8w = 48, so w = 6 and length = 18. Area = 6 * 18 = 108."
+    },
+    {
+      "id": "blue-006",
+      "category": "blue",
+      "difficulty": "medium",
+      "questionText": "What is the sum of the interior angles of a regular hexagon?",
+      "answerText": "720 degrees",
+      "tidbits": "An n-sided polygon has interior angle sum (n - 2) * 180. For n = 6, (6 - 2) * 180 = 720 degrees."
+    },
+    {
+      "id": "blue-007",
+      "category": "blue",
+      "difficulty": "medium",
+      "questionText": "A cube has a volume of 64 cubic centimeters. What is its total surface area?",
+      "answerText": "96 square centimeters",
+      "tidbits": "Since s^3 = 64, each edge is 4 cm. Each of the 6 square faces has area 4 * 4 = 16, and 6 * 16 = 96."
+    },
+    {
+      "id": "blue-008",
+      "category": "blue",
+      "difficulty": "medium",
+      "questionText": "On a coordinate plane, what is the distance between the points (1, 2) and (4, 6)?",
+      "answerText": "5",
+      "tidbits": "Change in x is 3 and change in y is 4. By the distance formula, sqrt(3^2 + 4^2) = sqrt(25) = 5."
+    },
+    {
+      "id": "blue-009",
+      "category": "blue",
+      "difficulty": "hard",
+      "questionText": "A 3x3x3 cube made of 27 small unit cubes is painted red on the outside and then taken apart. How many small cubes have red paint on exactly two faces?",
+      "answerText": "12",
+      "tidbits": "Cubes with exactly two painted faces sit in the middle of each of the cube's 12 edges (1 per edge = 12)."
+    },
+    {
+      "id": "blue-010",
+      "category": "blue",
+      "difficulty": "hard",
+      "questionText": "A circle is inscribed inside a square of side length 10. In terms of pi, what is the area of the square that lies outside the circle?",
+      "answerText": "100 - 25pi",
+      "tidbits": "The square's area is 10^2 = 100. The inscribed circle has radius 5, so its area is pi * 5^2 = 25pi."
+    },
+    {
+      "id": "pink-001",
+      "category": "pink",
+      "difficulty": "easy",
+      "questionText": "What is the next number in the Fibonacci-like sequence: 2, 3, 5, 8, 13, 21, ___?",
+      "answerText": "34",
+      "tidbits": "Each term is the sum of the two previous terms: 13 + 21 = 34."
+    },
+    {
+      "id": "pink-002",
+      "category": "pink",
+      "difficulty": "easy",
+      "questionText": "What is the next number in the sequence: 1, 4, 9, 16, 25, 36, ___?",
+      "answerText": "49",
+      "tidbits": "These are consecutive perfect squares: 1^2, 2^2, 3^2, 4^2, 5^2, 6^2, and 7^2 = 49."
+    },
+    {
+      "id": "pink-003",
+      "category": "pink",
+      "difficulty": "easy",
+      "questionText": "What is the sum of the first 10 positive whole numbers (1 + 2 + 3 + ... + 10)?",
+      "answerText": "55",
+      "tidbits": "Pair them up as (1+10) + (2+9) + ... + (5+6) = 5 pairs of 11 = 55, or use n(n+1)/2."
+    },
+    {
+      "id": "pink-004",
+      "category": "pink",
+      "difficulty": "medium",
+      "questionText": "What is the next number in the sequence: 2, 6, 12, 20, 30, 42, ___?",
+      "answerText": "56",
+      "tidbits": "The differences increase by 2 each step (+4, +6, +8, +10, +12, +14), or notice each term is n*(n+1): 7 * 8 = 56."
+    },
+    {
+      "id": "pink-005",
+      "category": "pink",
+      "difficulty": "medium",
+      "questionText": "What is the 20th odd positive integer?",
+      "answerText": "39",
+      "tidbits": "The nth odd positive integer is 2n - 1, so the 20th odd integer is 2(20) - 1 = 39."
+    },
+    {
+      "id": "pink-006",
+      "category": "pink",
+      "difficulty": "medium",
+      "questionText": "What is the sum of the first 100 positive whole numbers (1 + 2 + ... + 100)?",
+      "answerText": "5,050",
+      "tidbits": "Using Gauss's formula n(n+1)/2 = 100 * 101 / 2 = 5,050."
+    },
+    {
+      "id": "pink-007",
+      "category": "pink",
+      "difficulty": "medium",
+      "questionText": "A lily pad doubles in size every day. If it takes 30 days to cover an entire pond, on which day was the pond half covered?",
+      "answerText": "Day 29",
+      "tidbits": "Because it doubles every day, it had to be half covered on the day right before Day 30."
+    },
+    {
+      "id": "pink-008",
+      "category": "pink",
+      "difficulty": "medium",
+      "questionText": "What is the units (ones) digit of 3^20?",
+      "answerText": "1",
+      "tidbits": "The ones digits of powers of 3 repeat in a cycle of 4: 3, 9, 7, 1. Since 20 is divisible by 4, the ones digit is 1."
+    },
+    {
+      "id": "pink-009",
+      "category": "pink",
+      "difficulty": "hard",
+      "questionText": "What is the sum of the first 15 odd positive integers (1 + 3 + 5 + ... + 29)?",
+      "answerText": "225",
+      "tidbits": "The sum of the first n odd numbers is always n^2! Here 15^2 = 225."
+    },
+    {
+      "id": "pink-010",
+      "category": "pink",
+      "difficulty": "hard",
+      "questionText": "If a sequence starts with 1 and each next term is 'double the previous term plus 1' (1, 3, 7, 15, ...), what is the 7th term?",
+      "answerText": "127",
+      "tidbits": "Each term equals 2^n - 1. For n = 7, 2^7 - 1 = 128 - 1 = 127."
+    },
+    {
+      "id": "yellow-001",
+      "category": "yellow",
+      "difficulty": "easy",
+      "questionText": "A bat and a ball together cost $1.10. The bat costs $1.00 more than the ball. How much does the ball cost?",
+      "answerText": "5 cents ($0.05)",
+      "tidbits": "If the ball is x, then x + (x + 1.00) = 1.10, so 2x = 0.10 and x = $0.05 (the bat is $1.05)."
+    },
+    {
+      "id": "yellow-002",
+      "category": "yellow",
+      "difficulty": "easy",
+      "questionText": "If 5 machines take 5 minutes to make 5 widgets, how long would 100 machines take to make 100 widgets?",
+      "answerText": "5 minutes",
+      "tidbits": "Each machine takes 5 minutes to make 1 widget, so 100 machines working in parallel make 100 widgets in 5 minutes."
+    },
+    {
+      "id": "yellow-003",
+      "category": "yellow",
+      "difficulty": "easy",
+      "questionText": "A snail climbs 3 feet up a 10-foot wall every day and slips back 2 feet every night. On which day does it first reach the top?",
+      "answerText": "Day 8",
+      "tidbits": "After 7 full day-night cycles, the snail is at 7 feet. On Day 8, it climbs 3 feet to hit 10 feet and reaches the top."
+    },
+    {
+      "id": "yellow-004",
+      "category": "yellow",
+      "difficulty": "medium",
+      "questionText": "A farmer has chickens and cows totaling 20 heads and 56 legs. How many cows does the farmer have?",
+      "answerText": "8 cows",
+      "tidbits": "If all 20 animals were chickens, there would be 40 legs. The extra 16 legs come from 16 / 2 = 8 cows (and 12 chickens)."
+    },
+    {
+      "id": "yellow-005",
+      "category": "yellow",
+      "difficulty": "medium",
+      "questionText": "You drive 60 miles to a town at 30 mph and drive the same 60 miles back at 60 mph. What is your average speed for the entire round trip?",
+      "answerText": "40 mph",
+      "tidbits": "Total distance is 120 miles. Total time is 2 hours + 1 hour = 3 hours. Average speed = 120 / 3 = 40 mph (not 45 mph!)."
+    },
+    {
+      "id": "yellow-006",
+      "category": "yellow",
+      "difficulty": "medium",
+      "questionText": "Maya is 3 times as old as Leo. In 12 years, Maya will be twice as old as Leo. How old is Leo right now?",
+      "answerText": "12 years old",
+      "tidbits": "Let Leo be x and Maya be 3x. Then 3x + 12 = 2(x + 12), which gives 3x + 12 = 2x + 24, so x = 12."
+    },
+    {
+      "id": "yellow-007",
+      "category": "yellow",
+      "difficulty": "medium",
+      "questionText": "A shirt's price is raised by 20% and then reduced by 20%. Compared to the original price, is the final price higher, lower, or the same \u2014 and by what percent?",
+      "answerText": "4% lower",
+      "tidbits": "Starting at $100: +20% gives $120, and -20% of $120 subtracts $24, leaving $96 \u2014 4% lower than $100."
+    },
+    {
+      "id": "yellow-008",
+      "category": "yellow",
+      "difficulty": "medium",
+      "questionText": "Pipe A can fill a pool in 3 hours and Pipe B can fill it in 6 hours. Working together, how many hours do they take to fill the pool?",
+      "answerText": "2 hours",
+      "tidbits": "Together they fill 1/3 + 1/6 = 3/6 = 1/2 of the pool per hour, so it takes 2 hours."
+    },
+    {
+      "id": "yellow-009",
+      "category": "yellow",
+      "difficulty": "hard",
+      "questionText": "In a drawer with 10 black socks and 10 white socks in complete darkness, what is the minimum number of socks you must pull out to guarantee a matching pair?",
+      "answerText": "3 socks",
+      "tidbits": "By the Pigeonhole Principle, with only 2 colors, pulling 3 socks guarantees at least two of the same color."
+    },
+    {
+      "id": "yellow-010",
+      "category": "yellow",
+      "difficulty": "hard",
+      "questionText": "A clock shows 3:15. What is the acute angle in degrees between the hour hand and the minute hand?",
+      "answerText": "7.5 degrees",
+      "tidbits": "At 3:15, the minute hand is at 90 degrees, while the hour hand has moved a quarter of the way past 3: 90 + (30 / 4) = 97.5 degrees. Difference = 7.5 degrees."
+    },
+    {
+      "id": "purple-001",
+      "category": "purple",
+      "difficulty": "easy",
+      "questionText": "Solve for x: 3x + 7 = 22.",
+      "answerText": "5",
+      "tidbits": "Subtract 7 to get 3x = 15, then divide by 3 to get x = 5."
+    },
+    {
+      "id": "purple-002",
+      "category": "purple",
+      "difficulty": "easy",
+      "questionText": "If 2(x - 4) = 10, what is the value of x?",
+      "answerText": "9",
+      "tidbits": "Divide both sides by 2 to get x - 4 = 5, then add 4 to get x = 9."
+    },
+    {
+      "id": "purple-003",
+      "category": "purple",
+      "difficulty": "easy",
+      "questionText": "What is the slope of the line passing through (2, 3) and (6, 11)?",
+      "answerText": "2",
+      "tidbits": "Slope = (11 - 3) / (6 - 2) = 8 / 4 = 2."
+    },
+    {
+      "id": "purple-004",
+      "category": "purple",
+      "difficulty": "medium",
+      "questionText": "If x + y = 14 and x - y = 4, what is the product x * y?",
+      "answerText": "45",
+      "tidbits": "Adding the two equations gives 2x = 18, so x = 9 and y = 5. Their product is 9 * 5 = 45."
+    },
+    {
+      "id": "purple-005",
+      "category": "purple",
+      "difficulty": "medium",
+      "questionText": "What is the value of 2^5 + 2^5?",
+      "answerText": "64 (or 2^6)",
+      "tidbits": "2^5 = 32, so 32 + 32 = 64. Adding two identical powers of 2 always bumps the exponent up by 1."
+    },
+    {
+      "id": "purple-006",
+      "category": "purple",
+      "difficulty": "medium",
+      "questionText": "The sum of three consecutive integers is 72. What is the largest of the three integers?",
+      "answerText": "25",
+      "tidbits": "The middle integer is 72 / 3 = 24, so the three integers are 23, 24, and 25."
+    },
+    {
+      "id": "purple-007",
+      "category": "purple",
+      "difficulty": "medium",
+      "questionText": "If 3^x = 81, what is the value of 2^x?",
+      "answerText": "16",
+      "tidbits": "Since 3^4 = 81, x = 4. Therefore 2^4 = 16."
+    },
+    {
+      "id": "purple-008",
+      "category": "purple",
+      "difficulty": "medium",
+      "questionText": "If (x + 3) / 4 = 5, what is the value of 2x - 1?",
+      "answerText": "33",
+      "tidbits": "Multiply by 4 to get x + 3 = 20, so x = 17. Then 2(17) - 1 = 33."
+    },
+    {
+      "id": "purple-009",
+      "category": "purple",
+      "difficulty": "hard",
+      "questionText": "If x + 1/x = 5, what is the value of x^2 + 1/x^2?",
+      "answerText": "23",
+      "tidbits": "Square both sides: (x + 1/x)^2 = x^2 + 2 + 1/x^2 = 25, so x^2 + 1/x^2 = 25 - 2 = 23."
+    },
+    {
+      "id": "purple-010",
+      "category": "purple",
+      "difficulty": "hard",
+      "questionText": "What is the exact value of 999^2 - 998^2 without doing long multiplication?",
+      "answerText": "1,997",
+      "tidbits": "Use the difference of squares: a^2 - b^2 = (a - b)(a + b) = (999 - 998)(999 + 998) = 1 * 1,997 = 1,997."
+    },
+    {
+      "id": "green-001",
+      "category": "green",
+      "difficulty": "easy",
+      "questionText": "What is the only even prime number?",
+      "answerText": "2",
+      "tidbits": "Every other even number is divisible by 2, making 2 the smallest and only even prime."
+    },
+    {
+      "id": "green-002",
+      "category": "green",
+      "difficulty": "easy",
+      "questionText": "What is the least common multiple (LCM) of 12 and 18?",
+      "answerText": "36",
+      "tidbits": "Multiples of 18 are 18, 36, 54... and 36 is the first multiple also divisible by 12."
+    },
+    {
+      "id": "green-003",
+      "category": "green",
+      "difficulty": "easy",
+      "questionText": "Which is larger: 3/4 or 7/10?",
+      "answerText": "3/4",
+      "tidbits": "Converting to twentieths: 3/4 = 15/20 while 7/10 = 14/20, so 3/4 is larger by 1/20."
+    },
+    {
+      "id": "green-004",
+      "category": "green",
+      "difficulty": "medium",
+      "questionText": "How many positive factors (divisors) does the number 36 have?",
+      "answerText": "9",
+      "tidbits": "The factors of 36 are 1, 2, 3, 4, 6, 9, 12, 18, and 36. Since 36 = 2^2 * 3^2, the count is (2+1)(2+1) = 9."
+    },
+    {
+      "id": "green-005",
+      "category": "green",
+      "difficulty": "medium",
+      "questionText": "What is the smallest positive integer divisible by 2, 3, 4, 5, and 6?",
+      "answerText": "60",
+      "tidbits": "The LCM of 2, 3, 4, 5, and 6 is 2^2 * 3 * 5 = 60."
+    },
+    {
+      "id": "green-006",
+      "category": "green",
+      "difficulty": "medium",
+      "questionText": "What is the greatest common divisor (GCD) of 48 and 72?",
+      "answerText": "24",
+      "tidbits": "48 = 24 * 2 and 72 = 24 * 3, so their greatest common divisor is 24."
+    },
+    {
+      "id": "green-007",
+      "category": "green",
+      "difficulty": "medium",
+      "questionText": "A mystery two-digit number has digits that add up to 9. If you reverse its digits, the new number is 27 larger than the original. What is the original number?",
+      "answerText": "36",
+      "tidbits": "3 + 6 = 9, and reversing 36 gives 63, which is 63 - 36 = 27 larger."
+    },
+    {
+      "id": "green-008",
+      "category": "green",
+      "difficulty": "medium",
+      "questionText": "How many prime numbers are there between 1 and 30?",
+      "answerText": "10",
+      "tidbits": "They are 2, 3, 5, 7, 11, 13, 17, 19, 23, and 29."
+    },
+    {
+      "id": "green-009",
+      "category": "green",
+      "difficulty": "hard",
+      "questionText": "How many trailing zeros are at the end of 25! (25 factorial)?",
+      "answerText": "6",
+      "tidbits": "Each trailing zero comes from a factor of 10 = 2 * 5. Multiples of 5 up to 25 give 25//5 = 5 fives, plus 25 itself contributes an extra 5 (25//25 = 1), totaling 6."
+    },
+    {
+      "id": "green-010",
+      "category": "green",
+      "difficulty": "hard",
+      "questionText": "What is the remainder when 2^10 is divided by 7?",
+      "answerText": "2",
+      "tidbits": "2^10 = 1,024. Since 7 * 146 = 1,022, the remainder is 2 (or use 2^3 = 8 \u2261 1 mod 7, so 2^10 = (2^3)^3 * 2 \u2261 2)."
+    },
+    {
+      "id": "orange-001",
+      "category": "orange",
+      "difficulty": "easy",
+      "questionText": "When you flip two fair coins, what is the probability of getting at least one head?",
+      "answerText": "3/4 (or 75%)",
+      "tidbits": "The 4 equally likely outcomes are HH, HT, TH, and TT; 3 of the 4 have at least one head."
+    },
+    {
+      "id": "orange-002",
+      "category": "orange",
+      "difficulty": "easy",
+      "questionText": "In how many different ways can 4 students stand in a single-file line?",
+      "answerText": "24",
+      "tidbits": "4! = 4 * 3 * 2 * 1 = 24 different arrangements."
+    },
+    {
+      "id": "orange-003",
+      "category": "orange",
+      "difficulty": "easy",
+      "questionText": "A bag holds 3 red marbles, 4 blue marbles, and 5 green marbles. What is the probability of randomly drawing a blue marble?",
+      "answerText": "1/3",
+      "tidbits": "There are 12 marbles total and 4 are blue, so 4/12 simplifies to 1/3."
+    },
+    {
+      "id": "orange-004",
+      "category": "orange",
+      "difficulty": "medium",
+      "questionText": "When you roll two standard six-sided dice, what is the probability that the sum of the two numbers is 7?",
+      "answerText": "1/6",
+      "tidbits": "Out of 36 equally likely pairs, 6 sum to 7: (1,6), (2,5), (3,4), (4,3), (5,2), and (6,1). 6/36 = 1/6."
+    },
+    {
+      "id": "orange-005",
+      "category": "orange",
+      "difficulty": "medium",
+      "questionText": "If 8 people are in a room and every person shakes hands with every other person exactly once, how many handshakes happen in total?",
+      "answerText": "28",
+      "tidbits": "Each pair of people shakes hands once: C(8, 2) = 8 * 7 / 2 = 28."
+    },
+    {
+      "id": "orange-006",
+      "category": "orange",
+      "difficulty": "medium",
+      "questionText": "A pizza shop offers 3 crust types, 2 sauces, and 5 toppings. How many different one-topping pizzas can you order?",
+      "answerText": "30",
+      "tidbits": "By the Fundamental Counting Principle, multiply the choices: 3 * 2 * 5 = 30."
+    },
+    {
+      "id": "orange-007",
+      "category": "orange",
+      "difficulty": "medium",
+      "questionText": "How many different 3-person committees can be chosen from a club of 6 students?",
+      "answerText": "20",
+      "tidbits": "Order does not matter, so use combinations: C(6, 3) = (6 * 5 * 4) / (3 * 2 * 1) = 20."
+    },
+    {
+      "id": "orange-008",
+      "category": "orange",
+      "difficulty": "medium",
+      "questionText": "What is the probability of rolling an even number on a standard 6-sided die AND flipping heads on a fair coin?",
+      "answerText": "1/4 (or 25%)",
+      "tidbits": "Both events are independent with probability 1/2 each, so 1/2 * 1/2 = 1/4."
+    },
+    {
+      "id": "orange-009",
+      "category": "orange",
+      "difficulty": "hard",
+      "questionText": "How many distinct 4-letter arrangements (anagrams) can be made using all the letters of the word 'BOOK'?",
+      "answerText": "12",
+      "tidbits": "There are 4! = 24 arrangements of 4 letters, divided by 2! = 2 for the repeated letter O, giving 24 / 2 = 12."
+    },
+    {
+      "id": "orange-010",
+      "category": "orange",
+      "difficulty": "hard",
+      "questionText": "In a 16-team single-elimination basketball tournament, how many total games must be played to crown a champion?",
+      "answerText": "15",
+      "tidbits": "Every game eliminates exactly 1 team. To leave 1 champion out of 16 teams, 15 teams must be eliminated \u2014 so 15 games."
+    }
+  ]
+}

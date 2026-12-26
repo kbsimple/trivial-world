@@ -1,0 +1,506 @@
+{
+  "metadata": {
+    "id": "096e80e0-f4d1-4e9b-9c90-e8d00b784c43",
+    "name": "The Fifty States",
+    "description": "Capitals, nicknames, borders, national parks, statehood history, landmarks, culture, and records spanning all 50 United States.",
+    "version": "1.0.0",
+    "author": "Trivial World Team",
+    "createdAt": "2026-12-26T06:09:55.000Z",
+    "updatedAt": "2026-12-26T06:09:55.000Z",
+    "categoryCounts": {
+      "blue": 10,
+      "pink": 10,
+      "yellow": 10,
+      "purple": 10,
+      "green": 10,
+      "orange": 10
+    },
+    "totalQuestions": 60,
+    "checksum": "0318e3e2af5303abc4ebadd2d0bdf9574cf47d809a38e7bdf785016dc51739b1",
+    "schemaVersion": "1.0.0",
+    "contentEncoding": "identity",
+    "size": 20229
+  },
+  "questions": [
+    {
+      "id": "blue-001",
+      "category": "blue",
+      "difficulty": "easy",
+      "questionText": "Which U.S. state is the largest by total land area?",
+      "answerText": "Alaska",
+      "tidbits": "Alaska is more than twice the size of Texas, the second-largest state."
+    },
+    {
+      "id": "blue-002",
+      "category": "blue",
+      "difficulty": "easy",
+      "questionText": "Which U.S. state is the smallest by total area?",
+      "answerText": "Rhode Island",
+      "tidbits": "Despite its tiny size, Rhode Island has over 400 miles of coastline."
+    },
+    {
+      "id": "blue-003",
+      "category": "blue",
+      "difficulty": "easy",
+      "questionText": "Which four states meet at the Four Corners Monument?",
+      "answerText": "Arizona, Colorado, New Mexico, and Utah",
+      "tidbits": "Four Corners is the only point in the United States shared by four states."
+    },
+    {
+      "id": "blue-004",
+      "category": "blue",
+      "difficulty": "medium",
+      "questionText": "Which state has the longest ocean coastline of any U.S. state?",
+      "answerText": "Alaska",
+      "tidbits": "Alaska's coastline is longer than the coastlines of all other 49 states combined."
+    },
+    {
+      "id": "blue-005",
+      "category": "blue",
+      "difficulty": "medium",
+      "questionText": "Which state borders only one other U.S. state?",
+      "answerText": "Maine",
+      "tidbits": "Maine borders only New Hampshire to the west, with Canada to the north and east."
+    },
+    {
+      "id": "blue-006",
+      "category": "blue",
+      "difficulty": "medium",
+      "questionText": "Which two states are tied for bordering the most other U.S. states, with eight neighbors each?",
+      "answerText": "Missouri and Tennessee",
+      "tidbits": "Each sits near the geographic center of the eastern and central United States."
+    },
+    {
+      "id": "blue-007",
+      "category": "blue",
+      "difficulty": "medium",
+      "questionText": "In which state is the geographic center of the contiguous 48 United States located?",
+      "answerText": "Kansas",
+      "tidbits": "The marker sits near the town of Lebanon, Kansas."
+    },
+    {
+      "id": "blue-008",
+      "category": "blue",
+      "difficulty": "medium",
+      "questionText": "Which state is home to the most national parks, with nine in total?",
+      "answerText": "California",
+      "tidbits": "California's nine parks include Yosemite, Sequoia, Death Valley, and Joshua Tree."
+    },
+    {
+      "id": "blue-009",
+      "category": "blue",
+      "difficulty": "hard",
+      "questionText": "Which U.S. state has the highest mean (average) elevation above sea level?",
+      "answerText": "Colorado",
+      "tidbits": "Colorado's average elevation is about 6,800 feet, with 58 peaks over 14,000 feet."
+    },
+    {
+      "id": "blue-010",
+      "category": "blue",
+      "difficulty": "hard",
+      "questionText": "Which state contains both the highest and lowest points in the contiguous United States?",
+      "answerText": "California",
+      "tidbits": "Mount Whitney (14,505 ft) and Badwater Basin in Death Valley (-282 ft) are only about 85 miles apart."
+    },
+    {
+      "id": "pink-001",
+      "category": "pink",
+      "difficulty": "easy",
+      "questionText": "Which state is nicknamed 'The Sunshine State'?",
+      "answerText": "Florida",
+      "tidbits": "Florida adopted the nickname officially in 1970, though it was used on license plates as early as 1949."
+    },
+    {
+      "id": "pink-002",
+      "category": "pink",
+      "difficulty": "easy",
+      "questionText": "Which state is known as 'The Lone Star State'?",
+      "answerText": "Texas",
+      "tidbits": "The single star on the Texas flag symbolizes its former status as an independent republic."
+    },
+    {
+      "id": "pink-003",
+      "category": "pink",
+      "difficulty": "easy",
+      "questionText": "Which state is nicknamed 'The Aloha State'?",
+      "answerText": "Hawaii",
+      "tidbits": "Hawaii is the only U.S. state located entirely in Oceania and made up solely of islands."
+    },
+    {
+      "id": "pink-004",
+      "category": "pink",
+      "difficulty": "medium",
+      "questionText": "Which state is known as 'The Buckeye State'?",
+      "answerText": "Ohio",
+      "tidbits": "The Ohio buckeye tree's shiny brown nuts resemble a deer's eye."
+    },
+    {
+      "id": "pink-005",
+      "category": "pink",
+      "difficulty": "medium",
+      "questionText": "Which state's official nickname is 'The Land of Enchantment'?",
+      "answerText": "New Mexico",
+      "tidbits": "The nickname has appeared on New Mexico license plates since 1941."
+    },
+    {
+      "id": "pink-006",
+      "category": "pink",
+      "difficulty": "medium",
+      "questionText": "Which state is nicknamed 'The Silver State' due to the historic Comstock Lode mining boom?",
+      "answerText": "Nevada",
+      "tidbits": "The 1859 Comstock Lode silver discovery helped accelerate Nevada's statehood in 1864."
+    },
+    {
+      "id": "pink-007",
+      "category": "pink",
+      "difficulty": "medium",
+      "questionText": "Which state's official state motto is 'Live Free or Die'?",
+      "answerText": "New Hampshire",
+      "tidbits": "The phrase comes from a 1809 toast written by Revolutionary War General John Stark."
+    },
+    {
+      "id": "pink-008",
+      "category": "pink",
+      "difficulty": "medium",
+      "questionText": "Which state is known as 'The Pelican State'?",
+      "answerText": "Louisiana",
+      "tidbits": "The brown pelican is Louisiana's state bird and appears on its state flag and seal."
+    },
+    {
+      "id": "pink-009",
+      "category": "pink",
+      "difficulty": "hard",
+      "questionText": "Which state is nicknamed 'The Equality State' because it was the first territory to grant women the right to vote?",
+      "answerText": "Wyoming",
+      "tidbits": "Wyoming Territory granted women suffrage in 1869, 51 years before the 19th Amendment."
+    },
+    {
+      "id": "pink-010",
+      "category": "pink",
+      "difficulty": "hard",
+      "questionText": "Which state is the only one whose official flag has two different designs on its front and back?",
+      "answerText": "Oregon",
+      "tidbits": "Oregon's flag shows the state seal on the front and a gold beaver on the reverse."
+    },
+    {
+      "id": "yellow-001",
+      "category": "yellow",
+      "difficulty": "easy",
+      "questionText": "Which state was the very first to ratify the U.S. Constitution, earning the nickname 'The First State'?",
+      "answerText": "Delaware",
+      "tidbits": "Delaware ratified the Constitution on December 7, 1787."
+    },
+    {
+      "id": "yellow-002",
+      "category": "yellow",
+      "difficulty": "easy",
+      "questionText": "Which state became the 50th and most recent state to join the Union in August 1959?",
+      "answerText": "Hawaii",
+      "tidbits": "Hawaii became a state on August 21, 1959, seven months after Alaska."
+    },
+    {
+      "id": "yellow-003",
+      "category": "yellow",
+      "difficulty": "easy",
+      "questionText": "In which state did the 1849 Gold Rush spark a massive westward migration?",
+      "answerText": "California",
+      "tidbits": "Gold was first discovered at Sutter's Mill in Coloma in January 1848."
+    },
+    {
+      "id": "yellow-004",
+      "category": "yellow",
+      "difficulty": "medium",
+      "questionText": "Which state became the 49th state in January 1959?",
+      "answerText": "Alaska",
+      "tidbits": "The United States purchased Alaska from Russia in 1867 for $7.2 million."
+    },
+    {
+      "id": "yellow-005",
+      "category": "yellow",
+      "difficulty": "medium",
+      "questionText": "Which state was admitted as the 14th state in 1791 \u2014 the first state added after the original thirteen colonies?",
+      "answerText": "Vermont",
+      "tidbits": "Vermont had operated as an independent republic for 14 years before joining the Union."
+    },
+    {
+      "id": "yellow-006",
+      "category": "yellow",
+      "difficulty": "medium",
+      "questionText": "Which state was carved out of Virginia and admitted to the Union in 1863 during the Civil War?",
+      "answerText": "West Virginia",
+      "tidbits": "West Virginia is the only state formed by separating from a Confederate state during the Civil War."
+    },
+    {
+      "id": "yellow-007",
+      "category": "yellow",
+      "difficulty": "medium",
+      "questionText": "Which state was the last of the original thirteen colonies to ratify the U.S. Constitution in May 1790?",
+      "answerText": "Rhode Island",
+      "tidbits": "Rhode Island held out until assurances were made that a Bill of Rights would be added."
+    },
+    {
+      "id": "yellow-008",
+      "category": "yellow",
+      "difficulty": "medium",
+      "questionText": "Which state was the last of the contiguous 48 states to be admitted to the Union in February 1912?",
+      "answerText": "Arizona",
+      "tidbits": "Arizona became the 48th state on Valentine's Day, February 14, 1912, just weeks after New Mexico."
+    },
+    {
+      "id": "yellow-009",
+      "category": "yellow",
+      "difficulty": "hard",
+      "questionText": "Which state was the site of the 1889 Land Run, where 'Sooners' famously snuck across the border early?",
+      "answerText": "Oklahoma",
+      "tidbits": "Oklahoma was admitted as the 46th state in 1907."
+    },
+    {
+      "id": "yellow-010",
+      "category": "yellow",
+      "difficulty": "hard",
+      "questionText": "Which two states were admitted to the Union on the exact same day, November 2, 1889, with President Benjamin Harrison shuffling the papers so neither knew who was first?",
+      "answerText": "North Dakota and South Dakota",
+      "tidbits": "By alphabetical convention, North Dakota is listed as the 39th state and South Dakota as the 40th."
+    },
+    {
+      "id": "purple-001",
+      "category": "purple",
+      "difficulty": "easy",
+      "questionText": "What is the state capital of Texas?",
+      "answerText": "Austin",
+      "tidbits": "Austin has served as the capital of Texas since 1839."
+    },
+    {
+      "id": "purple-002",
+      "category": "purple",
+      "difficulty": "easy",
+      "questionText": "What is the state capital of California?",
+      "answerText": "Sacramento",
+      "tidbits": "Sacramento became California's permanent capital in 1854."
+    },
+    {
+      "id": "purple-003",
+      "category": "purple",
+      "difficulty": "easy",
+      "questionText": "What is the state capital of New York?",
+      "answerText": "Albany",
+      "tidbits": "Albany is one of the oldest surviving European settlements from the original thirteen colonies."
+    },
+    {
+      "id": "purple-004",
+      "category": "purple",
+      "difficulty": "medium",
+      "questionText": "What is the state capital of Illinois?",
+      "answerText": "Springfield",
+      "tidbits": "Abraham Lincoln lived in Springfield for 24 years before becoming president."
+    },
+    {
+      "id": "purple-005",
+      "category": "purple",
+      "difficulty": "medium",
+      "questionText": "What is the state capital of Pennsylvania?",
+      "answerText": "Harrisburg",
+      "tidbits": "Located on the Susquehanna River, Harrisburg became the capital in 1812."
+    },
+    {
+      "id": "purple-006",
+      "category": "purple",
+      "difficulty": "medium",
+      "questionText": "What is the state capital of Washington?",
+      "answerText": "Olympia",
+      "tidbits": "Olympia sits at the southern end of Puget Sound, about 60 miles south of Seattle."
+    },
+    {
+      "id": "purple-007",
+      "category": "purple",
+      "difficulty": "medium",
+      "questionText": "What is the state capital of Kentucky?",
+      "answerText": "Frankfort",
+      "tidbits": "Frankfort is located in the heart of Kentucky's Bluegrass region."
+    },
+    {
+      "id": "purple-008",
+      "category": "purple",
+      "difficulty": "medium",
+      "questionText": "What is the state capital of South Dakota?",
+      "answerText": "Pierre",
+      "tidbits": "Pronounced 'peer,' Pierre is the second-least populous state capital in the United States."
+    },
+    {
+      "id": "purple-009",
+      "category": "purple",
+      "difficulty": "hard",
+      "questionText": "What is the least populous state capital in the United States?",
+      "answerText": "Montpelier",
+      "tidbits": "Montpelier, Vermont has a population of roughly 8,000 residents and is the only state capital without a McDonald's."
+    },
+    {
+      "id": "purple-010",
+      "category": "purple",
+      "difficulty": "hard",
+      "questionText": "Which U.S. state capital is the only one completely inaccessible by road from the rest of the state?",
+      "answerText": "Juneau",
+      "tidbits": "Juneau, Alaska can only be reached by airplane or ferry."
+    },
+    {
+      "id": "green-001",
+      "category": "green",
+      "difficulty": "easy",
+      "questionText": "In which state is Mount Rushmore National Memorial located?",
+      "answerText": "South Dakota",
+      "tidbits": "Carved into the Black Hills, Mount Rushmore depicts Washington, Jefferson, Roosevelt, and Lincoln."
+    },
+    {
+      "id": "green-002",
+      "category": "green",
+      "difficulty": "easy",
+      "questionText": "In which state is the Grand Canyon located?",
+      "answerText": "Arizona",
+      "tidbits": "The Colorado River carved the Grand Canyon over millions of years."
+    },
+    {
+      "id": "green-003",
+      "category": "green",
+      "difficulty": "easy",
+      "questionText": "Which state is nicknamed 'The Land of 10,000 Lakes'?",
+      "answerText": "Minnesota",
+      "tidbits": "Minnesota actually has more than 11,800 lakes larger than 10 acres."
+    },
+    {
+      "id": "green-004",
+      "category": "green",
+      "difficulty": "medium",
+      "questionText": "In which state is the vast majority of Yellowstone National Park located?",
+      "answerText": "Wyoming",
+      "tidbits": "About 96% of Yellowstone lies in Wyoming, with small portions extending into Montana and Idaho."
+    },
+    {
+      "id": "green-005",
+      "category": "green",
+      "difficulty": "medium",
+      "questionText": "In which state is Mammoth Cave, the world's longest known cave system, located?",
+      "answerText": "Kentucky",
+      "tidbits": "More than 420 miles of passageways have been mapped in Mammoth Cave National Park."
+    },
+    {
+      "id": "green-006",
+      "category": "green",
+      "difficulty": "medium",
+      "questionText": "Which state is home to Crater Lake, the deepest lake in the United States?",
+      "answerText": "Oregon",
+      "tidbits": "Crater Lake reaches a depth of 1,949 feet inside the caldera of collapsed Mount Mazama."
+    },
+    {
+      "id": "green-007",
+      "category": "green",
+      "difficulty": "medium",
+      "questionText": "In which state does the Mississippi River begin at Lake Itasca?",
+      "answerText": "Minnesota",
+      "tidbits": "From Lake Itasca, the Mississippi flows roughly 2,340 miles to the Gulf of Mexico."
+    },
+    {
+      "id": "green-008",
+      "category": "green",
+      "difficulty": "medium",
+      "questionText": "Which state is home to Acadia National Park, the first national park established east of the Mississippi River?",
+      "answerText": "Maine",
+      "tidbits": "Acadia covers much of Mount Desert Island along Maine's rocky Atlantic coast."
+    },
+    {
+      "id": "green-009",
+      "category": "green",
+      "difficulty": "hard",
+      "questionText": "Which Great Lake is the only one located entirely within the United States?",
+      "answerText": "Lake Michigan",
+      "tidbits": "Lake Michigan borders Wisconsin, Illinois, Indiana, and Michigan."
+    },
+    {
+      "id": "green-010",
+      "category": "green",
+      "difficulty": "hard",
+      "questionText": "In which state is Denali, the highest mountain peak in North America, located?",
+      "answerText": "Alaska",
+      "tidbits": "Denali rises to 20,310 feet above sea level in the Alaska Range."
+    },
+    {
+      "id": "orange-001",
+      "category": "orange",
+      "difficulty": "easy",
+      "questionText": "Which state is famous as America's top producer of potatoes?",
+      "answerText": "Idaho",
+      "tidbits": "Idaho's volcanic soil and cool nights are ideal for growing Russet Burbank potatoes."
+    },
+    {
+      "id": "orange-002",
+      "category": "orange",
+      "difficulty": "easy",
+      "questionText": "In which state is the Kentucky Derby run every May at Churchill Downs?",
+      "answerText": "Kentucky",
+      "tidbits": "The race is held in Louisville and is known as 'The Most Exciting Two Minutes in Sports.'"
+    },
+    {
+      "id": "orange-003",
+      "category": "orange",
+      "difficulty": "easy",
+      "questionText": "Which state is famous for its maple syrup production, leading the entire United States by a wide margin?",
+      "answerText": "Vermont",
+      "tidbits": "Vermont produces roughly half of all maple syrup made in the United States."
+    },
+    {
+      "id": "orange-004",
+      "category": "orange",
+      "difficulty": "medium",
+      "questionText": "In which state is the Indianapolis 500 auto race held each Memorial Day weekend?",
+      "answerText": "Indiana",
+      "tidbits": "First run in 1911, the Indy 500 takes place at the 2.5-mile Indianapolis Motor Speedway."
+    },
+    {
+      "id": "orange-005",
+      "category": "orange",
+      "difficulty": "medium",
+      "questionText": "Which state is home to the Green Bay Packers, the only community-owned major league sports team in the United States?",
+      "answerText": "Wisconsin",
+      "tidbits": "Green Bay is by far the smallest media market in the NFL."
+    },
+    {
+      "id": "orange-006",
+      "category": "orange",
+      "difficulty": "medium",
+      "questionText": "Which state produces the most peaches in the United States \u2014 even more than 'The Peach State' of Georgia?",
+      "answerText": "California",
+      "tidbits": "California grows over half of the nation's peaches, while South Carolina also typically outproduces Georgia."
+    },
+    {
+      "id": "orange-007",
+      "category": "orange",
+      "difficulty": "medium",
+      "questionText": "In which state is the Pro Football Hall of Fame located?",
+      "answerText": "Ohio",
+      "tidbits": "The Hall of Fame opened in Canton, Ohio in 1963, where the NFL was founded in 1920."
+    },
+    {
+      "id": "orange-008",
+      "category": "orange",
+      "difficulty": "medium",
+      "questionText": "Which state is the birthplace of the famous Buffalo wing?",
+      "answerText": "New York",
+      "tidbits": "Teressa Bellissimo first served Buffalo wings at the Anchor Bar in Buffalo, New York in 1964."
+    },
+    {
+      "id": "orange-009",
+      "category": "orange",
+      "difficulty": "hard",
+      "questionText": "Which state has the highest population of any U.S. state, with roughly 39 million residents?",
+      "answerText": "California",
+      "tidbits": "California has been the most populous U.S. state since passing New York in the early 1960s."
+    },
+    {
+      "id": "orange-010",
+      "category": "orange",
+      "difficulty": "hard",
+      "questionText": "Which U.S. state has the smallest population, with fewer than 600,000 residents?",
+      "answerText": "Wyoming",
+      "tidbits": "Despite being the 10th-largest state by area, Wyoming has the fewest residents."
+    }
+  ]
+}

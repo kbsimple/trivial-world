@@ -1,0 +1,506 @@
+{
+  "metadata": {
+    "id": "7fb7f918-d02f-4e16-af61-aafd88214453",
+    "name": "Pirates of the Caribbean Movies",
+    "description": "All five Pirates of the Caribbean films \u2014 Jack Sparrow, Will, Elizabeth, Barbossa, Davy Jones, iconic ships, curses, quotes, battles, and behind-the-scenes trivia.",
+    "version": "1.0.0",
+    "author": "Trivial World Team",
+    "createdAt": "2026-12-26T06:09:55.000Z",
+    "updatedAt": "2026-12-26T06:09:55.000Z",
+    "categoryCounts": {
+      "blue": 10,
+      "pink": 10,
+      "yellow": 10,
+      "purple": 10,
+      "green": 10,
+      "orange": 10
+    },
+    "totalQuestions": 60,
+    "checksum": "37512c68b6c4a33d107bd5d651939033850249acec1037af7a7bcc4a2265cea1",
+    "schemaVersion": "1.0.0",
+    "contentEncoding": "identity",
+    "size": 23840
+  },
+  "questions": [
+    {
+      "id": "blue-001",
+      "category": "blue",
+      "difficulty": "easy",
+      "questionText": "What is the name of the British colonial port town in Jamaica where Elizabeth Swann lives at the start of The Curse of the Black Pearl?",
+      "answerText": "Port Royal",
+      "tidbits": "Real-life Port Royal was once a notorious 17th-century pirate haven before a 1692 earthquake sank much of it."
+    },
+    {
+      "id": "blue-002",
+      "category": "blue",
+      "difficulty": "easy",
+      "questionText": "Which lawless Caribbean island port is Captain Jack Sparrow's favorite place to recruit a crew and drink rum?",
+      "answerText": "Tortuga",
+      "tidbits": "Jack tells Will Turner that Tortuga is the place where he can find a loyal \u2014 or at least willing \u2014 crew."
+    },
+    {
+      "id": "blue-003",
+      "category": "blue",
+      "difficulty": "easy",
+      "questionText": "What is the name of the mysterious island that cannot be found except by those who already know where it is, where Aztec gold is hidden?",
+      "answerText": "Isla de Muerta",
+      "tidbits": "Barbossa's cursed crew must return every stolen coin to the chest on Isla de Muerta to break their curse."
+    },
+    {
+      "id": "blue-004",
+      "category": "blue",
+      "difficulty": "medium",
+      "questionText": "In At World's End, in which Asian port city do Barbossa and Elizabeth seek navigational charts from Sao Feng?",
+      "answerText": "Singapore",
+      "tidbits": "Sao Feng runs his bathhouse headquarters in Singapore and possesses the charts to World's End."
+    },
+    {
+      "id": "blue-005",
+      "category": "blue",
+      "difficulty": "medium",
+      "questionText": "What is the name of the fortified pirate stronghold built inside a volcanic caldera where the Brethren Court meets?",
+      "answerText": "Shipwreck Cove",
+      "tidbits": "Shipwreck City is constructed from the hulls of countless wrecked ships inside Shipwreck Cove."
+    },
+    {
+      "id": "blue-006",
+      "category": "blue",
+      "difficulty": "medium",
+      "questionText": "In Dead Man's Chest, on which island is the Dead Man's Chest containing Davy Jones's beating heart buried?",
+      "answerText": "Isla Cruces",
+      "tidbits": "Jack, Will, and James Norrington fight a chaotic three-way sword duel atop a rolling waterwheel on Isla Cruces."
+    },
+    {
+      "id": "blue-007",
+      "category": "blue",
+      "difficulty": "medium",
+      "questionText": "What supernatural realm must Barbossa, Will, and Elizabeth sail to in At World's End to rescue Jack Sparrow?",
+      "answerText": "Davy Jones's Locker",
+      "tidbits": "To return to the living world, the crew has to capsize the Black Pearl at sunset when the green flash appears."
+    },
+    {
+      "id": "blue-008",
+      "category": "blue",
+      "difficulty": "medium",
+      "questionText": "In On Stranger Tides, what legendary spring are Jack Sparrow, Barbossa, Blackbeard, and the Spanish racing to find?",
+      "answerText": "The Fountain of Youth",
+      "tidbits": "Using the Fountain requires two silver chalices from Ponce de Leon's ship and a mermaid's tear."
+    },
+    {
+      "id": "blue-009",
+      "category": "blue",
+      "difficulty": "hard",
+      "questionText": "In Dead Men Tell No Tales, what treacherous sea cave traps Captain Armando Salazar and his crew as undead ghosts?",
+      "answerText": "The Devil's Triangle",
+      "tidbits": "A young Jack Sparrow outmaneuvered Salazar's ship, the Silent Mary, into the Devil's Triangle."
+    },
+    {
+      "id": "blue-010",
+      "category": "blue",
+      "difficulty": "hard",
+      "questionText": "In On Stranger Tides, at which perilous cove do Blackbeard's crew attempt to capture a live mermaid?",
+      "answerText": "Whitecap Bay",
+      "tidbits": "Syrena is the mermaid captured at Whitecap Bay who later helps Philip Swift."
+    },
+    {
+      "id": "pink-001",
+      "category": "pink",
+      "difficulty": "easy",
+      "questionText": "Which actor plays Captain Jack Sparrow across all five Pirates of the Caribbean films?",
+      "answerText": "Johnny Depp",
+      "tidbits": "Depp earned an Academy Award nomination for Best Actor for his performance in The Curse of the Black Pearl."
+    },
+    {
+      "id": "pink-002",
+      "category": "pink",
+      "difficulty": "easy",
+      "questionText": "Which actress plays Elizabeth Swann in the original trilogy?",
+      "answerText": "Keira Knightley",
+      "tidbits": "Knightley was only 17 years old when she filmed The Curse of the Black Pearl."
+    },
+    {
+      "id": "pink-003",
+      "category": "pink",
+      "difficulty": "easy",
+      "questionText": "Which actor plays blacksmith and reluctant pirate Will Turner?",
+      "answerText": "Orlando Bloom",
+      "tidbits": "Bloom filmed The Curse of the Black Pearl right after his breakout role as Legolas in The Lord of the Rings."
+    },
+    {
+      "id": "pink-004",
+      "category": "pink",
+      "difficulty": "medium",
+      "questionText": "Which Australian actor plays Captain Hector Barbossa across all five movies?",
+      "answerText": "Geoffrey Rush",
+      "tidbits": "Barbossa's love for green apples becomes a running motif throughout the series."
+    },
+    {
+      "id": "pink-005",
+      "category": "pink",
+      "difficulty": "medium",
+      "questionText": "Which British actor performs the motion-capture and voice of tentacle-faced Captain Davy Jones?",
+      "answerText": "Bill Nighy",
+      "tidbits": "Davy Jones's CGI performance won the Academy Award for Best Visual Effects for Dead Man's Chest."
+    },
+    {
+      "id": "pink-006",
+      "category": "pink",
+      "difficulty": "medium",
+      "questionText": "Which Rolling Stones guitarist inspired Jack Sparrow's mannerisms and makes a cameo as Jack's father, Captain Teague?",
+      "answerText": "Keith Richards",
+      "tidbits": "Captain Teague serves as the Keeper of the Pirate Code at Shipwreck Cove."
+    },
+    {
+      "id": "pink-007",
+      "category": "pink",
+      "difficulty": "medium",
+      "questionText": "Who directed the first three Pirates of the Caribbean films?",
+      "answerText": "Gore Verbinski",
+      "tidbits": "Verbinski directed The Curse of the Black Pearl, Dead Man's Chest, and At World's End."
+    },
+    {
+      "id": "pink-008",
+      "category": "pink",
+      "difficulty": "medium",
+      "questionText": "Which Spanish actress plays Angelica, Jack Sparrow's former flame and Blackbeard's daughter, in On Stranger Tides?",
+      "answerText": "Penelope Cruz",
+      "tidbits": "Cruz's real-life sister Monica Cruz served as her body double for several scenes during filming."
+    },
+    {
+      "id": "pink-009",
+      "category": "pink",
+      "difficulty": "hard",
+      "questionText": "Which Academy Award-winning actor plays the undead Spanish pirate hunter Captain Armando Salazar in Dead Men Tell No Tales?",
+      "answerText": "Javier Bardem",
+      "tidbits": "Salazar vows vengeance against all pirates after young Jack Sparrow trapped him in the Devil's Triangle."
+    },
+    {
+      "id": "pink-010",
+      "category": "pink",
+      "difficulty": "hard",
+      "questionText": "Which famous composer wrote the iconic theme 'He's a Pirate' (co-credited with Klaus Badelt on the first film) and scored the sequels?",
+      "answerText": "Hans Zimmer",
+      "tidbits": "Zimmer oversaw the first film's music and took full composer credit on Dead Man's Chest, At World's End, and On Stranger Tides."
+    },
+    {
+      "id": "yellow-001",
+      "category": "yellow",
+      "difficulty": "easy",
+      "questionText": "What happens to Barbossa's cursed crew in The Curse of the Black Pearl whenever they step into moonlight?",
+      "answerText": "They transform into undead skeletons",
+      "tidbits": "The Aztec curse also prevents them from feeling warmth, tasting food, or quenching their thirst."
+    },
+    {
+      "id": "yellow-002",
+      "category": "yellow",
+      "difficulty": "easy",
+      "questionText": "What is locked inside the Dead Man's Chest in the second film?",
+      "answerText": "Davy Jones's still-beating heart",
+      "tidbits": "Whoever stabs the heart must take Davy Jones's place as captain of the Flying Dutchman."
+    },
+    {
+      "id": "yellow-003",
+      "category": "yellow",
+      "difficulty": "easy",
+      "questionText": "What magical artifact in Dead Men Tell No Tales has the power to break every curse at sea?",
+      "answerText": "The Trident of Poseidon",
+      "tidbits": "Destroying the Trident frees Will Turner from the Flying Dutchman and lifts Salazar's curse."
+    },
+    {
+      "id": "yellow-004",
+      "category": "yellow",
+      "difficulty": "medium",
+      "questionText": "What blood debt does Jack Sparrow owe Davy Jones in Dead Man's Chest?",
+      "answerText": "100 years of service aboard the Flying Dutchman (or his soul)",
+      "tidbits": "Davy Jones raised the Black Pearl from the depths for Jack for 13 years as captain in exchange for Jack's soul."
+    },
+    {
+      "id": "yellow-005",
+      "category": "yellow",
+      "difficulty": "medium",
+      "questionText": "What dark mark appears on the palm of a pirate targeted by Davy Jones's Kraken?",
+      "answerText": "The Black Spot",
+      "tidbits": "Bootstrap Bill Turner delivers the Black Spot to Jack Sparrow aboard the Black Pearl."
+    },
+    {
+      "id": "yellow-006",
+      "category": "yellow",
+      "difficulty": "medium",
+      "questionText": "Who is revealed to be the sea goddess Calypso bound in human form in At World's End?",
+      "answerText": "Tia Dalma",
+      "tidbits": "The First Brethren Court bound Calypso in human form with Davy Jones's help so pirates could rule the seas."
+    },
+    {
+      "id": "yellow-007",
+      "category": "yellow",
+      "difficulty": "medium",
+      "questionText": "What is the name of the ruthless East India Trading Company chairman who hunts pirates in the second and third films?",
+      "answerText": "Lord Cutler Beckett",
+      "tidbits": "Beckett seeks Davy Jones's heart to control the Flying Dutchman and wipe out piracy."
+    },
+    {
+      "id": "yellow-008",
+      "category": "yellow",
+      "difficulty": "medium",
+      "questionText": "In Dead Men Tell No Tales, who is revealed to be Barbossa's long-lost daughter?",
+      "answerText": "Carina Smyth",
+      "tidbits": "Carina is a brilliant astronomer and horologist whose diary holds the map to Poseidon's Trident."
+    },
+    {
+      "id": "yellow-009",
+      "category": "yellow",
+      "difficulty": "hard",
+      "questionText": "How many pieces of cursed Aztec gold were in the chest of Cortes that Barbossa's crew stole?",
+      "answerText": "882",
+      "tidbits": "Barbossa's crew spent years tracking down all 882 identical medallions across the globe."
+    },
+    {
+      "id": "yellow-010",
+      "category": "yellow",
+      "difficulty": "hard",
+      "questionText": "Whose blood was originally needed to lift the Aztec curse after Bootstrap Bill Turner was sent to the bottom of the sea?",
+      "answerText": "Will Turner's blood",
+      "tidbits": "Barbossa mistakenly kidnapped Elizabeth Swann because she gave her name as Elizabeth Turner and wore Will's medallion."
+    },
+    {
+      "id": "purple-001",
+      "category": "purple",
+      "difficulty": "easy",
+      "questionText": "What does Jack Sparrow's magical compass point toward instead of north?",
+      "answerText": "The thing its holder wants most in this world",
+      "tidbits": "Because Jack often isn't sure what he wants most, the compass needle frequently spins wildly."
+    },
+    {
+      "id": "purple-002",
+      "category": "purple",
+      "difficulty": "easy",
+      "questionText": "Finish Jack Sparrow's famous exasperated question on the deserted island: 'Why is the _____ always gone?'",
+      "answerText": "Rum",
+      "tidbits": "Elizabeth Swann burned the island's hidden rum stash to create a massive smoke signal for the Royal Navy."
+    },
+    {
+      "id": "purple-003",
+      "category": "purple",
+      "difficulty": "easy",
+      "questionText": "What single-shot item does Jack Sparrow carry for ten years specifically intended for Barbossa?",
+      "answerText": "A pistol with one shot",
+      "tidbits": "When Barbossa marooned Jack on an island, he left him a pistol with a single shot."
+    },
+    {
+      "id": "purple-004",
+      "category": "purple",
+      "difficulty": "medium",
+      "questionText": "What quirky jar does Jack Sparrow wave around taunting Davy Jones in Dead Man's Chest?",
+      "answerText": "A jar of dirt",
+      "tidbits": "Tia Dalma gave Jack the jar of dirt because Davy Jones can only step on dry land once every ten years."
+    },
+    {
+      "id": "purple-005",
+      "category": "purple",
+      "difficulty": "medium",
+      "questionText": "What does Captain Barbossa tell Elizabeth Swann the Pirate Code really is?",
+      "answerText": "More what you'd call 'guidelines' than actual rules",
+      "tidbits": "Barbossa dismisses Elizabeth's invocation of parley with this fan-favorite line."
+    },
+    {
+      "id": "purple-006",
+      "category": "purple",
+      "difficulty": "medium",
+      "questionText": "What is the name of Barbossa's mischievous undead capuchin monkey?",
+      "answerText": "Jack",
+      "tidbits": "Barbossa named the monkey Jack specifically to annoy Jack Sparrow."
+    },
+    {
+      "id": "purple-007",
+      "category": "purple",
+      "difficulty": "medium",
+      "questionText": "What nine everyday objects \u2014 including a wooden eye and a silver coin \u2014 must the Pirate Lords present to convene the Brethren Court?",
+      "answerText": "Pieces of Eight",
+      "tidbits": "Because the First Brethren Court was broke, they threw whatever trinkets were in their pockets into the bowl."
+    },
+    {
+      "id": "purple-008",
+      "category": "purple",
+      "difficulty": "medium",
+      "questionText": "What is the title of the first film's classic opening pirate song, also shared with the Disney theme park ride?",
+      "answerText": "Yo Ho (A Pirate's Life for Me)",
+      "tidbits": "The entire film franchise was inspired by the 1967 Disneyland attraction."
+    },
+    {
+      "id": "purple-009",
+      "category": "purple",
+      "difficulty": "hard",
+      "questionText": "When Commodore James Norrington tells Jack Sparrow, 'You are without a doubt the worst pirate I've ever heard of,' what is Jack's iconic reply?",
+      "answerText": "But you have heard of me.",
+      "tidbits": "That exchange happens right before Jack makes his dramatic escape from Port Royal."
+    },
+    {
+      "id": "purple-010",
+      "category": "purple",
+      "difficulty": "hard",
+      "questionText": "What magical sword does Blackbeard wield in On Stranger Tides that lets him control ships and rigging?",
+      "answerText": "The Sword of Triton",
+      "tidbits": "Barbossa later claims the Sword of Triton after defeating Blackbeard at the Fountain of Youth."
+    },
+    {
+      "id": "green-001",
+      "category": "green",
+      "difficulty": "easy",
+      "questionText": "What is the name of Captain Jack Sparrow's beloved fast ship with black sails?",
+      "answerText": "The Black Pearl",
+      "tidbits": "Before being burned and sunk by Cutler Beckett and raised by Davy Jones, the ship was called the Wicked Wench."
+    },
+    {
+      "id": "green-002",
+      "category": "green",
+      "difficulty": "easy",
+      "questionText": "What is the name of Davy Jones's ghostly submersible ship?",
+      "answerText": "The Flying Dutchman",
+      "tidbits": "The Flying Dutchman is tasked with ferrying souls who died at sea to the next world."
+    },
+    {
+      "id": "green-003",
+      "category": "green",
+      "difficulty": "easy",
+      "questionText": "What colossal tentacled sea monster answers Davy Jones's call to drag ships beneath the waves?",
+      "answerText": "The Kraken",
+      "tidbits": "Lord Beckett later forces Davy Jones to kill the Kraken, and its body washes up on a beach in At World's End."
+    },
+    {
+      "id": "green-004",
+      "category": "green",
+      "difficulty": "medium",
+      "questionText": "What is the name of Blackbeard's fearsome flamethrower-equipped ship in On Stranger Tides?",
+      "answerText": "Queen Anne's Revenge",
+      "tidbits": "Queen Anne's Revenge was the real historical flagship of Edward Teach (Blackbeard)."
+    },
+    {
+      "id": "green-005",
+      "category": "green",
+      "difficulty": "medium",
+      "questionText": "What is the name of the Royal Navy warship that Jack Sparrow and Will Turner steal in Port Royal in the first film?",
+      "answerText": "HMS Interceptor",
+      "tidbits": "The Interceptor was billed as the fastest ship in the Royal Navy \u2014 second only to the Black Pearl."
+    },
+    {
+      "id": "green-006",
+      "category": "green",
+      "difficulty": "medium",
+      "questionText": "What is the name of Lord Cutler Beckett's massive 100-gun flagship destroyed in the climax of At World's End?",
+      "answerText": "HMS Endeavour",
+      "tidbits": "The Black Pearl and the Flying Dutchman sail on opposite sides of the Endeavour and blast it to splinters."
+    },
+    {
+      "id": "green-007",
+      "category": "green",
+      "difficulty": "medium",
+      "questionText": "What is the name of Captain Salazar's ghostly, jagged-bowed warship in Dead Men Tell No Tales?",
+      "answerText": "The Silent Mary",
+      "tidbits": "Its cursed bow literally opens like jaws to crush rival pirate vessels."
+    },
+    {
+      "id": "green-008",
+      "category": "green",
+      "difficulty": "medium",
+      "questionText": "How does Blackbeard keep his trophy collection of captured ships \u2014 including the Black Pearl \u2014 aboard Queen Anne's Revenge?",
+      "answerText": "Shrunken inside glass bottles",
+      "tidbits": "Barbossa later uses the Sword of Triton to restore the Black Pearl to full size in Dead Men Tell No Tales."
+    },
+    {
+      "id": "green-009",
+      "category": "green",
+      "difficulty": "hard",
+      "questionText": "What was the original name of the Black Pearl before Lord Cutler Beckett branded Jack a pirate and burned the vessel?",
+      "answerText": "The Wicked Wench",
+      "tidbits": "Jack freed a cargo of enslaved people aboard the Wicked Wench, leading Beckett to brand him with a 'P' for pirate."
+    },
+    {
+      "id": "green-010",
+      "category": "green",
+      "difficulty": "hard",
+      "questionText": "In Dead Man's Chest, how does Davy Jones summon the Kraken aboard the Flying Dutchman?",
+      "answerText": "By turning a massive wooden capstan (hammer) that thumps the hull",
+      "tidbits": "The rhythmic underwater thumping calls the Kraken to strike the marked vessel."
+    },
+    {
+      "id": "orange-001",
+      "category": "orange",
+      "difficulty": "easy",
+      "questionText": "In The Curse of the Black Pearl, what outrageous story do sailors tell about how Jack Sparrow escaped a deserted island?",
+      "answerText": "He roped together a pair of sea turtles using hair from his back",
+      "tidbits": "In reality, rum-runners came to the island and traded Jack passage off."
+    },
+    {
+      "id": "orange-002",
+      "category": "orange",
+      "difficulty": "easy",
+      "questionText": "Where does the very first sword duel between Jack Sparrow and Will Turner take place?",
+      "answerText": "In Will Turner's blacksmith shop",
+      "tidbits": "Jack eventually gets knocked out by Will's drunken master, Mr. Brown, with a rum bottle."
+    },
+    {
+      "id": "orange-003",
+      "category": "orange",
+      "difficulty": "easy",
+      "questionText": "In At World's End, inside what massive oceanic hazard do the Black Pearl and the Flying Dutchman fight their final battle?",
+      "answerText": "A giant maelstrom (whirlpool)",
+      "tidbits": "Calypso unleashes the storm and maelstrom after being freed from her human form."
+    },
+    {
+      "id": "orange-004",
+      "category": "orange",
+      "difficulty": "medium",
+      "questionText": "Who marries Will Turner and Elizabeth Swann right in the middle of the sword fight during the maelstrom battle?",
+      "answerText": "Captain Barbossa",
+      "tidbits": "As a ship's captain, Barbossa officiates their wedding while parrying enemy attacks."
+    },
+    {
+      "id": "orange-005",
+      "category": "orange",
+      "difficulty": "medium",
+      "questionText": "What dice game do pirates play aboard the Flying Dutchman, where Will Turner wagers his soul to try to free his father?",
+      "answerText": "Liar's Dice",
+      "tidbits": "Will plays Liar's Dice against Davy Jones and Bootstrap Bill to learn where the key to the Dead Man's Chest is hidden."
+    },
+    {
+      "id": "orange-006",
+      "category": "orange",
+      "difficulty": "medium",
+      "questionText": "What dramatic action does Jack Sparrow perform during the final fight in At World's End to save a mortally wounded Will Turner?",
+      "answerText": "He helps Will's hand stab Davy Jones's heart",
+      "tidbits": "Though Jack wanted immortality for himself, he sacrifices it so Will can survive as captain of the Flying Dutchman."
+    },
+    {
+      "id": "orange-007",
+      "category": "orange",
+      "difficulty": "medium",
+      "questionText": "In Dead Men Tell No Tales, what giant building do Jack Sparrow and his crew accidentally drag through the streets of Saint Martin during a bank heist?",
+      "answerText": "The entire bank building",
+      "tidbits": "A team of horses pulls the whole wooden bank off its foundations while Jack tries to rob the safe."
+    },
+    {
+      "id": "orange-008",
+      "category": "orange",
+      "difficulty": "medium",
+      "questionText": "How does Jack Sparrow escape the cannibalistic Pelegostos tribe in Dead Man's Chest?",
+      "answerText": "Tied to a bamboo pole like a kebab, running and pole-vaulting across a ravine",
+      "tidbits": "Jack eventually leaps off a cliff onto the beach while tossing fruit behind him."
+    },
+    {
+      "id": "orange-009",
+      "category": "orange",
+      "difficulty": "hard",
+      "questionText": "Who is elected 'Pirate King' by the Fourth Brethren Court in At World's End?",
+      "answerText": "Elizabeth Swann",
+      "tidbits": "Every Pirate Lord traditionally votes for themselves \u2014 except Jack Sparrow, who casts the deciding second vote for Elizabeth."
+    },
+    {
+      "id": "orange-010",
+      "category": "orange",
+      "difficulty": "hard",
+      "questionText": "In The Curse of the Black Pearl, how does Jack Sparrow secretly make himself temporarily immortal during his final duel with Barbossa?",
+      "answerText": "He slips a cursed Aztec coin out of the chest right before fighting",
+      "tidbits": "Jack tosses the coin to Will Turner at the exact moment Will drops his blood into the chest, making Barbossa mortal right after Jack shoots him."
+    }
+  ]
+}

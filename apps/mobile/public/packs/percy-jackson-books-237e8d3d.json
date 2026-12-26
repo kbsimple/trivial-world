@@ -1,0 +1,506 @@
+{
+  "metadata": {
+    "id": "237e8d3d-1cfc-4571-bbee-03304e89360c",
+    "name": "Percy Jackson Books",
+    "description": "Camp Half-Blood, Olympian gods, epic quests, prophecies, monsters, and magical items from Rick Riordan's Percy Jackson & the Olympians series.",
+    "version": "1.0.0",
+    "author": "Trivial World Team",
+    "createdAt": "2026-12-26T06:09:55.000Z",
+    "updatedAt": "2026-12-26T06:09:55.000Z",
+    "categoryCounts": {
+      "blue": 10,
+      "pink": 10,
+      "yellow": 10,
+      "purple": 10,
+      "green": 10,
+      "orange": 10
+    },
+    "totalQuestions": 60,
+    "checksum": "a5c88b95f583a90811109bd34b43efe74927acb097ef3f9e03ae7103e85399ad",
+    "schemaVersion": "1.0.0",
+    "contentEncoding": "identity",
+    "size": 22799
+  },
+  "questions": [
+    {
+      "id": "blue-001",
+      "category": "blue",
+      "difficulty": "easy",
+      "questionText": "What is the name of the summer training camp on Long Island where Greek demigods learn to survive?",
+      "answerText": "Camp Half-Blood",
+      "tidbits": "Located on Long Island Sound, Camp Half-Blood is protected by magical borders and a strawberry farm cover."
+    },
+    {
+      "id": "blue-002",
+      "category": "blue",
+      "difficulty": "easy",
+      "questionText": "Where is the entrance to Mount Olympus located in modern-day New York City?",
+      "answerText": "The Empire State Building",
+      "tidbits": "Demigods ask the lobby security guard for the key to the 600th floor to ride the elevator to Olympus."
+    },
+    {
+      "id": "blue-003",
+      "category": "blue",
+      "difficulty": "easy",
+      "questionText": "Which U.S. city holds the entrance to the Underworld in The Lightning Thief?",
+      "answerText": "Los Angeles",
+      "tidbits": "Percy, Annabeth, and Grover enter the Underworld through DOA Recording Studios in Los Angeles."
+    },
+    {
+      "id": "blue-004",
+      "category": "blue",
+      "difficulty": "medium",
+      "questionText": "What is the name of the boarding school Percy attends at the start of The Lightning Thief?",
+      "answerText": "Yancy Academy",
+      "tidbits": "Yancy Academy is a private boarding school in upstate New York for troubled kids."
+    },
+    {
+      "id": "blue-005",
+      "category": "blue",
+      "difficulty": "medium",
+      "questionText": "Which Las Vegas hotel traps Percy, Annabeth, and Grover so they lose five days without realizing it?",
+      "answerText": "The Lotus Hotel and Casino",
+      "tidbits": "Inspired by the Lotus-Eaters of the Odyssey, the hotel makes guests forget the passage of time."
+    },
+    {
+      "id": "blue-006",
+      "category": "blue",
+      "difficulty": "medium",
+      "questionText": "In The Sea of Monsters, which real-world region of the Atlantic Ocean is revealed to be the Sea of Monsters?",
+      "answerText": "The Bermuda Triangle",
+      "tidbits": "The Sea of Monsters shifts locations over the centuries alongside the heart of Western civilization."
+    },
+    {
+      "id": "blue-007",
+      "category": "blue",
+      "difficulty": "medium",
+      "questionText": "What is the name of the vast underground maze created by Daedalus that is central to the fourth book?",
+      "answerText": "The Labyrinth",
+      "tidbits": "The Labyrinth stretches beneath the entire United States and shifts constantly unless navigated with a clear-sighted mortal or Ariadne's string."
+    },
+    {
+      "id": "blue-008",
+      "category": "blue",
+      "difficulty": "medium",
+      "questionText": "On which California mountain do the Titans rebuild Mount Othrys in The Titan's Curse?",
+      "answerText": "Mount Tamalpais",
+      "tidbits": "Mount Tamalpais sits just north of San Francisco and serves as the Titans' fortress in the West."
+    },
+    {
+      "id": "blue-009",
+      "category": "blue",
+      "difficulty": "hard",
+      "questionText": "Which iconic St. Louis landmark does Percy leap from into the Mississippi River after fighting the Chimera?",
+      "answerText": "The Gateway Arch",
+      "tidbits": "Percy discovers that falling into water heals him and lets him breathe underwater when he hits the Mississippi."
+    },
+    {
+      "id": "blue-010",
+      "category": "blue",
+      "difficulty": "hard",
+      "questionText": "What is the name of the island where Calypso is exiled and where Percy washes ashore in The Battle of the Labyrinth?",
+      "answerText": "Ogygia",
+      "tidbits": "Ogygia is a magical island that cannot be found twice by the same hero."
+    },
+    {
+      "id": "pink-001",
+      "category": "pink",
+      "difficulty": "easy",
+      "questionText": "Who is Percy Jackson's godly parent?",
+      "answerText": "Poseidon",
+      "tidbits": "Poseidon is the Greek god of the sea, earthquakes, and horses, and one of the Big Three."
+    },
+    {
+      "id": "pink-002",
+      "category": "pink",
+      "difficulty": "easy",
+      "questionText": "What is the full name of Percy's best friend who is a satyr and his original protector?",
+      "answerText": "Grover Underwood",
+      "tidbits": "Grover dreams of earning his searcher's license to find the lost nature god Pan."
+    },
+    {
+      "id": "pink-003",
+      "category": "pink",
+      "difficulty": "easy",
+      "questionText": "Who is the daughter of Athena who accompanies Percy on his very first quest?",
+      "answerText": "Annabeth Chase",
+      "tidbits": "Annabeth arrived at Camp Half-Blood at age seven alongside Luke Castellan and Thalia Grace."
+    },
+    {
+      "id": "pink-004",
+      "category": "pink",
+      "difficulty": "medium",
+      "questionText": "Which son of Hermes betrays Camp Half-Blood and becomes the host for Kronos?",
+      "answerText": "Luke Castellan",
+      "tidbits": "Luke's resentment toward the Olympian gods drives the overarching conflict of the five-book series."
+    },
+    {
+      "id": "pink-005",
+      "category": "pink",
+      "difficulty": "medium",
+      "questionText": "What is the name of Percy's Cyclops half-brother who is introduced in The Sea of Monsters?",
+      "answerText": "Tyson",
+      "tidbits": "Tyson is immune to fire and later becomes a skilled craftsman in Poseidon's underwater forges."
+    },
+    {
+      "id": "pink-006",
+      "category": "pink",
+      "difficulty": "medium",
+      "questionText": "Who is the daughter of Zeus who was turned into a pine tree on Half-Blood Hill before being revived by the Golden Fleece?",
+      "answerText": "Thalia Grace",
+      "tidbits": "Thalia later joins the Hunters of Artemis to avoid turning sixteen and triggering the Great Prophecy."
+    },
+    {
+      "id": "pink-007",
+      "category": "pink",
+      "difficulty": "medium",
+      "questionText": "Which son of Hades can shadow-travel and summon skeletal warriors?",
+      "answerText": "Nico di Angelo",
+      "tidbits": "Nico and his older sister Bianca were kept out of time in the Lotus Casino since before World War II."
+    },
+    {
+      "id": "pink-008",
+      "category": "pink",
+      "difficulty": "medium",
+      "questionText": "What is the name of the clear-sighted mortal girl who helps Percy navigate the Labyrinth and becomes the new Oracle?",
+      "answerText": "Rachel Elizabeth Dare",
+      "tidbits": "Rachel can see through the Mist, allowing her to spot monsters and guide the demigods through Daedalus's maze."
+    },
+    {
+      "id": "pink-009",
+      "category": "pink",
+      "difficulty": "hard",
+      "questionText": "Which daughter of Ares leads the quest for the Golden Fleece before Percy and Annabeth catch up to her?",
+      "answerText": "Clarisse La Rue",
+      "tidbits": "Clarisse also defeats the Lydian drakon in The Last Olympian after Silena Beauregard falls in battle."
+    },
+    {
+      "id": "pink-010",
+      "category": "pink",
+      "difficulty": "hard",
+      "questionText": "Who is the daughter of Aphrodite who secretly spies for Luke before sacrificing herself wearing Clarisse's armor?",
+      "answerText": "Silena Beauregard",
+      "tidbits": "Silena's final act rallies the Ares cabin to join the Battle of Manhattan."
+    },
+    {
+      "id": "yellow-001",
+      "category": "yellow",
+      "difficulty": "easy",
+      "questionText": "What stolen weapon of Zeus is Percy accused of taking in The Lightning Thief?",
+      "answerText": "The Master Bolt",
+      "tidbits": "Luke stole both Zeus's Master Bolt and Hades's Helm of Darkness during the winter solstice."
+    },
+    {
+      "id": "yellow-002",
+      "category": "yellow",
+      "difficulty": "easy",
+      "questionText": "What magical artifact must Percy and his friends retrieve in The Sea of Monsters to heal Thalia's poisoned tree?",
+      "answerText": "The Golden Fleece",
+      "tidbits": "The Golden Fleece was guarded by the Cyclops Polyphemus on his island in the Sea of Monsters."
+    },
+    {
+      "id": "yellow-003",
+      "category": "yellow",
+      "difficulty": "easy",
+      "questionText": "Which Greek Titan is the main antagonist trying to overthrow Olympus throughout the original five books?",
+      "answerText": "Kronos",
+      "tidbits": "Kronos is the Titan lord of time who was cut into pieces and cast into Tartarus by his Olympian children."
+    },
+    {
+      "id": "yellow-004",
+      "category": "yellow",
+      "difficulty": "medium",
+      "questionText": "In which river does Percy bathe in The Last Olympian to gain the Curse of Achilles?",
+      "answerText": "The River Styx",
+      "tidbits": "Percy anchors himself to the mortal world by thinking of Annabeth; his weak spot is the small of his back."
+    },
+    {
+      "id": "yellow-005",
+      "category": "yellow",
+      "difficulty": "medium",
+      "questionText": "Who actually makes the final choice foretold in the Great Prophecy to defeat Kronos?",
+      "answerText": "Luke Castellan",
+      "tidbits": "Percy hands Annabeth's knife to Luke, who strikes his own Achilles heel to destroy Kronos's vessel."
+    },
+    {
+      "id": "yellow-006",
+      "category": "yellow",
+      "difficulty": "medium",
+      "questionText": "Which goddess is kidnapped by the Titan Atlas in The Titan's Curse?",
+      "answerText": "Artemis",
+      "tidbits": "Atlas forces Artemis to hold up the sky until Percy temporarily takes the burden from her."
+    },
+    {
+      "id": "yellow-007",
+      "category": "yellow",
+      "difficulty": "medium",
+      "questionText": "In The Lightning Thief, how many pearls does a Nereid give Percy to escape the Underworld?",
+      "answerText": "Three",
+      "tidbits": "Because there are only three pearls, Percy has to leave his mother Sally behind with Hades before Hades later releases her."
+    },
+    {
+      "id": "yellow-008",
+      "category": "yellow",
+      "difficulty": "medium",
+      "questionText": "Which ancient inventor turns out to be the disguised swordsmanship instructor Quintus in The Battle of the Labyrinth?",
+      "answerText": "Daedalus",
+      "tidbits": "Daedalus transferred his soul into automaton bodies for millennia to evade death."
+    },
+    {
+      "id": "yellow-009",
+      "category": "yellow",
+      "difficulty": "hard",
+      "questionText": "What was the exact deadline Zeus gave Percy to return the Master Bolt in The Lightning Thief?",
+      "answerText": "The summer solstice",
+      "tidbits": "If the bolt was not returned by the summer solstice on June 21, Zeus threatened war against Poseidon."
+    },
+    {
+      "id": "yellow-010",
+      "category": "yellow",
+      "difficulty": "hard",
+      "questionText": "What reward does Percy ask the Olympians for at the end of The Last Olympian instead of immortality?",
+      "answerText": "To claim all their children and build cabins for minor gods",
+      "tidbits": "Percy makes the gods swear on the River Styx to claim their demigod children by age thirteen and honor minor deities."
+    },
+    {
+      "id": "purple-001",
+      "category": "purple",
+      "difficulty": "easy",
+      "questionText": "What is the name of Percy's celestial bronze sword that disguises itself as a ballpoint pen?",
+      "answerText": "Riptide",
+      "tidbits": "Its ancient Greek name is Anaklusmos, and it always reappears in Percy's pocket if lost."
+    },
+    {
+      "id": "purple-002",
+      "category": "purple",
+      "difficulty": "easy",
+      "questionText": "What magical Yankees baseball cap does Annabeth wear to become invisible?",
+      "answerText": "A cap of invisibility",
+      "tidbits": "Annabeth's mother, Athena, gifted her the New York Yankees cap."
+    },
+    {
+      "id": "purple-003",
+      "category": "purple",
+      "difficulty": "easy",
+      "questionText": "What is the title of the fifth and final book in the original Percy Jackson & the Olympians series?",
+      "answerText": "The Last Olympian",
+      "tidbits": "Published in 2009, The Last Olympian culminates in the Battle of Manhattan."
+    },
+    {
+      "id": "purple-004",
+      "category": "purple",
+      "difficulty": "medium",
+      "questionText": "What is the name of the supernatural veil that hides monsters and gods from mortal eyes?",
+      "answerText": "The Mist",
+      "tidbits": "The Mist causes mortals to reinterpret swords as baseball bats or monsters as ordinary animals."
+    },
+    {
+      "id": "purple-005",
+      "category": "purple",
+      "difficulty": "medium",
+      "questionText": "What food and drink heal demigods in small doses but will burn them to ashes if they consume too much?",
+      "answerText": "Ambrosia and nectar",
+      "tidbits": "To each demigod, ambrosia and nectar taste like their favorite comfort food \u2014 for Percy, his mom's blue chocolate chip cookies."
+    },
+    {
+      "id": "purple-006",
+      "category": "purple",
+      "difficulty": "medium",
+      "questionText": "What color food does Sally Jackson famously make for Percy as a quiet act of rebellion against Gabe Ugliano?",
+      "answerText": "Blue",
+      "tidbits": "Gabe once insisted there was no such thing as blue food, so Sally made blue pancakes, cookies, and birthday cakes."
+    },
+    {
+      "id": "purple-007",
+      "category": "purple",
+      "difficulty": "medium",
+      "questionText": "What is the name of the immortal centaur who serves as Activities Director at Camp Half-Blood?",
+      "answerText": "Chiron",
+      "tidbits": "Chiron also disguised himself as Percy's Latin teacher, Mr. Brunner, at Yancy Academy."
+    },
+    {
+      "id": "purple-008",
+      "category": "purple",
+      "difficulty": "medium",
+      "questionText": "What is the name of the third book in the Percy Jackson & the Olympians series?",
+      "answerText": "The Titan's Curse",
+      "tidbits": "Published in 2007, it introduces Nico and Bianca di Angelo, Zoe Nightshade, and the Hunters of Artemis."
+    },
+    {
+      "id": "purple-009",
+      "category": "purple",
+      "difficulty": "hard",
+      "questionText": "What rare magical metal is Percy's sword Riptide forged from?",
+      "answerText": "Celestial bronze",
+      "tidbits": "Celestial bronze harms monsters and demigods but passes harmlessly through ordinary mortals."
+    },
+    {
+      "id": "purple-010",
+      "category": "purple",
+      "difficulty": "hard",
+      "questionText": "In The Lightning Thief, what is the opening chapter's memorable title?",
+      "answerText": "I Accidentally Vaporize My Pre-Algebra Teacher",
+      "tidbits": "Mrs. Dodds, Percy's pre-algebra teacher, turns out to be the Fury Alecto."
+    },
+    {
+      "id": "green-001",
+      "category": "green",
+      "difficulty": "easy",
+      "questionText": "Which three-headed dog guards the gates of the Underworld?",
+      "answerText": "Cerberus",
+      "tidbits": "Annabeth distracts Cerberus with a red rubber ball so Percy and Grover can slip past."
+    },
+    {
+      "id": "green-002",
+      "category": "green",
+      "difficulty": "easy",
+      "questionText": "Which snake-haired Gorgon runs Aunty Em's Garden Gnome Emporium in New Jersey?",
+      "answerText": "Medusa",
+      "tidbits": "Percy defeats Medusa using a reflective gazing ball and mails her head to Mount Olympus."
+    },
+    {
+      "id": "green-003",
+      "category": "green",
+      "difficulty": "easy",
+      "questionText": "Which Greek god of wine is forced by Zeus to serve as the grumpy director of Camp Half-Blood?",
+      "answerText": "Dionysus",
+      "tidbits": "Known as Mr. D at camp, he deliberately gets Percy's name wrong, calling him 'Peter Johnson' or 'Perry Johansson.'"
+    },
+    {
+      "id": "green-004",
+      "category": "green",
+      "difficulty": "medium",
+      "questionText": "What is the name of Percy's loyal black pegasus, whom he first rescues from Luke's cruise ship?",
+      "answerText": "Blackjack",
+      "tidbits": "Blackjack loves donuts and always calls Percy 'boss.'"
+    },
+    {
+      "id": "green-005",
+      "category": "green",
+      "difficulty": "medium",
+      "questionText": "What kind of mythological creature is Mrs. O'Leary, the giant friendly pet Percy inherits from Daedalus?",
+      "answerText": "A hellhound",
+      "tidbits": "Mrs. O'Leary is the only friendly hellhound in the world and can shadow-travel across great distances."
+    },
+    {
+      "id": "green-006",
+      "category": "green",
+      "difficulty": "medium",
+      "questionText": "Which Greek god of war tricks Percy into carrying a cursed backpack in The Lightning Thief?",
+      "answerText": "Ares",
+      "tidbits": "Percy defeats Ares in a beach duel in Santa Monica, drawing golden ichor and winning back Hades's Helm of Darkness."
+    },
+    {
+      "id": "green-007",
+      "category": "green",
+      "difficulty": "medium",
+      "questionText": "What is the name of the ancient nature god that Grover searches for throughout the series?",
+      "answerText": "Pan",
+      "tidbits": "When Grover finally finds Pan in the Labyrinth, Pan passes his spirit to the group before fading."
+    },
+    {
+      "id": "green-008",
+      "category": "green",
+      "difficulty": "medium",
+      "questionText": "Which massive storm giant and father of monsters breaks free from Mount St. Helens in The Last Olympian?",
+      "answerText": "Typhon",
+      "tidbits": "The Olympian gods battle Typhon across the United States until Poseidon's army helps drag him into the Hudson River."
+    },
+    {
+      "id": "green-009",
+      "category": "green",
+      "difficulty": "hard",
+      "questionText": "What is the name of the sea creature \u2014 half cow, half serpent \u2014 whose sacrifice could destroy Olympus in The Titan's Curse?",
+      "answerText": "The Ophiotaurus",
+      "tidbits": "Percy nicknames the Ophiotaurus 'Bessie' before learning its true mythological power."
+    },
+    {
+      "id": "green-010",
+      "category": "green",
+      "difficulty": "hard",
+      "questionText": "Which Cyclops guards the Golden Fleece and tricks satyrs into his cave using its power?",
+      "answerText": "Polyphemus",
+      "tidbits": "Just like Odysseus in the Odyssey, Annabeth uses the alias 'Nobody' to outwit Polyphemus."
+    },
+    {
+      "id": "orange-001",
+      "category": "orange",
+      "difficulty": "easy",
+      "questionText": "What team combat game do campers play in the woods at Camp Half-Blood every Friday?",
+      "answerText": "Capture the Flag",
+      "tidbits": "Percy first discovers his water powers during Capture the Flag when Clarisse's cabin corners him by a creek."
+    },
+    {
+      "id": "orange-002",
+      "category": "orange",
+      "difficulty": "easy",
+      "questionText": "What cabin number at Camp Half-Blood belongs to Poseidon?",
+      "answerText": "Cabin 3",
+      "tidbits": "Cabins 1, 2, and 3 belong to Zeus, Hera, and Poseidon, respectively."
+    },
+    {
+      "id": "orange-003",
+      "category": "orange",
+      "difficulty": "easy",
+      "questionText": "What are the two learning differences shared by almost all Greek demigods because their brains are hardwired for battle and Ancient Greek?",
+      "answerText": "ADHD and dyslexia",
+      "tidbits": "ADHD reflects battlefield reflexes, while dyslexia comes from their minds being wired to read Ancient Greek."
+    },
+    {
+      "id": "orange-004",
+      "category": "orange",
+      "difficulty": "medium",
+      "questionText": "Which ancient sport does Tantalus reinstate at Camp Half-Blood in The Sea of Monsters?",
+      "answerText": "Chariot racing",
+      "tidbits": "Stymphalian birds interrupt the race until Percy and Annabeth scatter them with Chiron's booming Dean Martin music."
+    },
+    {
+      "id": "orange-005",
+      "category": "orange",
+      "difficulty": "medium",
+      "questionText": "What is the name of the cruise ship that serves as Luke's headquarters in The Sea of Monsters?",
+      "answerText": "Princess Andromeda",
+      "tidbits": "The Princess Andromeda carries monsters and rogue demigods alongside mortals under a trance."
+    },
+    {
+      "id": "orange-006",
+      "category": "orange",
+      "difficulty": "medium",
+      "questionText": "Which cabin at Camp Half-Blood houses all unclaimed demigods before Percy's wish at the end of the series?",
+      "answerText": "Cabin 11 (Hermes)",
+      "tidbits": "Because Hermes is the god of travelers, Cabin 11 welcomes all visitors and unclaimed campers."
+    },
+    {
+      "id": "orange-007",
+      "category": "orange",
+      "difficulty": "medium",
+      "questionText": "What do Camp Half-Blood campers earn at the end of each summer to wear on their leather necklaces?",
+      "answerText": "A painted clay bead",
+      "tidbits": "Each bead depicts the most memorable event of that summer, such as Thalia's pine tree or a trident."
+    },
+    {
+      "id": "orange-008",
+      "category": "orange",
+      "difficulty": "medium",
+      "questionText": "Who trains the Hunters of Artemis and dies battling her father Atlas in The Titan's Curse?",
+      "answerText": "Zoe Nightshade",
+      "tidbits": "After Zoe's death, Artemis turns her spirit into a constellation in the night sky."
+    },
+    {
+      "id": "orange-009",
+      "category": "orange",
+      "difficulty": "hard",
+      "questionText": "In The Last Olympian, which New York City bridge does Percy destroy to halt Kronos's advancing army?",
+      "answerText": "The Williamsburg Bridge",
+      "tidbits": "Michael Yew, head counselor of the Apollo cabin, falls during the defense of the Williamsburg Bridge."
+    },
+    {
+      "id": "orange-010",
+      "category": "orange",
+      "difficulty": "hard",
+      "questionText": "What magical bronze automatons are activated by Annabeth's Daedalus plan to help defend Manhattan?",
+      "answerText": "The city's statues",
+      "tidbits": "Statues across New York City, including figures from parks and plazas, march into battle for Olympus."
+    }
+  ]
+}

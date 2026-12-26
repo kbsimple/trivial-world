@@ -1,0 +1,506 @@
+{
+  "metadata": {
+    "id": "b0f01c12-11ed-4e2d-9b1b-4b6485fc7baf",
+    "name": "Mountain Biking",
+    "description": "Iconic singletrack destinations, suspension and drivetrain tech, riding skills, trail ratings, racing disciplines, maintenance, and MTB history.",
+    "version": "1.0.0",
+    "author": "Trivial World Team",
+    "createdAt": "2026-12-26T06:09:55.000Z",
+    "updatedAt": "2026-12-26T06:09:55.000Z",
+    "categoryCounts": {
+      "blue": 10,
+      "pink": 10,
+      "yellow": 10,
+      "purple": 10,
+      "green": 10,
+      "orange": 10
+    },
+    "totalQuestions": 60,
+    "checksum": "0b7e4c8bb194e7826d7f58416b36a44168b38a54edd51880ed0ced1cfc642d67",
+    "schemaVersion": "1.0.0",
+    "contentEncoding": "identity",
+    "size": 23085
+  },
+  "questions": [
+    {
+      "id": "blue-001",
+      "category": "blue",
+      "difficulty": "easy",
+      "questionText": "Which British Columbia resort town is home to the world's most famous lift-served mountain bike park?",
+      "answerText": "Whistler",
+      "tidbits": "Whistler Mountain Bike Park features iconic trails like A-Line, Crank It Up, and Dirt Merchant."
+    },
+    {
+      "id": "blue-002",
+      "category": "blue",
+      "difficulty": "easy",
+      "questionText": "Which Utah town is famous for red-rock mountain biking trails like Slickrock and The Whole Enchilada?",
+      "answerText": "Moab",
+      "tidbits": "Moab's Navajo sandstone offers surprisingly grippy traction even on steep pitches."
+    },
+    {
+      "id": "blue-003",
+      "category": "blue",
+      "difficulty": "easy",
+      "questionText": "Which Marin County, California peak is widely recognized as the birthplace of modern mountain biking in the 1970s?",
+      "answerText": "Mount Tamalpais",
+      "tidbits": "Pioneers raced modified cruiser bikes down Repack Road on Mount Tamalpais."
+    },
+    {
+      "id": "blue-004",
+      "category": "blue",
+      "difficulty": "medium",
+      "questionText": "Which Arkansas city has transformed into a major mountain biking destination with trails like Slaughter Pen and Coler?",
+      "answerText": "Bentonville",
+      "tidbits": "Bentonville markets itself as the Mountain Biking Capital of the World with hundreds of miles of trails."
+    },
+    {
+      "id": "blue-005",
+      "category": "blue",
+      "difficulty": "medium",
+      "questionText": "Which red-rock town in northern Arizona is known for technical slickrock trails like Hiline and Hangover?",
+      "answerText": "Sedona",
+      "tidbits": "Sedona's trails combine dramatic canyon views with exposed ledges and technical climbs."
+    },
+    {
+      "id": "blue-006",
+      "category": "blue",
+      "difficulty": "medium",
+      "questionText": "Which classic Moab trail drops roughly 7,000 vertical feet from the La Sal Mountains to the Colorado River?",
+      "answerText": "The Whole Enchilada",
+      "tidbits": "The full route stretches over 26 miles across alpine forest, desert mesa, and slickrock canyons."
+    },
+    {
+      "id": "blue-007",
+      "category": "blue",
+      "difficulty": "medium",
+      "questionText": "Which North Vancouver mountain region gave its name to elevated wooden skinnies, ladders, and steep technical stunts?",
+      "answerText": "The North Shore",
+      "tidbits": "Mount Fromme, Mount Seymour, and Cypress Mountain make up Vancouver's famous North Shore."
+    },
+    {
+      "id": "blue-008",
+      "category": "blue",
+      "difficulty": "medium",
+      "questionText": "Which New Zealand town on the North Island is world-renowned for its Whakarewarewa redwood forest singletrack?",
+      "answerText": "Rotorua",
+      "tidbits": "Rotorua hosts a flagship stop of the Crankworx World Tour each year."
+    },
+    {
+      "id": "blue-009",
+      "category": "blue",
+      "difficulty": "hard",
+      "questionText": "Which historic downhill race course on Mount Tamalpais got its name because riders had to repack their coaster brakes with grease after every run?",
+      "answerText": "Repack",
+      "tidbits": "Coaster brake hubs got so hot on the steep 2-mile descent that the grease literally burned off."
+    },
+    {
+      "id": "blue-010",
+      "category": "blue",
+      "difficulty": "hard",
+      "questionText": "In which Utah town near Zion National Park is Red Bull Rampage held each year?",
+      "answerText": "Virgin",
+      "tidbits": "Red Bull Rampage takes place on steep sandstone ridges and mesas outside Virgin, Utah."
+    },
+    {
+      "id": "pink-001",
+      "category": "pink",
+      "difficulty": "easy",
+      "questionText": "What color and shape symbol marks the easiest beginner mountain bike trails on the standard IMBA rating system?",
+      "answerText": "Green circle",
+      "tidbits": "Trail ratings mirror ski slopes: green circle, blue square, black diamond, and double black diamond."
+    },
+    {
+      "id": "pink-002",
+      "category": "pink",
+      "difficulty": "easy",
+      "questionText": "What term describes a narrow trail roughly the width of a bike's handlebars?",
+      "answerText": "Singletrack",
+      "tidbits": "Singletrack contrasts with wider doubletrack or fire roads."
+    },
+    {
+      "id": "pink-003",
+      "category": "pink",
+      "difficulty": "easy",
+      "questionText": "What is a banked turn on a mountain bike trail called?",
+      "answerText": "A berm",
+      "tidbits": "Berms allow riders to carry speed through corners by pushing their tires into the angled wall."
+    },
+    {
+      "id": "pink-004",
+      "category": "pink",
+      "difficulty": "medium",
+      "questionText": "What is the term for a smooth, undulating trail designed to let riders maintain momentum by pumping rather than pedaling?",
+      "answerText": "A flow trail",
+      "tidbits": "Flow trails typically feature rollers, berms, and tabletop jumps with predictable sightlines."
+    },
+    {
+      "id": "pink-005",
+      "category": "pink",
+      "difficulty": "medium",
+      "questionText": "What type of jump has a flat filled-in deck between the takeoff lip and the landing slope, making it safer for learning?",
+      "answerText": "A tabletop",
+      "tidbits": "Unlike a gap jump, coming up short on a tabletop lets you land safely on the flat top."
+    },
+    {
+      "id": "pink-006",
+      "category": "pink",
+      "difficulty": "medium",
+      "questionText": "What slang term describes a chaotic, rocky, jagged section of trail full of uneven boulders?",
+      "answerText": "A rock garden",
+      "tidbits": "Riders tackle rock gardens by looking ahead, staying loose, and keeping momentum."
+    },
+    {
+      "id": "pink-007",
+      "category": "pink",
+      "difficulty": "medium",
+      "questionText": "What is a 'mullet' or 'MX' mountain bike wheel setup?",
+      "answerText": "A 29-inch front wheel and a 27.5-inch rear wheel",
+      "tidbits": "The larger front wheel rolls over obstacles smoothly while the smaller rear wheel increases agility and clearance."
+    },
+    {
+      "id": "pink-008",
+      "category": "pink",
+      "difficulty": "medium",
+      "questionText": "What trail etiquette acronym stands for the International Mountain Bicycling Association?",
+      "answerText": "IMBA",
+      "tidbits": "IMBA promotes sustainable trail building and responsible riding etiquette worldwide."
+    },
+    {
+      "id": "pink-009",
+      "category": "pink",
+      "difficulty": "hard",
+      "questionText": "What does 'chunder' refer to in mountain bike slang?",
+      "answerText": "Rough, loose, choppy, or rocky terrain",
+      "tidbits": "High-speed chunder tests both suspension damping and a rider's ability to stay relaxed."
+    },
+    {
+      "id": "pink-010",
+      "category": "pink",
+      "difficulty": "hard",
+      "questionText": "On standard multi-use trails, who has the right-of-way between an uphill mountain biker and a downhill mountain biker?",
+      "answerText": "The uphill rider",
+      "tidbits": "Downhill riders yield to uphill riders because stopping and restarting on a steep climb is much harder."
+    },
+    {
+      "id": "yellow-001",
+      "category": "yellow",
+      "difficulty": "easy",
+      "questionText": "What nickname were the heavy 1930s-1950s cruiser bikes modified by Marin County pioneers in the 1970s called?",
+      "answerText": "Klunkers",
+      "tidbits": "Riders stripped down Schwinn Excelsiors and added drum brakes and knobby tires to race downhill."
+    },
+    {
+      "id": "yellow-002",
+      "category": "yellow",
+      "difficulty": "easy",
+      "questionText": "Which major bicycle company released the Stumpjumper in 1981, the first mass-produced mountain bike?",
+      "answerText": "Specialized",
+      "tidbits": "The original Stumpjumper cost around $750 and brought mountain biking to mainstream bike shops."
+    },
+    {
+      "id": "yellow-003",
+      "category": "yellow",
+      "difficulty": "easy",
+      "questionText": "In what year did cross-country mountain biking make its debut as an Olympic sport in Atlanta?",
+      "answerText": "1996",
+      "tidbits": "Bart Brentjens and Paola Pezzo won the first Olympic mountain biking gold medals."
+    },
+    {
+      "id": "yellow-004",
+      "category": "yellow",
+      "difficulty": "medium",
+      "questionText": "Which Marin County pioneer co-founded the Repack races and is widely called one of the 'Founding Fathers of Mountain Biking'?",
+      "answerText": "Gary Fisher",
+      "tidbits": "Fisher later launched Gary Fisher Bicycles and championed 29-inch wheels in the late 1990s."
+    },
+    {
+      "id": "yellow-005",
+      "category": "yellow",
+      "difficulty": "medium",
+      "questionText": "Which legendary framebuilder built the first custom-welded mountain bike frame in 1977 and founded Breezer Bikes?",
+      "answerText": "Joe Breeze",
+      "tidbits": "Breezer #1 is displayed in the Smithsonian Institution."
+    },
+    {
+      "id": "yellow-006",
+      "category": "yellow",
+      "difficulty": "medium",
+      "questionText": "Which brand introduced the RS-1 in 1989, the first widely successful mountain bike suspension fork?",
+      "answerText": "RockShox",
+      "tidbits": "Founded by Paul Turner and Steve Simons, RockShox brought motocross-inspired suspension to mountain bikes."
+    },
+    {
+      "id": "yellow-007",
+      "category": "yellow",
+      "difficulty": "medium",
+      "questionText": "Which South African downhill racer holds the men's record for the most UCI Downhill World Cup wins?",
+      "answerText": "Greg Minnaar",
+      "tidbits": "Minnaar won four UCI Downhill World Championships and over 20 World Cup races across two decades."
+    },
+    {
+      "id": "yellow-008",
+      "category": "yellow",
+      "difficulty": "medium",
+      "questionText": "Which Swiss cross-country legend won 10 UCI Elite Men's XCO World Championships and 2016 Olympic gold?",
+      "answerText": "Nino Schurter",
+      "tidbits": "Schurter dominated modern cross-country racing with unmatched technical descending skills."
+    },
+    {
+      "id": "yellow-009",
+      "category": "yellow",
+      "difficulty": "hard",
+      "questionText": "Which French female racer won a record 13 UCI Downhill World Championships and 2008 Olympic BMX gold?",
+      "answerText": "Anne-Caroline Chausson",
+      "tidbits": "Chausson won nine consecutive elite downhill world titles from 1996 to 2005."
+    },
+    {
+      "id": "yellow-010",
+      "category": "yellow",
+      "difficulty": "hard",
+      "questionText": "Which iconic 1990s mountain bike brand did Tom Ritchey, Gary Fisher, and Charlie Kelly co-found?",
+      "answerText": "MountainBikes",
+      "tidbits": "Founded in 1979, the company literally gave the entire sport its name."
+    },
+    {
+      "id": "purple-001",
+      "category": "purple",
+      "difficulty": "easy",
+      "questionText": "What is the name of the neutral, balanced standing stance riders use when descending \u2014 pedals level, knees and elbows bent?",
+      "answerText": "The attack position (ready position)",
+      "tidbits": "Staying centered with 'heavy feet, light hands' lets the bike move beneath you over bumps."
+    },
+    {
+      "id": "purple-002",
+      "category": "purple",
+      "difficulty": "easy",
+      "questionText": "Which brake \u2014 front or rear \u2014 provides the majority of a mountain bike's stopping power?",
+      "answerText": "The front brake",
+      "tidbits": "Weight shifts forward under braking, giving the front tire roughly 70% of total stopping power."
+    },
+    {
+      "id": "purple-003",
+      "category": "purple",
+      "difficulty": "easy",
+      "questionText": "What technique raises the front wheel using a rearward weight shift without pedaling, allowing you to roll over roots or drops?",
+      "answerText": "A manual",
+      "tidbits": "Unlike a wheelie, a manual is performed standing up without pedaling."
+    },
+    {
+      "id": "purple-004",
+      "category": "purple",
+      "difficulty": "medium",
+      "questionText": "What is the move called when a rider lifts both wheels off the ground simultaneously by first lifting the front wheel and then scooping the rear?",
+      "answerText": "A bunny hop",
+      "tidbits": "A proper American bunny hop lets riders clear logs, rocks, and drainage ditches at speed."
+    },
+    {
+      "id": "purple-005",
+      "category": "purple",
+      "difficulty": "medium",
+      "questionText": "When cornering on a flat turn without a berm, which pedal should generally be pushed down to maximize tire traction?",
+      "answerText": "The outside pedal",
+      "tidbits": "Dropping the outside foot lets you lean the bike beneath your body while driving weight into the tire knobs."
+    },
+    {
+      "id": "purple-006",
+      "category": "purple",
+      "difficulty": "medium",
+      "questionText": "Where should a rider look when navigating a technical section with rocks or tight trees?",
+      "answerText": "Down the trail where you want to go",
+      "tidbits": "Target fixation \u2014 staring at a rock or tree \u2014 subconsciously steers your bike straight into it."
+    },
+    {
+      "id": "purple-007",
+      "category": "purple",
+      "difficulty": "medium",
+      "questionText": "What technique uses your arms and legs to push the bike into the backsides of rollers and berms to generate speed without pedaling?",
+      "answerText": "Pumping",
+      "tidbits": "Pumping is the core skill behind pump tracks and flow trails."
+    },
+    {
+      "id": "purple-008",
+      "category": "purple",
+      "difficulty": "medium",
+      "questionText": "What is the steepness-handling technique of lowering your saddle out of the way before a descent?",
+      "answerText": "Dropping the seatpost",
+      "tidbits": "Modern dropper posts let riders lower the saddle with a handlebar lever in a split second."
+    },
+    {
+      "id": "purple-009",
+      "category": "purple",
+      "difficulty": "hard",
+      "questionText": "What is a 'track stand' in mountain biking?",
+      "answerText": "Balancing stationary on the bike without putting a foot down",
+      "tidbits": "Track stands are useful before tight switchbacks or technical climbs to read a line."
+    },
+    {
+      "id": "purple-010",
+      "category": "purple",
+      "difficulty": "hard",
+      "questionText": "What is 'endo' or 'stoppie' turning (also called a nose pivot) used for on steep trails?",
+      "answerText": "Pivoting the rear wheel around tight switchbacks",
+      "tidbits": "By feathering the front brake and weighting forward, riders swing the rear wheel around hairpins too tight to roll."
+    },
+    {
+      "id": "green-001",
+      "category": "green",
+      "difficulty": "easy",
+      "questionText": "What is a mountain bike with front suspension only and no rear shock called?",
+      "answerText": "A hardtail",
+      "tidbits": "Hardtails are lighter, simpler to maintain, and typically more efficient on smooth climbs."
+    },
+    {
+      "id": "green-002",
+      "category": "green",
+      "difficulty": "easy",
+      "questionText": "What handlebar-actuated component lets riders raise and lower their saddle height on the fly?",
+      "answerText": "A dropper post",
+      "tidbits": "Dropper posts are widely considered one of the biggest game-changers in modern mountain biking."
+    },
+    {
+      "id": "green-003",
+      "category": "green",
+      "difficulty": "easy",
+      "questionText": "What liquid is poured inside tubeless mountain bike tires to automatically plug small punctures?",
+      "answerText": "Tubeless sealant",
+      "tidbits": "Latex-based sealant seals thorn holes and allows riders to run lower tire pressures without pinch flats."
+    },
+    {
+      "id": "green-004",
+      "category": "green",
+      "difficulty": "medium",
+      "questionText": "What is 'sag' in mountain bike suspension setup?",
+      "answerText": "How much the suspension compresses under the rider's static body weight",
+      "tidbits": "Most trail bikes run roughly 25% to 30% sag in the rear shock and 15% to 20% in the fork."
+    },
+    {
+      "id": "green-005",
+      "category": "green",
+      "difficulty": "medium",
+      "questionText": "Which suspension damping adjustment controls how quickly a fork or shock returns to full extension after hitting a bump?",
+      "answerText": "Rebound",
+      "tidbits": "Too little rebound damping makes the bike feel pogo-stick bouncy; too much causes it to pack down on repeated hits."
+    },
+    {
+      "id": "green-006",
+      "category": "green",
+      "difficulty": "medium",
+      "questionText": "What modern drivetrain setup uses a single front chainring and a wide-range rear cassette, eliminating the front derailleur?",
+      "answerText": "A 1x (one-by) drivetrain",
+      "tidbits": "Narrow-wide chainring teeth and clutch rear derailleurs keep the chain from dropping on rough trails."
+    },
+    {
+      "id": "green-007",
+      "category": "green",
+      "difficulty": "medium",
+      "questionText": "What type of flat tire occurs when an inner tube gets pinched between the rim and a rock upon hard impact?",
+      "answerText": "A pinch flat (snakebite)",
+      "tidbits": "Named for the twin puncture holes it leaves, pinch flats are virtually eliminated by running tubeless."
+    },
+    {
+      "id": "green-008",
+      "category": "green",
+      "difficulty": "medium",
+      "questionText": "How does a 'slacker' (smaller) head tube angle affect a mountain bike's handling?",
+      "answerText": "It increases high-speed and steep-descent stability",
+      "tidbits": "Modern enduro bikes often have head angles around 63 to 64 degrees, compared to 70+ degrees in the 1990s."
+    },
+    {
+      "id": "green-009",
+      "category": "green",
+      "difficulty": "hard",
+      "questionText": "What component on a rear derailleur adds tension to the cage to reduce chain slap and prevent dropped chains?",
+      "answerText": "A clutch",
+      "tidbits": "Shimano calls it Shadow Plus and SRAM calls it Roller Bearing Clutch."
+    },
+    {
+      "id": "green-010",
+      "category": "green",
+      "difficulty": "hard",
+      "questionText": "What does the 'reach' measurement on a mountain bike frame geometry chart describe?",
+      "answerText": "The horizontal distance from the bottom bracket to the top center of the head tube",
+      "tidbits": "Reach tells riders how roomy a bike feels while standing on the pedals."
+    },
+    {
+      "id": "orange-001",
+      "category": "orange",
+      "difficulty": "easy",
+      "questionText": "What does the mountain bike racing discipline acronym 'XC' stand for?",
+      "answerText": "Cross-country",
+      "tidbits": "Cross-country emphasizes endurance, climbing efficiency, and lightweight bikes."
+    },
+    {
+      "id": "orange-002",
+      "category": "orange",
+      "difficulty": "easy",
+      "questionText": "In which mountain bike racing discipline are riders timed only on the downhill stages while pedaling or shuttling untimed transitions uphill?",
+      "answerText": "Enduro",
+      "tidbits": "Enduro races combine downhill speed with all-day backcountry fitness."
+    },
+    {
+      "id": "orange-003",
+      "category": "orange",
+      "difficulty": "easy",
+      "questionText": "What is the famous freeride competition in Utah where athletes build their own lines down sheer desert cliffs?",
+      "answerText": "Red Bull Rampage",
+      "tidbits": "Riders and their two-person dig crews spend days sculpting jumps and drops before judged finals."
+    },
+    {
+      "id": "orange-004",
+      "category": "orange",
+      "difficulty": "medium",
+      "questionText": "How much suspension travel do modern World Cup Downhill (DH) race bikes typically have?",
+      "answerText": "Around 200 millimeters",
+      "tidbits": "Downhill bikes use dual-crown forks and rugged frames built strictly for descending."
+    },
+    {
+      "id": "orange-005",
+      "category": "orange",
+      "difficulty": "medium",
+      "questionText": "What global festival series features slopestyle, dual slalom, whip-offs, and downhill events in places like Whistler and Rotorua?",
+      "answerText": "Crankworx",
+      "tidbits": "Founded in Whistler in 2004, Crankworx is the premier celebration of gravity mountain biking."
+    },
+    {
+      "id": "orange-006",
+      "category": "orange",
+      "difficulty": "medium",
+      "questionText": "What head-to-head gravity racing format pits two riders simultaneously on parallel, identical courses with tight berms and jumps?",
+      "answerText": "Dual Slalom",
+      "tidbits": "Each matchup runs two heats so both riders race each lane once."
+    },
+    {
+      "id": "orange-007",
+      "category": "orange",
+      "difficulty": "medium",
+      "questionText": "What short, explosive 20-minute cross-country race format determines starting grid positions for Sunday's main XCO World Cup race?",
+      "answerText": "Short Track (XCC)",
+      "tidbits": "XCC features fast, tactical pack racing on a brief loop."
+    },
+    {
+      "id": "orange-008",
+      "category": "orange",
+      "difficulty": "medium",
+      "questionText": "What famous 100-mile high-altitude Colorado mountain bike race tops out above 12,000 feet at Columbine Mine?",
+      "answerText": "The Leadville Trail 100 MTB",
+      "tidbits": "Finishers who complete the race under 9 hours earn the coveted big belt buckle."
+    },
+    {
+      "id": "orange-009",
+      "category": "orange",
+      "difficulty": "hard",
+      "questionText": "Which Canadian freeride pioneer won the very first Red Bull Rampage in 2001?",
+      "answerText": "Wade Simmons",
+      "tidbits": "Known as the 'Godfather of Freeride,' Simmons helped put Vancouver's North Shore on the global map."
+    },
+    {
+      "id": "orange-010",
+      "category": "orange",
+      "difficulty": "hard",
+      "questionText": "Which Canadian freeride legend became the first athlete to win five Red Bull Rampage titles?",
+      "answerText": "Brandon Semenuk",
+      "tidbits": "Semenuk won Red Bull Rampage in 2008, 2016, 2019, 2021, and 2024."
+    }
+  ]
+}
