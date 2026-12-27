@@ -187,7 +187,7 @@
       "name": "9th Grade School Curriculum",
       "description": "High school entry-level knowledge spanning modern history, literature, biology, chemistry, geometry, and physical fitness.",
       "author": "Trivial World Team",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "totalQuestions": 120,
       "categoryCounts": {
         "blue": 20,
@@ -198,8 +198,8 @@
         "orange": 20
       },
       "downloadUrl": "https://trivial-world.netlify.app/packs/9th-grade-grade-school-curriculum-c3d4e5f6.json",
-      "checksum": "d9a813034b0febcfc5727e9cb57f899dc2add4dac91a605dd41121fbedc86b43",
-      "size": 33163
+      "checksum": "256c115c6e5241a61e38a6bc4695dba2e960975a698fa03de3a807a57a9aeb58",
+      "size": 36587
     },
     {
       "id": "da9bf323-fbc5-4fd3-b79b-11739e359af4",

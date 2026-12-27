@@ -3,7 +3,7 @@
     "id": "82f85560-669b-464c-b881-67eaba74af95",
     "name": "9th Grade School Curriculum",
     "description": "Questions and concepts from the 9th grade curriculum — human geography, literature, modern history, biology, chemistry, and physical fitness science.",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "author": "Trivial World Team",
     "createdAt": "2026-06-13T12:00:00.000Z",
     "updatedAt": "2026-06-14T12:00:00.000Z",
@@ -16,10 +16,10 @@
       "orange": 20
     },
     "totalQuestions": 120,
-    "checksum": "d9a813034b0febcfc5727e9cb57f899dc2add4dac91a605dd41121fbedc86b43",
+    "checksum": "256c115c6e5241a61e38a6bc4695dba2e960975a698fa03de3a807a57a9aeb58",
     "schemaVersion": "1.0.0",
     "contentEncoding": "identity",
-    "size": 33163
+    "size": 36587
   },
   "questions": [
     {
@@ -41,8 +41,9 @@
       "id": "blue-003",
       "category": "blue",
       "difficulty": "easy",
-      "questionText": "How many continents are there on Earth?",
-      "answerText": "7"
+      "questionText": "What is the capital of Canada?",
+      "answerText": "Ottawa",
+      "tidbits": "Ottawa sits on the Ottawa River in Ontario, across from Gatineau, Quebec."
     },
     {
       "id": "blue-004",
@@ -76,15 +77,17 @@
       "id": "blue-008",
       "category": "blue",
       "difficulty": "hard",
-      "questionText": "What is the term for the formal process by which one country takes control of another territory and incorporates it as part of its own, as when the U.S. annexed Texas?",
-      "answerText": "Annexation"
+      "questionText": "What is the formal term for one country taking control of another territory and incorporating it as part of its own, as the U.S. did with Texas in 1845?",
+      "answerText": "Annexation",
+      "tidbits": "The U.S. incorporated Texas by a joint resolution of Congress, and Texas became the 28th state later in 1845."
     },
     {
       "id": "blue-009",
       "category": "blue",
       "difficulty": "hard",
-      "questionText": "What shared currency is used by most member nations of the European Union?",
-      "answerText": "The Euro"
+      "questionText": "Which geographer proposed the concentric zone model of urban land use in 1925, mapping a city as rings radiating out from its central business district?",
+      "answerText": "Ernest Burgess",
+      "tidbits": "Burgess based his model on Chicago, with rings running from the downtown core out through factories, worker housing, and suburbs."
     },
     {
       "id": "blue-010",
@@ -125,8 +128,9 @@
       "id": "blue-015",
       "category": "blue",
       "difficulty": "medium",
-      "questionText": "What large peninsula contains the countries of Spain and Portugal?",
-      "answerText": "The Iberian Peninsula"
+      "questionText": "What large southwestern European landmass contains Spain and Portugal?",
+      "answerText": "The Iberian Peninsula",
+      "tidbits": "The Pyrenees mountains separate this landmass from the rest of mainland Europe."
     },
     {
       "id": "blue-016",
@@ -146,8 +150,9 @@
       "id": "blue-018",
       "category": "blue",
       "difficulty": "hard",
-      "questionText": "What is the term for the demographic model showing how birth and death rates change as a country develops economically?",
-      "answerText": "Demographic transition model"
+      "questionText": "What model shows how birth rates and death rates change as a country develops economically, typically moving through several stages?",
+      "answerText": "Demographic transition model",
+      "tidbits": "In the classic version, death rates fall first, then birth rates follow, and population growth eventually slows."
     },
     {
       "id": "blue-019",
@@ -300,8 +305,9 @@
       "id": "pink-020",
       "category": "pink",
       "difficulty": "medium",
-      "questionText": "What is the climax of a story — the moment of highest tension or turning point — also called in narrative structure?",
-      "answerText": "The climax"
+      "questionText": "In Freytag's Pyramid, what is the moment of highest tension or turning point in a story called?",
+      "answerText": "The climax",
+      "tidbits": "Gustav Freytag's pyramid traces a plot from exposition through rising action, the turning point, falling action, and resolution."
     },
     {
       "id": "yellow-001",
@@ -314,8 +320,9 @@
       "id": "yellow-002",
       "category": "yellow",
       "difficulty": "easy",
-      "questionText": "What wall, built in 1961, physically divided East and West Berlin until it fell in 1989?",
-      "answerText": "The Berlin Wall"
+      "questionText": "What barrier, built in 1961, divided the eastern and western sectors of Germany's capital until it fell in 1989?",
+      "answerText": "The Berlin Wall",
+      "tidbits": "The barrier stood for 28 years and became the defining symbol of Cold War division in Europe."
     },
     {
       "id": "yellow-003",
@@ -356,8 +363,9 @@
       "id": "yellow-008",
       "category": "yellow",
       "difficulty": "hard",
-      "questionText": "What is the term for the decades-long geopolitical tension between the United States and the Soviet Union from 1947 to 1991 that never became direct armed conflict?",
-      "answerText": "The Cold War"
+      "questionText": "What 1955 military alliance did the Soviet Union form with Eastern European countries in response to NATO?",
+      "answerText": "The Warsaw Pact",
+      "tidbits": "The alliance was signed in Poland's capital and dissolved in 1991 as the Soviet bloc collapsed."
     },
     {
       "id": "yellow-009",
@@ -384,15 +392,17 @@
       "id": "yellow-012",
       "category": "yellow",
       "difficulty": "easy",
-      "questionText": "In what year did the United States drop atomic bombs on Japan, ending World War II in the Pacific? A) 1943, B) 1944, C) 1945, D) 1946",
-      "answerText": "1945 (C)"
+      "questionText": "Which two Japanese cities were struck by atomic bombs in August 1945?",
+      "answerText": "Hiroshima and Nagasaki",
+      "tidbits": "Hiroshima was bombed on August 6 and Nagasaki on August 9, 1945; Japan announced its surrender on August 15."
     },
     {
       "id": "yellow-013",
       "category": "yellow",
       "difficulty": "medium",
-      "questionText": "What was the name of the American policy of containing Soviet expansion, proposed by diplomat George Kennan after World War II?",
-      "answerText": "The Containment Policy"
+      "questionText": "What was the name of the American policy of stopping Soviet expansion, proposed by diplomat George Kennan after World War II?",
+      "answerText": "The Containment Policy",
+      "tidbits": "Kennan laid out the strategy in his 1946 \"Long Telegram\" and in the 1947 \"X Article\" in Foreign Affairs."
     },
     {
       "id": "yellow-014",
@@ -405,8 +415,9 @@
       "id": "yellow-015",
       "category": "yellow",
       "difficulty": "medium",
-      "questionText": "What 1962 standoff between the United States and Soviet Union over nuclear missiles in Cuba nearly led to nuclear war?",
-      "answerText": "The Cuban Missile Crisis"
+      "questionText": "What 13-day standoff in October 1962 brought the United States and the Soviet Union to the brink of nuclear war?",
+      "answerText": "The Cuban Missile Crisis",
+      "tidbits": "The crisis ran from October 16 to October 28, 1962, after U.S. spy planes photographed Soviet missile sites in the Caribbean."
     },
     {
       "id": "yellow-016",
@@ -426,15 +437,17 @@
       "id": "yellow-018",
       "category": "yellow",
       "difficulty": "hard",
-      "questionText": "What 1947 speech by President Truman committed the US to supporting countries threatened by communist expansion, establishing what became known as the Truman Doctrine?",
-      "answerText": "The Truman Doctrine address"
+      "questionText": "In 1947, President Truman asked Congress for aid to Greece and Turkey, launching what Cold War policy of supporting nations threatened by communism?",
+      "answerText": "The Truman Doctrine",
+      "tidbits": "Truman's March 12, 1947 address asked Congress for $400 million in aid to Greece and Turkey."
     },
     {
       "id": "yellow-019",
       "category": "yellow",
       "difficulty": "hard",
-      "questionText": "What term describes the genocide of approximately six million Jewish people carried out by Nazi Germany during World War II?",
-      "answerText": "The Holocaust"
+      "questionText": "What January 1942 conference of Nazi officials coordinated the \"Final Solution,\" the plan to murder Europe's Jews?",
+      "answerText": "The Wannsee Conference",
+      "tidbits": "The meeting was held on January 20, 1942, in a villa on the shore of a lake outside Berlin."
     },
     {
       "id": "yellow-020",
@@ -475,8 +488,9 @@
       "id": "purple-005",
       "category": "purple",
       "difficulty": "medium",
-      "questionText": "What abstract art movement emerged in the U.S. in the 1940s and emphasized large-scale paintings expressing raw emotion through gesture and color?",
-      "answerText": "Abstract Expressionism"
+      "questionText": "What U.S. art movement of the 1940s and 1950s emphasized large-scale paintings that expressed raw emotion through gesture and color?",
+      "answerText": "Abstract Expressionism",
+      "tidbits": "Jackson Pollock's drip paintings and Mark Rothko's fields of color are signature works of the movement."
     },
     {
       "id": "purple-006",
@@ -496,8 +510,9 @@
       "id": "purple-008",
       "category": "purple",
       "difficulty": "hard",
-      "questionText": "What is the term for using a highly exaggerated statement not meant to be taken literally, like \"I've told you a million times\"?",
-      "answerText": "Hyperbole"
+      "questionText": "What figure of speech is a statement that appears self-contradictory but reveals a deeper truth, such as \"less is more\"?",
+      "answerText": "A paradox",
+      "tidbits": "George Orwell's \"Animal Farm\" ends on a paradox: all animals are equal, but some are more equal than others."
     },
     {
       "id": "purple-009",
@@ -566,8 +581,9 @@
       "id": "purple-018",
       "category": "purple",
       "difficulty": "hard",
-      "questionText": "What Spanish artist who co-founded Cubism created the famous anti-war mural titled \"Guernica\" in 1937?",
-      "answerText": "Pablo Picasso"
+      "questionText": "What early 20th-century art movement, launched by a 1909 manifesto from Filippo Tommaso Marinetti, celebrated speed, machines, and modern technology?",
+      "answerText": "Futurism",
+      "tidbits": "Marinetti published the Futurist Manifesto in the French newspaper Le Figaro on February 20, 1909."
     },
     {
       "id": "purple-019",
@@ -643,8 +659,9 @@
       "id": "green-009",
       "category": "green",
       "difficulty": "hard",
-      "questionText": "A right triangle has legs of length 3 and 4. What is the length of its hypotenuse? A) 5, B) 6, C) 7, D) 8",
-      "answerText": "5 (A) — because 3² + 4² = 9 + 16 = 25, and √25 = 5"
+      "questionText": "A right triangle has a hypotenuse of 13 and one leg of 5. What is the length of the other leg?",
+      "answerText": "12 — because 13² − 5² = 169 − 25 = 144, and √144 = 12",
+      "tidbits": "5-12-13 is a Pythagorean triple, a cousin of the famous 3-4-5 triangle."
     },
     {
       "id": "green-010",
@@ -664,8 +681,9 @@
       "id": "green-012",
       "category": "green",
       "difficulty": "easy",
-      "questionText": "How many sides does a hexagon have?",
-      "answerText": "6"
+      "questionText": "A triangle has angles measuring 40° and 60°. What is the measure of the third angle?",
+      "answerText": "80°",
+      "tidbits": "The interior angles of any triangle add up to 180°, so 180 − 40 − 60 = 80."
     },
     {
       "id": "green-013",
@@ -685,8 +703,9 @@
       "id": "green-015",
       "category": "green",
       "difficulty": "medium",
-      "questionText": "What Newton's law states that for every action there is an equal and opposite reaction?",
-      "answerText": "Newton's Third Law of Motion"
+      "questionText": "Which of Newton's laws of motion states that for every action there is an equal and opposite reaction?",
+      "answerText": "Newton's Third Law of Motion",
+      "tidbits": "A rocket flies upward because its engines push exhaust downward, and the exhaust pushes the rocket upward."
     },
     {
       "id": "green-016",
@@ -727,8 +746,9 @@
       "id": "orange-001",
       "category": "orange",
       "difficulty": "easy",
-      "questionText": "What is your pulse, and where can you feel it?",
-      "answerText": "Your pulse is the rhythmic beating of your heart; it can be felt at the wrist (radial artery) or neck (carotid artery)"
+      "questionText": "What is the name for the rhythmic throbbing of your arteries, caused by your heartbeat, that can be felt at the wrist or neck?",
+      "answerText": "Pulse",
+      "tidbits": "The pulse is commonly checked at the wrist over the radial artery or at the neck over the carotid artery."
     },
     {
       "id": "orange-002",
@@ -741,22 +761,25 @@
       "id": "orange-003",
       "category": "orange",
       "difficulty": "easy",
-      "questionText": "How much water should most teenagers drink each day? A) 1 liter, B) 2 liters, C) 3 liters, D) 4 liters",
-      "answerText": "About 2 liters (B) — though needs vary with activity level and climate"
+      "questionText": "Roughly what percentage of the adult human body is water? A) 20%, B) 40%, C) 60%, D) 85%",
+      "answerText": "60% (C)",
+      "tidbits": "About 60% of an adult's body weight is water, though the share varies with age, sex, and body composition."
     },
     {
       "id": "orange-004",
       "category": "orange",
       "difficulty": "medium",
-      "questionText": "What does your body use when it cannot deliver enough oxygen during intense short-term exercise?",
-      "answerText": "Anaerobic respiration — producing energy without oxygen, which generates lactic acid"
+      "questionText": "What type of cellular respiration does your body switch to during intense short-term exercise when oxygen supply can't keep up?",
+      "answerText": "Anaerobic respiration",
+      "tidbits": "Anaerobic respiration produces energy without oxygen and can lead to a buildup of lactic acid in muscles."
     },
     {
       "id": "orange-005",
       "category": "orange",
       "difficulty": "medium",
-      "questionText": "What does BMI (Body Mass Index) measure, and how is it calculated?",
-      "answerText": "BMI estimates body fat by dividing weight in kilograms by height in meters squared (kg/m²)"
+      "questionText": "What does BMI (Body Mass Index) estimate by dividing a person's weight in kilograms by the square of their height in meters?",
+      "answerText": "Body fat",
+      "tidbits": "BMI is a screening tool rather than a direct measurement, and it can't tell muscle apart from fat."
     },
     {
       "id": "orange-006",
@@ -783,22 +806,25 @@
       "id": "orange-009",
       "category": "orange",
       "difficulty": "hard",
-      "questionText": "What does VO₂ max measure, and why is it important for athletes?",
-      "answerText": "VO₂ max measures the maximum rate of oxygen the body can use during intense exercise; it is the gold standard for measuring aerobic fitness and endurance capacity"
+      "questionText": "What measurement of the maximum rate at which the body can use oxygen during intense exercise is considered the gold standard for aerobic fitness?",
+      "answerText": "VO₂ max",
+      "tidbits": "VO₂ max is usually expressed in milliliters of oxygen per kilogram of body weight per minute."
     },
     {
       "id": "orange-010",
       "category": "orange",
       "difficulty": "hard",
-      "questionText": "What does the FITT principle stand for, and how is it used in exercise planning?",
-      "answerText": "Frequency, Intensity, Time, and Type — the four variables adjusted to design a progressive, effective workout program"
+      "questionText": "In workout planning, what do the four letters in the FITT principle stand for?",
+      "answerText": "Frequency, Intensity, Time, and Type",
+      "tidbits": "Coaches adjust these four variables to design a progressive, effective workout program."
     },
     {
       "id": "orange-011",
       "category": "orange",
       "difficulty": "easy",
-      "questionText": "What is the recommended number of days per week for moderate aerobic physical activity for teenagers?",
-      "answerText": "At least 5 days per week"
+      "questionText": "According to CDC and WHO guidelines, how many minutes of moderate-to-vigorous physical activity should children and teens get each day? A) 15 minutes, B) 30 minutes, C) 60 minutes, D) 120 minutes",
+      "answerText": "60 minutes (C)",
+      "tidbits": "Both the CDC and WHO recommend at least 60 minutes of moderate-to-vigorous activity daily for ages 6 to 17."
     },
     {
       "id": "orange-012",
@@ -818,22 +844,25 @@
       "id": "orange-014",
       "category": "orange",
       "difficulty": "medium",
-      "questionText": "How long should a warm-up last before vigorous physical activity to safely prepare muscles and joints?",
-      "answerText": "At least 5 to 10 minutes"
+      "questionText": "How long is a typical dynamic warm-up before vigorous exercise to safely prepare muscles and joints? A) 1–2 minutes, B) 5–10 minutes, C) 25–30 minutes, D) 45–60 minutes",
+      "answerText": "5–10 minutes (B)",
+      "tidbits": "A short dynamic warm-up raises your heart rate and loosens muscles and joints before harder effort."
     },
     {
       "id": "orange-015",
       "category": "orange",
       "difficulty": "medium",
-      "questionText": "What is resting heart rate, and what range is generally considered healthy for teenagers?",
-      "answerText": "Resting heart rate is the number of heartbeats per minute at rest; 60 to 100 bpm is typical for healthy teens"
+      "questionText": "What resting heart rate range is generally considered normal for healthy teenagers? A) 30–50 bpm, B) 60–100 bpm, C) 110–140 bpm, D) 150–180 bpm",
+      "answerText": "60–100 bpm (B)",
+      "tidbits": "Resting heart rate is measured when you are calm and still, and a well-trained athlete's can be lower than 60 bpm."
     },
     {
       "id": "orange-016",
       "category": "orange",
       "difficulty": "medium",
-      "questionText": "What is the term for the maximum heart rate a person should reach during intense exercise, calculated as 220 minus their age?",
-      "answerText": "Maximum heart rate"
+      "questionText": "In exercise science, what does the rough formula \"220 minus your age\" estimate?",
+      "answerText": "Maximum heart rate",
+      "tidbits": "The 220-minus-age formula is only a rough estimate; actual peak heart rates vary from person to person."
     },
     {
       "id": "orange-017",
@@ -846,8 +875,9 @@
       "id": "orange-018",
       "category": "orange",
       "difficulty": "hard",
-      "questionText": "What is overtraining syndrome, and what are two common warning signs?",
-      "answerText": "A condition of excessive training without adequate recovery; warning signs include persistent fatigue and declining performance"
+      "questionText": "What condition can develop when an athlete pushes too hard for too long without enough recovery, often marked by persistent fatigue and declining performance?",
+      "answerText": "Overtraining syndrome",
+      "tidbits": "Recovery, including sleep and rest days, is when the body adapts to training, so skipping it can undo hard work."
     },
     {
       "id": "orange-019",
@@ -864,6 +894,6 @@
       "answerText": "Muscular strength is the maximum force a muscle can exert in one effort; muscular endurance is the ability to sustain repeated contractions over time"
     }
   ],
-  "checksum": "d9a813034b0febcfc5727e9cb57f899dc2add4dac91a605dd41121fbedc86b43",
-  "size": 33163
+  "checksum": "256c115c6e5241a61e38a6bc4695dba2e960975a698fa03de3a807a57a9aeb58",
+  "size": 36587
 }
