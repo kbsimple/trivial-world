@@ -3,7 +3,7 @@
     "id": "25837339-83dc-41b7-9749-bd32cc1d8683",
     "name": "Groaner Jokes",
     "description": "120 puns and dad jokes — 20 per category — where the conductor reads the setup and players must deliver the punchline without laughing. The more painful the groan, the better.",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "author": "Trivial World Team",
     "createdAt": "2026-06-19T00:00:00.000Z",
     "updatedAt": "2026-06-19T00:00:00.000Z",
@@ -16,10 +16,10 @@
       "orange": 20
     },
     "totalQuestions": 120,
-    "checksum": "bec2cfa5e45ed0994b39cc9fc647c0eef1efaed3406f548f48893f6fbcfbae75",
+    "checksum": "d1d1b4a45e2618a24149ce1c5057f5c3dc56672fb35c9189c5c2870772cf981f",
     "schemaVersion": "1.0.0",
     "contentEncoding": "identity",
-    "size": 47654
+    "size": 47498
   },
   "questions": [
     {
@@ -626,9 +626,9 @@
       "id": "purple-016",
       "category": "purple",
       "difficulty": "easy",
-      "questionText": "What do you call a bear in a Cubist painting?",
-      "answerText": "A Cubist!",
-      "tidbits": "Cubism is the famous abstract art style invented by Picasso and Braque. A bear painted in Cubism would have 47 noses from 12 different angles and be unfathomable."
+      "questionText": "What do you call a baby bear who loves Picasso's geometric art style?",
+      "answerText": "A Cub-ist!",
+      "tidbits": "Pablo Picasso and Georges Braque pioneered Cubism in Paris around 1907—no baby bears were harmed in the process."
     },
     {
       "id": "purple-017",
@@ -914,9 +914,9 @@
       "id": "orange-012",
       "category": "orange",
       "difficulty": "easy",
-      "questionText": "Why did the swimmer bring a towel to school?",
-      "answerText": "She heard the teacher was going to give a pop quiz — and she wanted to dry off from the drills!",
-      "tidbits": "A \"pop quiz\" is a surprise test — and this swimmer confused schoolwork with swim practice. She trained for both and was prepared for neither."
+      "questionText": "What is a competitive swimmer's favorite letter of the alphabet?",
+      "answerText": "The C (sea)!",
+      "tidbits": "Simple, groan-worthy, and works equally well for pirates and sailors too."
     },
     {
       "id": "orange-013",

@@ -3,16 +3,23 @@
     "id": "8a547a65-eeb0-46e2-be73-c35e07983a82",
     "name": "NBA Basketball (2020s)",
     "description": "The modern NBA from 2020 to today — championships, MVP awards, record-breakers, draft classes, and the biggest stars of the decade.",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "author": "Trivial World Team",
     "createdAt": "2026-06-14T12:00:00.000Z",
     "updatedAt": "2026-06-14T12:00:00.000Z",
-    "categoryCounts": { "blue": 10, "pink": 10, "yellow": 10, "purple": 10, "green": 10, "orange": 10 },
+    "categoryCounts": {
+      "blue": 10,
+      "pink": 10,
+      "yellow": 10,
+      "purple": 10,
+      "green": 10,
+      "orange": 10
+    },
     "totalQuestions": 60,
-    "checksum": "0eb41458bb91162e8d59c944f73a9df9644c4cde835df07f3e215e59d9a5ad5b",
+    "checksum": "3ef98d0b416dbc4593d2adb15748d0628a993d8682bc83b9a373fdd41d58bbc5",
     "schemaVersion": "1.0.0",
     "contentEncoding": "identity",
-    "size": 26921
+    "size": 27157
   },
   "questions": [
     {
@@ -35,9 +42,9 @@
       "id": "blue-003",
       "category": "blue",
       "difficulty": "easy",
-      "questionText": "The Milwaukee Bucks play in which conference — the Eastern or Western?",
-      "answerText": "Eastern Conference",
-      "tidbits": "The Bucks play in the Central Division of the Eastern Conference alongside the Bulls, Pistons, Cavaliers, and Pacers."
+      "questionText": "In what U.S. city do the Milwaukee Bucks play their home games at Fiserv Forum?",
+      "answerText": "Milwaukee, Wisconsin",
+      "tidbits": "Fiserv Forum opened in 2018 and hosted the Bucks' clinching Game 6 victory in the 2021 NBA Finals."
     },
     {
       "id": "blue-004",
@@ -83,9 +90,9 @@
       "id": "blue-009",
       "category": "blue",
       "difficulty": "hard",
-      "questionText": "Which NBA team plays in Oklahoma City and was formerly the Seattle SuperSonics before relocating in 2008?",
+      "questionText": "Which NBA franchise relocated from Seattle in 2008 and plays its home games at Paycom Center?",
       "answerText": "Oklahoma City Thunder",
-      "tidbits": "The Thunder's relocation from Seattle remains one of the most controversial franchise moves in NBA history."
+      "tidbits": "Before moving, the franchise played 41 seasons in Seattle as the SuperSonics, winning the 1979 NBA title."
     },
     {
       "id": "blue-010",
@@ -99,17 +106,17 @@
       "id": "pink-001",
       "category": "pink",
       "difficulty": "easy",
-      "questionText": "Which Greek player, nicknamed 'The Greek Freak,' plays for the Milwaukee Bucks and won back-to-back MVPs in 2019 and 2020?",
-      "answerText": "Giannis Antetokounmpo",
-      "tidbits": "Giannis was born in Athens, Greece to Nigerian parents and was selected 15th overall in the 2013 draft by the Bucks."
+      "questionText": "Which Slovenian guard—drafted third overall in 2018—led the Dallas Mavericks to the 2024 NBA Finals and won the 2023–24 scoring title?",
+      "answerText": "Luka Dončić",
+      "tidbits": "Before entering the NBA at age 19, Dončić had already won EuroLeague MVP and a EuroLeague championship with Real Madrid."
     },
     {
       "id": "pink-002",
       "category": "pink",
       "difficulty": "easy",
-      "questionText": "LeBron James, who broke the NBA's all-time scoring record in 2023, plays for which team as of 2024?",
-      "answerText": "Los Angeles Lakers",
-      "tidbits": "LeBron James has also played for the Cleveland Cavaliers and Miami Heat across his record four NBA championships."
+      "questionText": "Which Boston Celtics All-NBA forward led the team in points, rebounds, and assists during their 2024 championship playoff run?",
+      "answerText": "Jayson Tatum",
+      "tidbits": "Tatum became only the sixth player in NBA history to lead a championship team in total points, rebounds, and assists across an entire postseason."
     },
     {
       "id": "pink-003",
@@ -139,9 +146,9 @@
       "id": "pink-006",
       "category": "pink",
       "difficulty": "medium",
-      "questionText": "Which Golden State Warriors guard coaches Steve Kerr has called the greatest shooter in NBA history, known for revolutionizing the three-point game?",
-      "answerText": "Stephen Curry",
-      "tidbits": "Stephen Curry's shooting influence is so vast that the entire NBA shifted its offensive strategy toward three-point shooting in the 2010s."
+      "questionText": "Which Miami Heat star earned the nickname 'Playoff Jimmy' after leading Miami to two NBA Finals appearances in 2020 and 2023?",
+      "answerText": "Jimmy Butler",
+      "tidbits": "Butler scored a franchise-playoff-record 56 points in Game 4 against the top-seeded Milwaukee Bucks in 2023."
     },
     {
       "id": "pink-007",
@@ -219,9 +226,9 @@
       "id": "yellow-006",
       "category": "yellow",
       "difficulty": "medium",
-      "questionText": "Who won the 2023 regular season NBA MVP, becoming the first player to win from a team with a losing record?",
+      "questionText": "Which Philadelphia 76ers center won the 2022–23 NBA regular-season MVP award after leading the league in scoring at 33.1 points per game?",
       "answerText": "Joel Embiid",
-      "tidbits": "Joel Embiid's MVP was controversial because the Philadelphia 76ers struggled in the second half of the season, leading to debates about the award criteria."
+      "tidbits": "Embiid led the Sixers to a 54–28 record and became the first Sixer to win MVP since Allen Iverson in 2001."
     },
     {
       "id": "yellow-007",
@@ -235,9 +242,9 @@
       "id": "yellow-008",
       "category": "yellow",
       "difficulty": "hard",
-      "questionText": "Nikola Jokic won three MVPs in four years (2021, 2022, 2024). Who won the MVP in the year between his awards — 2023?",
-      "answerText": "Joel Embiid",
-      "tidbits": "Embiid won the 2023 MVP representing the Philadelphia 76ers — it was the first MVP of his career after multiple near-misses."
+      "questionText": "Which Oklahoma City Thunder guard finished as runner-up for the 2023–24 NBA MVP before winning both regular-season MVP and Finals MVP in 2025?",
+      "answerText": "Shai Gilgeous-Alexander",
+      "tidbits": "Nicknamed 'SGA,' he became the first Canadian-born player since Steve Nash to win NBA MVP."
     },
     {
       "id": "yellow-009",
@@ -267,9 +274,9 @@
       "id": "purple-002",
       "category": "purple",
       "difficulty": "easy",
-      "questionText": "On what date did LeBron James break Kareem Abdul-Jabbar's all-time NBA scoring record?",
-      "answerText": "February 7, 2023",
-      "tidbits": "LeBron passed Kareem's record of 38,387 points during a game against the Oklahoma City Thunder in Los Angeles."
+      "questionText": "In which month and year did LeBron James pass Kareem Abdul-Jabbar to become the NBA's all-time leading scorer? A) December 2022, B) February 2023, C) April 2023, D) November 2023",
+      "answerText": "February 2023 (B) — February 7, 2023",
+      "tidbits": "LeBron broke the 39-year-old record with a fadeaway jumper against the Oklahoma City Thunder as Kareem watched courtside."
     },
     {
       "id": "purple-003",
@@ -291,9 +298,9 @@
       "id": "purple-005",
       "category": "purple",
       "difficulty": "medium",
-      "questionText": "Which NBA superstar announced in 2023 that his son Bronny James had been drafted by the Lakers, making them the first father-son duo to play simultaneously in the NBA?",
-      "answerText": "LeBron James",
-      "tidbits": "Bronny James was selected 55th overall in the 2024 NBA Draft by the Los Angeles Lakers, fulfilling LeBron's longtime dream of playing with his son."
+      "questionText": "In June 2024, which guard was drafted 55th overall by the Los Angeles Lakers, creating the first father-son duo to play together in NBA history?",
+      "answerText": "Bronny James",
+      "tidbits": "LeBron and Bronny checked into the Lakers' October 22, 2024 season opener together against the Minnesota Timberwolves."
     },
     {
       "id": "purple-006",
@@ -315,9 +322,9 @@
       "id": "purple-008",
       "category": "purple",
       "difficulty": "hard",
-      "questionText": "Which country does Nikola Jokic represent internationally, and what is his country's basketball federation called?",
-      "answerText": "Serbia; Basketball Federation of Serbia (KSS)",
-      "tidbits": "Jokic has led Serbia to multiple FIBA World Cup medals and is considered Serbia's greatest basketball player."
+      "questionText": "Which European nation does three-time NBA MVP Nikola Jokić represent in Olympic and FIBA international basketball?",
+      "answerText": "Serbia",
+      "tidbits": "Jokić helped lead Serbia to a bronze medal at the 2024 Paris Olympics after pushing Team USA to the wire in the semifinals."
     },
     {
       "id": "purple-009",
@@ -331,17 +338,17 @@
       "id": "purple-010",
       "category": "purple",
       "difficulty": "hard",
-      "questionText": "Giannis Antetokounmpo signed a supermax extension with the Bucks in 2020 worth approximately how much — setting a record at the time?",
-      "answerText": "Approximately $228 million over 5 years",
-      "tidbits": "Giannis's decision to commit to Milwaukee rather than test free agency was seen as a validation of the Bucks' franchise-building approach."
+      "questionText": "In December 2020, Giannis Antetokounmpo signed a five-year supermax extension with Milwaukee worth roughly how much—an NBA record at the time? A) $175 million, B) $200 million, C) $228 million, D) $275 million",
+      "answerText": "$228 million (C)",
+      "tidbits": "Months after committing to Milwaukee long-term, Giannis delivered the franchise's first NBA title in 50 years."
     },
     {
       "id": "green-001",
       "category": "green",
       "difficulty": "easy",
-      "questionText": "How many points does a three-pointer count for in the NBA?",
-      "answerText": "Three points",
-      "tidbits": "The NBA introduced the three-point line in 1979. Stephen Curry's era has seen three-point attempts more than double league-wide."
+      "questionText": "In 2023, the NBA introduced a brand-new midseason bracket competition—later renamed the Emirates NBA Cup. Which team won the inaugural trophy in Las Vegas?",
+      "answerText": "Los Angeles Lakers",
+      "tidbits": "LeBron James won the inaugural tournament MVP as the Lakers went 7–0 to lift the first NBA Cup."
     },
     {
       "id": "green-002",
@@ -355,41 +362,41 @@
       "id": "green-003",
       "category": "green",
       "difficulty": "easy",
-      "questionText": "How many teams are in the NBA?",
-      "answerText": "30 teams",
-      "tidbits": "The NBA's 30 teams are split evenly between the Eastern Conference and Western Conference, 15 teams each."
+      "questionText": "How many teams currently compete in the NBA? A) 24, B) 28, C) 30, D) 32",
+      "answerText": "30 teams (C)",
+      "tidbits": "The league reached 30 teams in 2004 when the Charlotte Bobcats (now Hornets) joined as an expansion franchise."
     },
     {
       "id": "green-004",
       "category": "green",
       "difficulty": "medium",
-      "questionText": "Nikola Jokic set new standards for big-man playmaking in the 2020s. What assists-per-game average did he post in the 2021-22 season, unprecedented for a center?",
-      "answerText": "Approximately 7.9 assists per game",
-      "tidbits": "Jokic's 7.9 APG in 2021-22 was the highest ever for a player who also led the league in rebounding in the same season."
+      "questionText": "In 2022–23, Nikola Jokić nearly averaged a triple-double for the entire season—how many assists per game did he average that year? A) 6.5, B) 7.9, C) 9.8, D) 11.4",
+      "answerText": "9.8 assists per game (C)",
+      "tidbits": "Jokić averaged 24.5 points, 11.8 rebounds, and 9.8 assists per game in 2022–23 before leading Denver to its first NBA title."
     },
     {
       "id": "green-005",
       "category": "green",
       "difficulty": "medium",
-      "questionText": "LeBron James became the NBA's all-time leading scorer in 2023, surpassing what total points record set by Kareem Abdul-Jabbar?",
-      "answerText": "38,387 points",
-      "tidbits": "Kareem's record had stood for 38 years since he broke Wilt Chamberlain's record in 1984."
+      "questionText": "What longtime NBA career scoring record set by Kareem Abdul-Jabbar did LeBron James break in February 2023? A) 32,292, B) 36,928, C) 38,387, D) 40,000",
+      "answerText": "38,387 points (C)",
+      "tidbits": "Kareem's 38,387-point mark had stood since his retirement in 1989; LeBron later became the first player to pass 40,000 points in March 2024."
     },
     {
       "id": "green-006",
       "category": "green",
       "difficulty": "medium",
-      "questionText": "How many three-pointers has Stephen Curry made as of the 2024-25 season — approximately how far ahead of second place is he?",
-      "answerText": "Over 3,700 three-pointers (more than 700 ahead of second place Ray Allen's former record)",
-      "tidbits": "Curry passed Ray Allen's 2,973 record in 2021 and has continued to extend the record by hundreds of makes each season."
+      "questionText": "In December 2021 at Madison Square Garden, Stephen Curry broke Ray Allen's NBA career record for three-pointers made—what was Allen's old mark? A) 2,560, B) 2,973, C) 3,310, D) 3,600",
+      "answerText": "2,973 three-pointers (B)",
+      "tidbits": "Curry passed Allen's mark in 511 fewer games and went on to become the first player in NBA history to surpass 4,000 career threes."
     },
     {
       "id": "green-007",
       "category": "green",
       "difficulty": "medium",
-      "questionText": "Victor Wembanyama stands 7'4\" with an extraordinary wingspan. What is his approximate wingspan in inches?",
-      "answerText": "Approximately 8 feet (96 inches)",
-      "tidbits": "Wembanyama's wingspan of around 8 feet allows him to contest shots from distances that no other player in NBA history could reach."
+      "questionText": "Listed at 7'4\", Spurs center Victor Wembanyama is famous for his staggering wingspan—approximately how wide is it? A) 7'6\", B) 8'0\", C) 8'6\", D) 9'0\"",
+      "answerText": "8 feet (96 inches) (B)",
+      "tidbits": "That 8-foot wingspan helped Wembanyama lead the NBA in blocks per game as a rookie at 3.6 BPG."
     },
     {
       "id": "green-008",
@@ -403,9 +410,9 @@
       "id": "green-009",
       "category": "green",
       "difficulty": "hard",
-      "questionText": "What is the NBA's shot clock rule — how many seconds does a team have to attempt a shot after gaining possession?",
-      "answerText": "24 seconds",
-      "tidbits": "The 24-second shot clock was introduced in 1954 by NBA president Maurice Podoloff after Danny Biasone calculated the ideal pace for an exciting game."
+      "questionText": "In January 2024, how many points did Joel Embiid score against the San Antonio Spurs to break Wilt Chamberlain's 76ers franchise single-game record? A) 64, B) 70, C) 73, D) 78",
+      "answerText": "70 points (B)",
+      "tidbits": "Embiid's 70-point night broke Wilt Chamberlain's Sixers franchise record of 68—and just four days later, Luka Dončić scored 73!"
     },
     {
       "id": "green-010",
@@ -435,9 +442,9 @@
       "id": "orange-003",
       "category": "orange",
       "difficulty": "easy",
-      "questionText": "How many games did the Celtics need to defeat the Mavericks in the 2024 NBA Finals?",
-      "answerText": "Five games (4-1)",
-      "tidbits": "Luka Doncic struggled in Games 4 and 5 while Jaylen Brown and Jayson Tatum carried the Celtics to the 18th championship."
+      "questionText": "How many games did the Boston Celtics need to defeat the Dallas Mavericks in the 2024 NBA Finals? A) 4, B) 5, C) 6, D) 7",
+      "answerText": "5 games (4–1) (B)",
+      "tidbits": "Boston clinched Game 5 at TD Garden on June 17, 2024—the exact 16-year anniversary of their 2008 championship."
     },
     {
       "id": "orange-004",
@@ -451,49 +458,49 @@
       "id": "orange-005",
       "category": "orange",
       "difficulty": "medium",
-      "questionText": "In the 2022 NBA Finals, which team did the Golden State Warriors defeat to win their fourth championship in eight years?",
-      "answerText": "Boston Celtics",
-      "tidbits": "The 2022 Finals featured two of the most storied franchises — Warriors vs. Celtics — meeting in the Finals for the first time since 1964."
+      "questionText": "Which Western Conference team did the Golden State Warriors defeat in five games in the 2022 Western Conference Finals to reach the NBA Finals?",
+      "answerText": "Dallas Mavericks",
+      "tidbits": "Stephen Curry won the inaugural Magic Johnson Western Conference Finals MVP trophy as Golden State beat Luka Dončić's Mavericks 4–1."
     },
     {
       "id": "orange-006",
       "category": "orange",
       "difficulty": "medium",
-      "questionText": "Giannis Antetokounmpo delivered a 50-point, 14-rebound, 5-block performance in which game of the 2021 NBA Finals?",
-      "answerText": "Game 6",
-      "tidbits": "The 50-point game came when the Bucks were up 3-2 and needed a win to clinch — Giannis delivered in historic fashion."
+      "questionText": "In which game of the 2021 NBA Finals did Giannis Antetokounmpo erupt for 50 points, 14 rebounds, and 5 blocks to clinch the title? A) Game 4, B) Game 5, C) Game 6, D) Game 7",
+      "answerText": "Game 6 (C)",
+      "tidbits": "Even more astonishing, Giannis—a career ~70% free-throw shooter—went 17-for-19 from the charity stripe in Game 6."
     },
     {
       "id": "orange-007",
       "category": "orange",
       "difficulty": "medium",
-      "questionText": "The Denver Nuggets' 2023 championship run featured Nikola Jokic at historic levels. Which team did they sweep in the Western Conference Finals?",
-      "answerText": "Los Angeles Lakers",
-      "tidbits": "The Nuggets swept the Lakers 4-0 in the 2023 Western Conference Finals, handing LeBron James and the Lakers a decisive defeat."
+      "questionText": "Which team did the Denver Nuggets defeat 4–1 in the 2023 NBA Finals to capture their first championship?",
+      "answerText": "Miami Heat",
+      "tidbits": "Denver went an incredible 16–4 across the entire 2023 postseason, with Nikola Jokić becoming the first player ever to lead the playoffs in total points, rebounds, and assists."
     },
     {
       "id": "orange-008",
       "category": "orange",
       "difficulty": "hard",
-      "questionText": "The Miami Heat made the 2023 NBA Finals as an eighth seed — the lowest seed ever to reach the Finals. Which top seed did they eliminate in the East?",
-      "answerText": "Milwaukee Bucks (1 seed), then New York Knicks (5 seed), then Boston Celtics (2 seed)",
-      "tidbits": "The Heat's 2023 run is one of the greatest Cinderella stories in NBA Finals history, though they ultimately fell to the Nuggets in five games."
+      "questionText": "In the 2024 NBA Playoffs, which team—led by Anthony Edwards—stunned the defending champion Denver Nuggets in a Game 7 road comeback in the Western Conference Semifinals?",
+      "answerText": "Minnesota Timberwolves",
+      "tidbits": "Minnesota erased a 20-point third-quarter deficit in Game 7 at Ball Arena—the largest Game 7 comeback in NBA history."
     },
     {
       "id": "orange-009",
       "category": "orange",
       "difficulty": "hard",
-      "questionText": "What record did the Golden State Warriors set during the 2022 playoff run that highlights Stephen Curry's Finals impact?",
-      "answerText": "Curry became the oldest Finals MVP at age 34 and the first player to win Finals MVP without winning regular-season MVP in the same year since 1999",
-      "tidbits": "Curry's 2022 Finals MVP silenced critics who questioned whether he could dominate without Kevin Durant."
+      "questionText": "In the 2022 NBA Finals against Boston, which veteran Warriors forward won his fourth championship ring alongside Stephen Curry and Klay Thompson?",
+      "answerText": "Draymond Green",
+      "tidbits": "Curry, Thompson, and Green became the first trio since Tim Duncan, Tony Parker, and Manu Ginóbili to win four NBA titles together."
     },
     {
       "id": "orange-010",
       "category": "orange",
       "difficulty": "hard",
-      "questionText": "In the 2020 Western Conference Finals, which surprise team defeated the Los Angeles Clippers despite trailing 3-1 in the series, before losing to the Lakers in the conference finals?",
-      "answerText": "Denver Nuggets",
-      "tidbits": "The Nuggets' 2020 run was remarkable — they also trailed the Utah Jazz 3-1 in the first round and came back. Nikola Jokic's star power was first fully recognized nationally during these playoffs."
+      "questionText": "Which guard scored 50 points twice in the same 2020 Bubble first-round series against Utah before helping Denver stun the Clippers from down 3–1?",
+      "answerText": "Jamal Murray",
+      "tidbits": "Murray and Utah's Donovan Mitchell traded 50-point explosions in one of the greatest first-round scoring duels in NBA playoff history."
     }
   ],
   "checksum": "0eb41458bb91162e8d59c944f73a9df9644c4cde835df07f3e215e59d9a5ad5b",

@@ -3,7 +3,7 @@
     "id": "da9bf323-fbc5-4fd3-b79b-11739e359af4",
     "name": "Fundamentals of Exercise, Nutrition, and Health",
     "description": "Core concepts in exercise physiology, nutrition science, anatomy, sports performance, and wellness.",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "author": "Trivial World Team",
     "createdAt": "2026-06-13T12:00:00.000Z",
     "updatedAt": "2026-06-13T12:00:00.000Z",
@@ -16,10 +16,10 @@
       "orange": 10
     },
     "totalQuestions": 60,
-    "checksum": "df75b9d733f3f235cbe68a79f001fede215fbcd799a206301997275be6504293",
+    "checksum": "7631afce023c447cc184dfbc0e96f914abfbda8e9ebc82095373f7573fa133cc",
     "schemaVersion": "1.0.0",
     "contentEncoding": "identity",
-    "size": 15377
+    "size": 19941
   },
   "questions": [
     {
@@ -110,8 +110,9 @@
       "id": "pink-003",
       "category": "pink",
       "difficulty": "easy",
-      "questionText": "What health trend involves eliminating gluten — a protein found in wheat, barley, and rye — from the diet?",
-      "answerText": "A gluten-free diet"
+      "questionText": "What dietary pattern—essential for people with celiac disease—eliminates the storage protein found in wheat, barley, and rye?",
+      "answerText": "A gluten-free diet",
+      "tidbits": "For the ~1% of people with celiac disease, even trace gluten triggers an autoimmune reaction that damages the small intestine."
     },
     {
       "id": "pink-004",
@@ -224,9 +225,9 @@
       "id": "yellow-009",
       "category": "yellow",
       "difficulty": "hard",
-      "questionText": "What 1953 discovery by Watson and Crick, building on X-ray crystallography by Rosalind Franklin, revealed the double-helix structure of DNA?",
-      "answerText": "The double-helix structure of DNA (deoxyribonucleic acid)",
-      "tidbits": "Watson and Crick's model relied heavily on unpublished X-ray images taken by Rosalind Franklin."
+      "questionText": "In 1953, James Watson and Francis Crick—building on X-ray diffraction images by Rosalind Franklin—described what famous twisted-ladder shape of the DNA molecule?",
+      "answerText": "The double helix",
+      "tidbits": "Franklin's 'Photo 51,' taken at King's College London, provided critical X-ray evidence of DNA's helical geometry."
     },
     {
       "id": "yellow-010",
@@ -253,15 +254,17 @@
       "id": "purple-003",
       "category": "purple",
       "difficulty": "easy",
-      "questionText": "What stage of sleep, characterized by rapid eye movement and vivid dreaming, is critical for emotional processing and memory consolidation?",
-      "answerText": "REM sleep (Rapid Eye Movement sleep)"
+      "questionText": "What sleep stage—marked by vivid dreaming, temporary muscle paralysis, and fast brainwave activity—is vital for emotional processing and memory consolidation?",
+      "answerText": "REM sleep (Rapid Eye Movement sleep)",
+      "tidbits": "A typical adult cycles through REM sleep every 90 minutes, with REM periods getting longer toward morning."
     },
     {
       "id": "purple-004",
       "category": "purple",
       "difficulty": "medium",
-      "questionText": "What is the physiological \"fight-or-flight\" response, and what triggers it?",
-      "answerText": "A cascade of hormonal and physical changes — including increased heart rate, adrenaline release, and heightened alertness — triggered by a perceived threat or stressor"
+      "questionText": "What acute survival reaction floods the bloodstream with adrenaline, spikes heart rate, and sharpens alertness when the brain perceives sudden danger?",
+      "answerText": "The fight-or-flight response",
+      "tidbits": "Activated by the sympathetic nervous system, it diverts blood flow away from digestion and toward major muscles."
     },
     {
       "id": "purple-005",
@@ -281,8 +284,9 @@
       "id": "purple-007",
       "category": "purple",
       "difficulty": "medium",
-      "questionText": "What evidence-based stress reduction program, developed by Jon Kabat-Zinn in 1979, combines mindfulness meditation with yoga?",
-      "answerText": "MBSR (Mindfulness-Based Stress Reduction)"
+      "questionText": "What eight-week clinical program, developed by Jon Kabat-Zinn at UMass in 1979, uses meditation and gentle yoga to help patients cope with chronic pain and anxiety?",
+      "answerText": "MBSR (Mindfulness-Based Stress Reduction)",
+      "tidbits": "MBSR helped bring secular meditation into mainstream Western hospitals and psychology clinics."
     },
     {
       "id": "purple-008",
@@ -295,8 +299,9 @@
       "id": "purple-009",
       "category": "purple",
       "difficulty": "hard",
-      "questionText": "What is cortisol, and what role does chronically elevated cortisol play in health?",
-      "answerText": "Cortisol is the primary stress hormone; chronically high levels can suppress the immune system, increase blood pressure, impair memory, and contribute to weight gain"
+      "questionText": "What primary steroid hormone, released by the adrenal glands during prolonged stress, raises blood sugar and suppresses non-essential functions like immunity?",
+      "answerText": "Cortisol",
+      "tidbits": "Cortisol naturally peaks in the early morning to help wake you up, then tapers off at night so melatonin can take over."
     },
     {
       "id": "purple-010",
@@ -351,8 +356,9 @@
       "id": "green-007",
       "category": "green",
       "difficulty": "medium",
-      "questionText": "What is the glycemic index, and why does it matter for energy and nutrition?",
-      "answerText": "The glycemic index (GI) measures how quickly a food raises blood glucose; low-GI foods provide steady energy, while high-GI foods cause rapid spikes and crashes"
+      "questionText": "What 0-to-100 nutritional scale ranks carbohydrate-containing foods by how rapidly they raise blood glucose levels after eating?",
+      "answerText": "The glycemic index (GI)",
+      "tidbits": "Pure glucose is set at 100; whole oats, lentils, and most non-starchy vegetables sit at the low end of the scale."
     },
     {
       "id": "green-008",
@@ -407,8 +413,9 @@
       "id": "orange-005",
       "category": "orange",
       "difficulty": "medium",
-      "questionText": "What is \"carbohydrate loading,\" and which type of athletes commonly use it?",
-      "answerText": "Increasing carbohydrate intake in the days before a long event to maximize muscle glycogen stores; used by marathon runners, cyclists, and triathletes"
+      "questionText": "What pre-race nutrition strategy do marathoners and endurance cyclists use in the days before an event to top off muscle glycogen stores?",
+      "answerText": "Carbohydrate loading (carb-loading)",
+      "tidbits": "Maximizing glycogen helps endurance athletes delay 'hitting the wall'—the sudden fatigue when stored carbs run out."
     },
     {
       "id": "orange-006",
@@ -442,8 +449,9 @@
       "id": "orange-010",
       "category": "orange",
       "difficulty": "hard",
-      "questionText": "What is the concept of \"progressive overload,\" and why is it the fundamental principle behind strength and conditioning gains?",
-      "answerText": "Progressive overload means gradually increasing the stress placed on the body during training; without this, the body adapts to its current workload and stops improving — making it the cornerstone of…"
+      "questionText": "What foundational strength-training principle states that you must gradually increase weight, reps, or intensity over time for muscles to keep adapting?",
+      "answerText": "Progressive overload",
+      "tidbits": "The ancient Greek legend of Milo of Croton—who supposedly carried a growing calf every day until it became a bull—illustrates progressive overload."
     }
   ],
   "checksum": "c0d19cd1027040c18cce84c5aaca3af1c31d46085617c598e3ea579fbce69942",

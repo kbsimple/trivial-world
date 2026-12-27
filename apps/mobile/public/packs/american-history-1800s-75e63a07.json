@@ -3,16 +3,23 @@
     "id": "75e63a07-1901-40b7-937c-4fa19f63dcb3",
     "name": "American History (1800s)",
     "description": "The century that defined the United States — westward expansion, the Civil War, Reconstruction, industrialization, and the era of robber barons and reform.",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "author": "Trivial World Team",
     "createdAt": "2026-06-14T12:00:00.000Z",
     "updatedAt": "2026-06-14T12:00:00.000Z",
-    "categoryCounts": { "blue": 10, "pink": 10, "yellow": 10, "purple": 10, "green": 10, "orange": 10 },
+    "categoryCounts": {
+      "blue": 10,
+      "pink": 10,
+      "yellow": 10,
+      "purple": 10,
+      "green": 10,
+      "orange": 10
+    },
     "totalQuestions": 60,
-    "checksum": "e740dd60dd7befcba1ce6a60130ed95f34e0fb213d84da717af5c389bb645ff6",
+    "checksum": "8e554f4eb761a8f25edfb7aaa58202bb304f9d5c8ec9aa6732b21b1645710ec0",
     "schemaVersion": "1.0.0",
     "contentEncoding": "identity",
-    "size": 28048
+    "size": 28358
   },
   "questions": [
     {
@@ -27,17 +34,17 @@
       "id": "blue-002",
       "category": "blue",
       "difficulty": "easy",
-      "questionText": "What overland route, stretching about 2,000 miles from Missouri to Oregon, carried hundreds of thousands of settlers westward from the 1840s onward?",
+      "questionText": "What famous 2,000-mile overland wagon route carried hundreds of thousands of pioneers from Independence, Missouri, to the fertile Willamette Valley in the Pacific Northwest?",
       "answerText": "The Oregon Trail",
-      "tidbits": "The Oregon Trail was so heavily traveled that wagon wheel ruts are still visible in the landscape of Wyoming and Nebraska today."
+      "tidbits": "The grueling journey took four to six months by covered wagon, with cholera and river crossings posing far greater danger than attacks."
     },
     {
       "id": "blue-003",
       "category": "blue",
       "difficulty": "easy",
-      "questionText": "Which US state was the site of the 1848 gold discovery that triggered the California Gold Rush?",
+      "questionText": "In January 1848, carpenter James W. Marshall discovered gold flakes at Sutter's Mill in which western territory, sparking a massive migration of 'forty-niners'?",
       "answerText": "California",
-      "tidbits": "Gold was discovered at Sutter's Mill in Coloma, California on January 24, 1848."
+      "tidbits": "The influx of roughly 300,000 prospectors and settlers accelerated California's admission as a U.S. state in September 1850."
     },
     {
       "id": "blue-004",
@@ -75,9 +82,9 @@
       "id": "blue-008",
       "category": "blue",
       "difficulty": "hard",
-      "questionText": "The Missouri Compromise of 1820 admitted Missouri as a slave state and Maine as a free state, and drew a slavery dividing line at what latitude?",
-      "answerText": "36°30' north latitude",
-      "tidbits": "The Missouri Compromise held for 34 years until the Kansas-Nebraska Act of 1854 effectively repealed it."
+      "questionText": "The Missouri Compromise of 1820 prohibited slavery in the rest of the Louisiana Purchase north of which parallel of latitude? A) 32°00' N, B) 36°30' N, C) 40°00' N, D) 42°30' N",
+      "answerText": "36°30' north latitude (B)",
+      "tidbits": "The compromise kept a fragile sectional balance for over 30 years until the Kansas-Nebraska Act of 1854 effectively repealed it."
     },
     {
       "id": "blue-009",
@@ -91,9 +98,9 @@
       "id": "blue-010",
       "category": "blue",
       "difficulty": "hard",
-      "questionText": "The Homestead Act of 1862 offered settlers how many acres of public land in exchange for improving it over five years?",
-      "answerText": "160 acres",
-      "tidbits": "The Homestead Act eventually transferred approximately 270 million acres — 10% of the United States — to private individuals."
+      "questionText": "Under the Homestead Act of 1862, how many acres of western public land could a settler claim for free by farming and improving it for five years? A) 40 acres, B) 80 acres, C) 160 acres, D) 320 acres",
+      "answerText": "160 acres (C)",
+      "tidbits": "Over the next century, roughly 1.6 million homesteads were granted—about 10% of the entire land area of the United States."
     },
     {
       "id": "pink-001",
@@ -123,9 +130,9 @@
       "id": "pink-004",
       "category": "pink",
       "difficulty": "medium",
-      "questionText": "Which suffragist, along with Elizabeth Cady Stanton, organized the first women's rights convention in Seneca Falls, New York, in 1848?",
-      "answerText": "Susan B. Anthony (co-organizer; the convention was organized by Stanton, Lucretia Mott, and others — Anthony joined the movement shortly after)",
-      "tidbits": "The Seneca Falls Convention produced the Declaration of Sentiments, modeled on the Declaration of Independence, demanding equal rights for women."
+      "questionText": "Which Quaker abolitionist co-organized the landmark 1848 Seneca Falls women's rights convention alongside Elizabeth Cady Stanton?",
+      "answerText": "Lucretia Mott",
+      "tidbits": "Stanton and Mott first met in 1840 in London after both were barred from taking seats at the World Anti-Slavery Convention because they were women."
     },
     {
       "id": "pink-005",
@@ -219,17 +226,17 @@
       "id": "yellow-006",
       "category": "yellow",
       "difficulty": "medium",
-      "questionText": "President Monroe's 1823 declaration warning European powers not to interfere in the affairs of the Western Hemisphere became known as what doctrine?",
+      "questionText": "What 1823 U.S. foreign policy statement warned European powers against colonizing or interfering in the independent nations of the Western Hemisphere?",
       "answerText": "The Monroe Doctrine",
-      "tidbits": "The Monroe Doctrine was largely unenforceable when proclaimed but became a cornerstone of American foreign policy throughout the century."
+      "tidbits": "Although delivered in President James Monroe's annual message to Congress, the policy was largely drafted by Secretary of State John Quincy Adams."
     },
     {
       "id": "yellow-007",
       "category": "yellow",
       "difficulty": "medium",
-      "questionText": "What was the bloodiest single day in American military history, occurring during the Battle of Antietam in September 1862?",
-      "answerText": "September 17, 1862 (approximately 22,000 casualties in one day)",
-      "tidbits": "Lincoln used the Union's 'victory' at Antietam as the opportunity to issue the preliminary Emancipation Proclamation."
+      "questionText": "On which date did the Battle of Antietam—the single bloodiest day in American military history—take place? A) July 4, 1861, B) September 17, 1862, C) July 3, 1863, D) April 9, 1865",
+      "answerText": "September 17, 1862 (B)",
+      "tidbits": "The Union's strategic victory at Antietam gave Abraham Lincoln the opening he needed to issue the preliminary Emancipation Proclamation five days later."
     },
     {
       "id": "yellow-008",
@@ -307,9 +314,9 @@
       "id": "purple-007",
       "category": "purple",
       "difficulty": "medium",
-      "questionText": "Lincoln's brief but powerful speech dedicating the military cemetery at Gettysburg is known as what?",
+      "questionText": "Delivered on November 19, 1863, in just 272 words, what brief speech by Abraham Lincoln dedicated a national soldiers' cemetery in Pennsylvania?",
       "answerText": "The Gettysburg Address",
-      "tidbits": "The Gettysburg Address is just 272 words long, yet is considered one of the greatest speeches in American history."
+      "tidbits": "Featured orator Edward Everett spoke for two full hours before Lincoln stepped up and finished in barely two minutes."
     },
     {
       "id": "purple-008",
@@ -363,9 +370,9 @@
       "id": "green-004",
       "category": "green",
       "difficulty": "medium",
-      "questionText": "What ironmaking process, developed in the 1850s by Henry Bessemer, dramatically reduced the cost of producing steel and enabled the construction of skyscrapers and railroads?",
+      "questionText": "What 1850s industrial steelmaking breakthrough blew air through molten pig iron to burn off impurities, slashing the cost of steel for railroads and skyscrapers?",
       "answerText": "The Bessemer Process",
-      "tidbits": "The Bessemer Process reduced the time to make steel from days to under 20 minutes, dropping the price of steel by 80%."
+      "tidbits": "Andrew Carnegie adopted the Bessemer Process in Pittsburgh, turning the United States into the world's leading steel producer."
     },
     {
       "id": "green-005",
@@ -467,17 +474,17 @@
       "id": "orange-007",
       "category": "orange",
       "difficulty": "medium",
-      "questionText": "What war between the US and Britain, triggered partly by British impressment of American sailors, was fought from 1812 to 1815?",
+      "questionText": "Triggered in part by British impressment of American sailors and trade restrictions, what conflict between the U.S. and Great Britain lasted from June 1812 to early 1815?",
       "answerText": "The War of 1812",
-      "tidbits": "During the War of 1812, British forces burned the White House and Capitol Building in Washington D.C. in 1814."
+      "tidbits": "Because news traveled slowly across the Atlantic, Andrew Jackson won the Battle of New Orleans two weeks after the peace Treaty of Ghent was signed."
     },
     {
       "id": "orange-008",
       "category": "orange",
       "difficulty": "hard",
-      "questionText": "Which Civil War battle in September 1862, fought along Antietam Creek in Maryland, was the single bloodiest day in American military history with approximately 22,700 casualties?",
-      "answerText": "The Battle of Antietam",
-      "tidbits": "The tactical draw at Antietam was enough for Lincoln to claim a Union victory and issue the preliminary Emancipation Proclamation five days later."
+      "questionText": "Which pivotal 1863 Mississippi River siege ended in a July 4 Union victory under Ulysses S. Grant, splitting the Confederacy in two?",
+      "answerText": "The Siege of Vicksburg",
+      "tidbits": "Combined with the Union victory at Gettysburg the day before, Vicksburg permanently shifted the momentum of the Civil War."
     },
     {
       "id": "orange-009",

@@ -3,7 +3,7 @@
     "id": "6ac4973a-4ef2-4a13-a261-5cd1de052df1",
     "name": "Young Sheldon",
     "description": "90-question trivia pack covering all seasons of the Young Sheldon TV show — locations, pop culture, family milestones, production details, science, and sports.",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "author": "Trivial World Team",
     "createdAt": "2026-06-13T07:07:21.049Z",
     "updatedAt": "2026-06-14T12:00:00.000Z",
@@ -16,10 +16,10 @@
       "orange": 25
     },
     "totalQuestions": 150,
-    "checksum": "6ca863d72ff8b9c255625be0120103790733b64351208e8527afca2a73337cb0",
+    "checksum": "231d700c8f7c81913fe31cdcdf1abf39e54aa8170f97f6df215c4de3a275cde9",
     "schemaVersion": "1.0.0",
     "contentEncoding": "identity",
-    "size": 42170
+    "size": 45135
   },
   "questions": [
     {
@@ -127,8 +127,9 @@
       "id": "blue-015",
       "category": "blue",
       "difficulty": "medium",
-      "questionText": "What does Sheldon call his paternal grandmother, the fun-loving, gambling-enthusiast member of the Cooper family?",
-      "answerText": "Meemaw"
+      "questionText": "What is the affectionate nickname Sheldon uses for his maternal grandmother, Constance Tucker?",
+      "answerText": "Meemaw",
+      "tidbits": "Played by Annie Potts, Meemaw lives across the street from the Coopers and is Sheldon's fiercest supporter."
     },
     {
       "id": "blue-016",
@@ -169,8 +170,9 @@
       "id": "blue-021",
       "category": "blue",
       "difficulty": "easy",
-      "questionText": "What is the name of the Cooper family's street or neighborhood shown in exterior shots?",
-      "answerText": "A quiet suburban East Texas street"
+      "questionText": "What illicit business does Meemaw secretly operate in the back room of her laundromat in later seasons?",
+      "answerText": "An illegal gambling room",
+      "tidbits": "Meemaw's slot-machine parlor becomes a major plotline—and a big source of cash—until a tornado destroys her house."
     },
     {
       "id": "blue-022",
@@ -197,8 +199,9 @@
       "id": "blue-025",
       "category": "blue",
       "difficulty": "medium",
-      "questionText": "What is the name of the video rental store the Cooper kids visit to rent movies on VHS?",
-      "answerText": "A local video rental store"
+      "questionText": "What is the name of the VHS video rental store that Meemaw buys and Georgie helps run?",
+      "answerText": "King Kong Video",
+      "tidbits": "Georgie turns out to be a natural salesman, using the video store as a stepping stone to his future business career."
     },
     {
       "id": "pink-001",
@@ -340,15 +343,17 @@
       "id": "pink-020",
       "category": "pink",
       "difficulty": "medium",
-      "questionText": "How many seasons did Young Sheldon run before concluding in 2024?",
-      "answerText": "Seven seasons"
+      "questionText": "How many seasons did 'Young Sheldon' run on CBS before concluding in May 2024? A) 5, B) 6, C) 7, D) 8",
+      "answerText": "7 (C)",
+      "tidbits": "The show aired 141 episodes across seven seasons, ending as the #1 comedy on broadcast television."
     },
     {
       "id": "pink-021",
       "category": "pink",
       "difficulty": "medium",
-      "questionText": "What spin-off series starring Georgie and Mandy was announced as a direct continuation of the Young Sheldon universe?",
-      "answerText": "Georgie and Mandy's First Marriage"
+      "questionText": "What CBS spin-off sitcom premiered in fall 2024 following Sheldon's older brother and his new wife?",
+      "answerText": "Georgie & Mandy's First Marriage",
+      "tidbits": "Unlike 'Young Sheldon,' the spin-off returned to the multi-camera sitcom style of 'The Big Bang Theory.'"
     },
     {
       "id": "pink-022",
@@ -368,8 +373,9 @@
       "id": "pink-024",
       "category": "pink",
       "difficulty": "medium",
-      "questionText": "The Big Bang Theory characters Penny and Leonard reference events from what decade when they mention Sheldon's childhood?",
-      "answerText": "1980s and 1990s"
+      "questionText": "Which actress—who starred as Amy Farrah Fowler on 'The Big Bang Theory'—co-narrated select episodes of 'Young Sheldon' alongside adult Sheldon?",
+      "answerText": "Mayim Bialik",
+      "tidbits": "Bialik holds a real-life Ph.D. in neuroscience from UCLA, making her a natural fit for the show's science-heavy humor."
     },
     {
       "id": "pink-025",
@@ -413,8 +419,9 @@
       "id": "yellow-005",
       "category": "yellow",
       "difficulty": "easy",
-      "questionText": "What is the nickname for Sheldon's paternal grandmother who lives nearby?",
-      "answerText": "Meemaw"
+      "questionText": "Who is Sheldon's twin sister, known for her sharp emotional intelligence and sarcastic wit?",
+      "answerText": "Missy Cooper",
+      "tidbits": "Played by Raegan Revord, Missy is the exact opposite of Sheldon—socially savvy, athletic, and deeply perceptive."
     },
     {
       "id": "yellow-006",
@@ -441,8 +448,9 @@
       "id": "yellow-009",
       "category": "yellow",
       "difficulty": "medium",
-      "questionText": "Meemaw begins a long-term romantic relationship with what recurring character who is also Sheldon's physics mentor?",
-      "answerText": "Dr. John Sturgis"
+      "questionText": "What is the name of the eccentric, straight-talking president of East Texas Tech who eagerly recruits Sheldon to boost the university's prestige?",
+      "answerText": "President Linda Hagemeyer",
+      "tidbits": "Played by Wendie Malick, President Hagemeyer treats Sheldon like a prized asset and frequently bribes him with perks to keep him enrolled."
     },
     {
       "id": "yellow-010",
@@ -462,8 +470,9 @@
       "id": "yellow-012",
       "category": "yellow",
       "difficulty": "hard",
-      "questionText": "In what season does Georgie get a girl pregnant, a storyline that connects to the Big Bang Theory timeline?",
-      "answerText": "Season 6"
+      "questionText": "In which season of 'Young Sheldon' does Mandy McAllister reveal she is pregnant with Georgie's baby? A) Season 3, B) Season 4, C) Season 5, D) Season 7",
+      "answerText": "Season 5 (C)",
+      "tidbits": "Georgie had lied about his age—claiming to be 21 when he was actually 17—making the pregnancy reveal a huge family shock."
     },
     {
       "id": "yellow-013",
@@ -490,8 +499,9 @@
       "id": "yellow-016",
       "category": "yellow",
       "difficulty": "easy",
-      "questionText": "In what year did Young Sheldon first premiere on CBS?",
-      "answerText": "2017"
+      "questionText": "In what year did 'Young Sheldon' first premiere on CBS? A) 2015, B) 2017, C) 2019, D) 2020",
+      "answerText": "2017 (B)",
+      "tidbits": "It debuted in September 2017, overlapping with the final two seasons of 'The Big Bang Theory.'"
     },
     {
       "id": "yellow-017",
@@ -682,8 +692,9 @@
       "id": "purple-018",
       "category": "purple",
       "difficulty": "medium",
-      "questionText": "The show uses warm, nostalgic color grading to evoke the past. What time period does this visual treatment suggest?",
-      "answerText": "Late 1980s to early 1990s"
+      "questionText": "Who performs 'Mighty Little Man,' the upbeat country-rock theme song played during the opening credits of 'Young Sheldon'?",
+      "answerText": "Steve Burns",
+      "tidbits": "Steve Burns is best known to millennials as the original host of 'Blue's Clues'!"
     },
     {
       "id": "purple-019",
@@ -696,8 +707,9 @@
       "id": "purple-020",
       "category": "purple",
       "difficulty": "hard",
-      "questionText": "The show's production designer ensured that all cars visible on screen match what time period?",
-      "answerText": "Late 1980s to early 1990s"
+      "questionText": "In the opening title sequence, what Texas animal repeatedly forces young Sheldon to sidestep or stare it down?",
+      "answerText": "A cow",
+      "tidbits": "In later seasons, the title sequence was updated to include the entire Cooper family standing alongside the cow."
     },
     {
       "id": "purple-021",
@@ -717,8 +729,9 @@
       "id": "purple-023",
       "category": "purple",
       "difficulty": "hard",
-      "questionText": "How many cameras are used to film a typical episode of Young Sheldon, matching its single-cam cinematic aesthetic?",
-      "answerText": "One primary camera"
+      "questionText": "What signature neckwear does young Sheldon wear in nearly every episode, inspired by his formal manners?",
+      "answerText": "A bow tie",
+      "tidbits": "Costume designer Jill Ohanneson gave young Sheldon bow ties and collared shirts to mirror his rigid, old-fashioned personality."
     },
     {
       "id": "purple-024",
@@ -731,8 +744,9 @@
       "id": "purple-025",
       "category": "purple",
       "difficulty": "hard",
-      "questionText": "What font style is used in the show's title cards at the start of each episode to evoke a typewriter aesthetic?",
-      "answerText": "Courier-style typewriter font"
+      "questionText": "What classic monospace font is used on the episode title cards of 'Young Sheldon' to give them a retro look?",
+      "answerText": "Courier",
+      "tidbits": "The crisp monospace lettering echoes both 1980s academic typewriters and early computer terminals."
     },
     {
       "id": "green-001",
@@ -846,8 +860,9 @@
       "id": "green-016",
       "category": "green",
       "difficulty": "easy",
-      "questionText": "What is the speed of light, a figure Sheldon references constantly as foundational to physics?",
-      "answerText": "186,000 miles per second (approximately)"
+      "questionText": "What is the approximate speed of light in miles per second, a constant Sheldon frequently cites? A) 18,600, B) 93,000, C) 186,000, D) 386,000",
+      "answerText": "186,000 miles per second (C)",
+      "tidbits": "At 186,282 miles per second, light from the Sun takes just over 8 minutes to reach Earth."
     },
     {
       "id": "green-017",
@@ -895,22 +910,25 @@
       "id": "green-023",
       "category": "green",
       "difficulty": "hard",
-      "questionText": "What is the name of the thought experiment Sheldon uses to explain superposition to Missy using a box and a hypothetical cat?",
-      "answerText": "Schrodinger's cat"
+      "questionText": "What famous German-born physicist's poster hangs on Sheldon's bedroom wall as one of his scientific heroes?",
+      "answerText": "Albert Einstein",
+      "tidbits": "Sheldon even wears an Einstein costume and frequently quotes relativity to confound his high school teachers."
     },
     {
       "id": "green-024",
       "category": "green",
       "difficulty": "medium",
-      "questionText": "What Nobel laureate does Dr. Sturgis reference as a personal acquaintance to impress Sheldon in an early season?",
-      "answerText": "Richard Feynman"
+      "questionText": "Which British cosmologist, famous for 'A Brief History of Time,' does Sheldon deeply admire throughout both shows?",
+      "answerText": "Stephen Hawking",
+      "tidbits": "On 'The Big Bang Theory,' Stephen Hawking actually guest-starred as himself and playfully roasted Sheldon's math."
     },
     {
       "id": "green-025",
       "category": "green",
       "difficulty": "hard",
-      "questionText": "What is the term for the theoretical framework Sheldon ultimately builds his Nobel Prize-winning research on, combining symmetry principles?",
-      "answerText": "Super-asymmetry"
+      "questionText": "Which prestigious California university does Sheldon depart for at the end of the 'Young Sheldon' series finale to begin graduate school?",
+      "answerText": "Caltech (California Institute of Technology)",
+      "tidbits": "Arriving at Caltech bridges the gap straight into Sheldon's adult life in Pasadena on 'The Big Bang Theory.'"
     },
     {
       "id": "orange-001",
@@ -932,9 +950,9 @@
       "id": "orange-003",
       "category": "orange",
       "difficulty": "medium",
-      "questionText": "What rival town's team does Medford High regularly compete against in football?",
-      "answerText": "Jasper",
-      "tidbits": "The show accurately depicts the cultural dominance of high school football in Texas, where Friday night games are community events."
+      "questionText": "What longtime Dallas-area sports store owner becomes Meemaw's boyfriend and Georgie's mentor in later seasons?",
+      "answerText": "Dale Ballard",
+      "tidbits": "Played by Craig T. Nelson, Dale runs a local sporting goods store and coaches Missy's Little League team."
     },
     {
       "id": "orange-004",
@@ -1003,8 +1021,9 @@
       "id": "orange-013",
       "category": "orange",
       "difficulty": "hard",
-      "questionText": "Sheldon attempts to find meaning in what American sport by reducing it entirely to statistics and probability?",
-      "answerText": "Baseball"
+      "questionText": "What classic 1980s home computer does Sheldon beg his parents to buy so he can manage the family's finances and play text adventures?",
+      "answerText": "Tandy 1000",
+      "tidbits": "Sold exclusively at RadioShack, the Tandy 1000 was one of the most popular IBM-compatible home PCs of the late 1980s."
     },
     {
       "id": "orange-014",
@@ -1045,15 +1064,17 @@
       "id": "orange-019",
       "category": "orange",
       "difficulty": "hard",
-      "questionText": "In an episode where Sheldon attempts to help coach football, what mathematical formation does he suggest to George Sr.?",
-      "answerText": "A statistically optimal formation based on probability analysis"
+      "questionText": "When Sheldon analyzes Medford High's football playbook using statistics, which risky fourth-down strategy does he convince George Sr. to try?",
+      "answerText": "Going for it on fourth down instead of punting",
+      "tidbits": "Sheldon's analytics-driven approach mirrors real-world NFL fourth-down analytics decades before it became mainstream."
     },
     {
       "id": "orange-020",
       "category": "orange",
       "difficulty": "medium",
-      "questionText": "What sport does Billy Sparks play that occasionally involves Missy Cooper as a teammate or spectator?",
-      "answerText": "Baseball"
+      "questionText": "What board game do Sheldon and his friend Tam frequently play together during lunch in the school library?",
+      "answerText": "Dungeons & Dragons",
+      "tidbits": "Tam introduces Sheldon to comic books, tabletop gaming, and even Vietnamese food—becoming Sheldon's first real friend."
     },
     {
       "id": "orange-021",

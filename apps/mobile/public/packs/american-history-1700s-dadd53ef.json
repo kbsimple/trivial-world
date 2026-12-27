@@ -3,7 +3,7 @@
     "id": "dadd53ef-d68e-4018-a394-6d81119ce810",
     "name": "American History (1700's)",
     "description": "",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "author": "Trivial World Team",
     "createdAt": "2026-06-13T07:07:21.049Z",
     "updatedAt": "2026-06-13T07:07:21.049Z",
@@ -16,19 +16,19 @@
       "orange": 10
     },
     "totalQuestions": 60,
-    "checksum": "d15b2a8c0985f63b5e0f0fb5d0f2dd525376b9fdb793e967d5e2b89ad38ff3e4",
+    "checksum": "394f8e974e324daa34868b7b431ca7febee31e5bb7b52b9a054e6f87105c1858",
     "schemaVersion": "1.0.0",
     "contentEncoding": "identity",
-    "size": 12897
+    "size": 21460
   },
   "questions": [
     {
       "id": "blue-001",
       "category": "blue",
       "difficulty": "easy",
-      "questionText": "What city served as the capital of the United States from 1790 to 1800?",
-      "answerText": "Philadelphia",
-      "tidbits": "The Boston Tea Party took place on December 16, 1773, when colonists dumped 342 chests of East India Company tea into Boston Harbor."
+      "questionText": "Which city served as the first capital of the United States under the Constitution in 1789, where George Washington was inaugurated?",
+      "answerText": "New York City",
+      "tidbits": "Washington took the oath of office on the balcony of Federal Hall on Wall Street before the capital moved to Philadelphia in 1790."
     },
     {
       "id": "blue-002",
@@ -208,9 +208,9 @@
       "id": "yellow-005",
       "category": "yellow",
       "difficulty": "medium",
-      "questionText": "What event on December 16, 1773 involved colonists dumping 342 chests of tea into Boston Harbor?",
-      "answerText": "Boston Tea Party",
-      "tidbits": "The term \"Midnight Judges\" refers to appointments John Adams made the night before Jefferson's inauguration."
+      "questionText": "What 1773 protest saw Sons of Liberty colonists dump 342 chests of British East India Company cargo into the harbor?",
+      "answerText": "The Boston Tea Party",
+      "tidbits": "Parliament retaliated with the Coercive (Intolerable) Acts, which only united the colonies further."
     },
     {
       "id": "yellow-006",
@@ -283,9 +283,9 @@
       "id": "purple-005",
       "category": "purple",
       "difficulty": "medium",
-      "questionText": "The reverse of the Great Seal features an unfinished pyramid with how many levels?",
-      "answerText": "13",
-      "tidbits": "\"Yankee Doodle\" was originally a British song meant to mock American colonists; colonists adopted it defiantly as their own."
+      "questionText": "On the reverse of the Great Seal of the United States, how many stone levels make up the unfinished pyramid? A) 7, B) 10, C) 13, D) 15",
+      "answerText": "13 (C)",
+      "tidbits": "The 13 steps represent the original thirteen colonies, while the unfinished top symbolizes room for the nation to grow."
     },
     {
       "id": "purple-006",
@@ -305,8 +305,9 @@
       "id": "purple-008",
       "category": "purple",
       "difficulty": "hard",
-      "questionText": "Charles Willson Peale founded the first major American art museum in Philadelphia in 1786 — what was it called?",
-      "answerText": "Peale's Museum"
+      "questionText": "Founded in Philadelphia in 1786 by artist Charles Willson Peale, what was the first major public art and natural history institution in America called?",
+      "answerText": "Peale's Museum",
+      "tidbits": "Peale displayed Revolutionary War portraits alongside a real mastodon skeleton he helped excavate in New York."
     },
     {
       "id": "purple-009",
@@ -334,9 +335,9 @@
       "id": "green-002",
       "category": "green",
       "difficulty": "easy",
-      "questionText": "Franklin invented a rod placed on buildings to protect them from lightning strikes — what is it called?",
-      "answerText": "Lightning rod",
-      "tidbits": "Continental currency depreciated so severely that the phrase \"not worth a Continental\" became a common expression."
+      "questionText": "What metal safety device did Benjamin Franklin invent in 1752 to protect buildings from electrical storm strikes?",
+      "answerText": "The lightning rod",
+      "tidbits": "By channeling electrical current safely into the ground, Franklin's invention saved countless wooden colonial buildings from fire."
     },
     {
       "id": "green-003",
@@ -366,8 +367,9 @@
       "id": "green-006",
       "category": "green",
       "difficulty": "medium",
-      "questionText": "Benjamin Franklin invented a heat-efficient fireplace insert in 1741 — what is it commonly called?",
-      "answerText": "Franklin stove"
+      "questionText": "In 1741, Benjamin Franklin invented a metal-lined, heat-efficient fireplace insert—what is it commonly called?",
+      "answerText": "The Franklin stove",
+      "tidbits": "Franklin refused to patent his stove, believing useful inventions should be freely shared for the public good."
     },
     {
       "id": "green-007",
@@ -394,8 +396,9 @@
       "id": "green-010",
       "category": "green",
       "difficulty": "hard",
-      "questionText": "Oliver Evans designed an automated flour mill in the 1780s that used what system to move grain without manual labor?",
-      "answerText": "Continuous automated conveyor (bucket elevator)"
+      "questionText": "In the 1780s, inventor Oliver Evans revolutionized grain milling with a water-powered system that moved flour vertically using what mechanism?",
+      "answerText": "A bucket elevator (continuous conveyor)",
+      "tidbits": "Evans's fully mechanized mill in Delaware could turn wheat into flour with almost no human labor—an early milestone of American automation."
     },
     {
       "id": "orange-001",
@@ -417,17 +420,17 @@
       "id": "orange-003",
       "category": "orange",
       "difficulty": "easy",
-      "questionText": "What popular colonial yard game involved throwing a horseshoe at a stake in the ground?",
+      "questionText": "What popular colonial lawn game involved pitching curved iron U-shaped weights toward a metal stake in the ground?",
       "answerText": "Horseshoes",
-      "tidbits": "The XYZ Affair referred to the three unnamed French agents who demanded bribes before diplomatic talks, sparking public outrage in the U.S."
+      "tidbits": "Soldiers in the Continental Army frequently played horseshoes at camp to pass the time between marches."
     },
     {
       "id": "orange-004",
       "category": "orange",
       "difficulty": "medium",
-      "questionText": "Colonial armed citizen soldiers required to drill and respond at a minute's notice were called what?",
+      "questionText": "What were the elite colonial militia members called who pledged to grab their muskets and assemble almost instantaneously when alerted?",
       "answerText": "Minutemen",
-      "tidbits": "The Louisiana Purchase doubled the size of the United States for about 3 cents per acre."
+      "tidbits": "Most Minutemen were under 30 and drilled regularly so they could mobilize before British regulars reached their towns."
     },
     {
       "id": "orange-005",
@@ -441,8 +444,9 @@
       "id": "orange-006",
       "category": "orange",
       "difficulty": "medium",
-      "questionText": "Gander pulling was a rough colonial game in which contestants tried to pull off the head of what animal while riding on horseback?",
-      "answerText": "Goose (gander)"
+      "questionText": "In the rough colonial horseback contest known as 'gander pulling,' riders tried to grab what greased bird suspended overhead?",
+      "answerText": "A goose",
+      "tidbits": "Popular on the southern frontier in the 1700s, the brutal contest was eventually banned in the 19th century."
     },
     {
       "id": "orange-007",
@@ -455,8 +459,9 @@
       "id": "orange-008",
       "category": "orange",
       "difficulty": "medium",
-      "questionText": "At colonial fairs and musters, what competitive shooting event had participants firing rifles at a target for prizes?",
-      "answerText": "Rifle shooting match (turkey shoot)"
+      "questionText": "At colonial fairs and militia musters, what popular marksmanship contest awarded live poultry as prizes to the best shots?",
+      "answerText": "A turkey shoot",
+      "tidbits": "Sharpshooters competed with flintlock rifles, and the phrase 'turkey shoot' survives today as an idiom for an easy victory."
     },
     {
       "id": "orange-009",

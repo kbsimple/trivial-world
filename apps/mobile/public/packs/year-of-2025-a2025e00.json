@@ -3,7 +3,7 @@
     "id": "a2025e00-2025-4000-8000-202500000001",
     "name": "The Year of 2025",
     "description": "Major events, moments, and milestones from across 2025 — covering all six categories.",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "author": "Trivial World Team",
     "createdAt": "2026-06-13T00:00:00.000Z",
     "updatedAt": "2026-06-13T00:00:00.000Z",
@@ -16,19 +16,19 @@
       "orange": 15
     },
     "totalQuestions": 90,
-    "checksum": "a7bd073e7218b6d8b2885143d3d0007080b35237810140e36ac42f2d0b6f788d",
+    "checksum": "4dd4f4dc8ac0a2ecfaa4f64fcd4f47d5f41f748ff1e1453ef8d3503b237dda88",
     "schemaVersion": "1.0.0",
     "contentEncoding": "identity",
-    "size": 53956
+    "size": 53128
   },
   "questions": [
     {
       "id": "blue-2025-001",
       "category": "blue",
       "difficulty": "easy",
-      "questionText": "In which US city did the Philadelphia Eagles win Super Bowl LIX on February 9, 2025 — making it a home-state celebration? (The game itself was played in New Orleans.)",
-      "answerText": "Philadelphia (the Eagles' home city celebrated)",
-      "tidbits": "Super Bowl LIX was held at the Caesars Superdome in New Orleans, giving the city its first Super Bowl since 2013. The Eagles' dominant 40-22 win prevented the Kansas City Chiefs from winning an unprecedented third consecutive championship."
+      "questionText": "Which U.S. city hosted Super Bowl LIX on February 9, 2025, where the Philadelphia Eagles defeated the Kansas City Chiefs?",
+      "answerText": "New Orleans",
+      "tidbits": "Played at the Caesars Superdome, Super Bowl LIX was the 11th Super Bowl hosted in New Orleans, tying Miami's record."
     },
     {
       "id": "blue-2025-002",
@@ -98,33 +98,33 @@
       "id": "blue-2025-010",
       "category": "blue",
       "difficulty": "medium",
-      "questionText": "The 2025 NBA Finals, won by the Oklahoma City Thunder, were partly played in which mid-continent state capital?",
+      "questionText": "The 2025 NBA Finals saw the Thunder defeat the Indiana Pacers to bring an NBA championship to which U.S. state capital?",
       "answerText": "Oklahoma City, Oklahoma",
-      "tidbits": "Oklahoma City's Paycom Center hosted the home games of the Thunder during the 2025 NBA Finals. The Thunder's victory over the Indiana Pacers ended a championship drought for the franchise and the city — OKC's young core, built around Shai Gilgeous-Alexander, finally broke through."
+      "tidbits": "It was the franchise's first NBA title since relocating from Seattle in 2008."
     },
     {
       "id": "blue-2025-011",
       "category": "blue",
       "difficulty": "hard",
-      "questionText": "In January 2025, Myanmar suffered a devastating earthquake near which ancient temple city — a place so 'bagan' it shook the world?",
-      "answerText": "Bagan (near Mandalay / central Myanmar)",
-      "tidbits": "A magnitude 7.7 earthquake struck central Myanmar in early 2025, causing widespread destruction near the heritage site of Bagan, known for its thousands of ancient Buddhist temples. The disaster affected millions and drew international humanitarian aid."
+      "questionText": "On March 28, 2025, a devastating magnitude 7.7 earthquake struck near which major city—Myanmar's second-largest—with shaking felt as far away as Bangkok?",
+      "answerText": "Mandalay",
+      "tidbits": "The shallow 10-kilometer depth along the Sagaing Fault caused severe damage across central Myanmar."
     },
     {
       "id": "blue-2025-012",
       "category": "blue",
       "difficulty": "hard",
-      "questionText": "Wimbledon 2025 was won by Carlos Alcaraz on the famous grass courts of the All England Club, located in which London district?",
-      "answerText": "Wimbledon (London Borough of Merton)",
-      "tidbits": "The All England Lawn Tennis and Croquet Club is located in the Wimbledon district of southwest London. Alcaraz's 2025 title was his third Wimbledon crown, cementing his status as the dominant player on grass, and he became one of the few players to win Roland Garros and Wimbledon in the same year."
+      "questionText": "In July 2025, which Italian tennis star defeated two-time defending champion Carlos Alcaraz in four sets to win his first Wimbledon Men's Singles title?",
+      "answerText": "Jannik Sinner",
+      "tidbits": "Sinner won 4–6, 6–4, 6–4, 6–4 at the All England Club, becoming the first Italian player to win a Wimbledon singles crown."
     },
     {
       "id": "blue-2025-013",
       "category": "blue",
       "difficulty": "hard",
-      "questionText": "The UK Assisted Dying Bill that passed in 2025 applies to which part of the United Kingdom — England and where?",
-      "answerText": "England and Wales",
-      "tidbits": "The Terminally Ill Adults (End of Life) Bill passed the UK Parliament in 2025, covering England and Wales. Scotland and Northern Ireland have separate legislatures and were not included, making the bill the most significant change to end-of-life law in the UK in decades."
+      "questionText": "The UK's Terminally Ill Adults (End of Life) Bill, which passed the House of Commons in 2025, was written to apply to England and which other constituent country?",
+      "answerText": "Wales",
+      "tidbits": "Scotland and Northern Ireland have their own devolved legislative processes for healthcare and criminal law."
     },
     {
       "id": "blue-2025-014",
@@ -186,9 +186,9 @@
       "id": "pink-2025-006",
       "category": "pink",
       "difficulty": "medium",
-      "questionText": "Kendrick Lamar performed the Super Bowl LIX halftime show in February 2025. Which fellow Compton rapper made a surprise appearance during his set?",
-      "answerText": "Dr. Dre (and SZA also appeared)",
-      "tidbits": "Kendrick Lamar's halftime show featured surprise guests including SZA, whose collaboration with Lamar on 'Luther' became a massive hit. The show was widely praised for its cultural depth and choreography. It was watched by over 130 million viewers, one of the most-watched halftime performances ever."
+      "questionText": "During Kendrick Lamar's February 2025 Super Bowl LIX halftime show, which R&B singer joined him onstage to perform 'Luther' and 'All the Stars'?",
+      "answerText": "SZA",
+      "tidbits": "Samuel L. Jackson also appeared as 'Uncle Sam,' and Serena Williams made a cameo crip-walking during 'Not Like Us.'"
     },
     {
       "id": "pink-2025-007",
@@ -226,9 +226,9 @@
       "id": "pink-2025-011",
       "category": "pink",
       "difficulty": "hard",
-      "questionText": "Which viral internet challenge swept social media in early 2025, involving users filming themselves pretending to be frozen in place in public spaces?",
-      "answerText": "The 'Freeze' or 'Mannequin Challenge revival' (also referred to as the 'Skibidi freeze' trend)",
-      "tidbits": "Multiple freeze-in-place trends swept social media in 2025, building on the legacy of the original 2016 Mannequin Challenge. Gen Z creators on TikTok and Instagram kept reinventing the format with increasingly creative public locations and scenarios."
+      "questionText": "Which 2025 Netflix animated musical fantasy about K-pop idols who secretly battle demons became a massive global streaming phenomenon?",
+      "answerText": "KPop Demon Hunters",
+      "tidbits": "Produced by Sony Pictures Animation, its soundtrack dominated streaming charts worldwide throughout 2025."
     },
     {
       "id": "pink-2025-012",
@@ -242,17 +242,17 @@
       "id": "pink-2025-013",
       "category": "pink",
       "difficulty": "hard",
-      "questionText": "Which major streaming platform launched a 'spatial video' feature in 2025 allowing Apple Vision Pro users to watch new content in 3D — launching it with a Taylor Swift concert film?",
-      "answerText": "Disney+ (The Eras Tour spatial experience)",
-      "tidbits": "Apple Vision Pro drove demand for spatial video content in 2025, with multiple streaming platforms racing to offer immersive experiences. Taylor Swift's Eras Tour concert film was one of the flagship spatial video releases. The format created a sense of being physically present at the concert."
+      "questionText": "Which streaming service released the 2025 sci-fi drama 'Severance' Season 2 after a nearly three-year wait, making it its most-watched series?",
+      "answerText": "Apple TV+",
+      "tidbits": "Directed and executive-produced by Ben Stiller, Season 2 picked up right after the cliffhanger of Season 1's overtime contingency."
     },
     {
       "id": "pink-2025-014",
       "category": "pink",
       "difficulty": "hard",
-      "questionText": "Which British pop star announced a comeback tour in 2025 after a years-long hiatus, selling out arenas in minutes and crashing ticket sale websites?",
-      "answerText": "Adele (Las Vegas residency extension / world tour announcement)",
-      "tidbits": "Adele's 2025 tour announcements caused widespread ticket website crashes due to overwhelming demand. Her Las Vegas residency had already broken entertainment revenue records, and any new date announcements drew immediate global attention. She remains one of the best-selling music artists of all time."
+      "questionText": "Which iconic British rock band—fronted by brothers Liam and Noel Gallagher—reunited in 2025 for a massive stadium tour after a 16-year breakup?",
+      "answerText": "Oasis",
+      "tidbits": "Their 'Oasis Live '25' tour sparked a global ticket frenzy across the UK, Ireland, North America, Asia, and Australia."
     },
     {
       "id": "pink-2025-015",
@@ -282,9 +282,9 @@
       "id": "yellow-2025-003",
       "category": "yellow",
       "difficulty": "easy",
-      "questionText": "In 2025, Rory McIlroy won the Masters to complete his 'career Grand Slam.' What is the fourth and final major he needed to win to complete this achievement?",
-      "answerText": "The Masters (Augusta National)",
-      "tidbits": "The career Grand Slam — winning all four major championships — has been achieved by only five players in history: Gene Sarazen, Ben Hogan, Gary Player, Jack Nicklaus, and Tiger Woods. McIlroy's Masters win in 2025 made him just the sixth player to join this elite club."
+      "questionText": "In April 2025, Rory McIlroy finally completed golf's career Grand Slam in a dramatic playoff victory at Augusta National. Which major tournament did he win?",
+      "answerText": "The Masters",
+      "tidbits": "McIlroy became only the sixth men's golfer in history—joining Nicklaus, Woods, Hogan, Player, and Sarazen—to win all four modern majors."
     },
     {
       "id": "yellow-2025-004",
@@ -330,9 +330,9 @@
       "id": "yellow-2025-009",
       "category": "yellow",
       "difficulty": "medium",
-      "questionText": "2025 marked the 50th anniversary of which iconic sci-fi film franchise that began in 1977 and redefined blockbuster filmmaking?",
-      "answerText": "Star Wars (A New Hope premiered May 25, 1977 — nearly 48 years by May 2025)",
-      "tidbits": "Star Wars: A New Hope was released on May 25, 1977, making 2025 the 48th anniversary — close to but not exactly 50 years. The franchise remains one of the highest-grossing in history and celebrated its enduring legacy through exhibitions and anniversary screenings worldwide."
+      "questionText": "2025 marked the 50th anniversary of which iconic 1975 Steven Spielberg thriller widely credited with inventing the modern summer blockbuster?",
+      "answerText": "Jaws",
+      "tidbits": "Released in June 1975, 'Jaws' was the first film to earn over $100 million at the box office and kept millions of beachgoers out of the water."
     },
     {
       "id": "yellow-2025-010",
@@ -362,9 +362,9 @@
       "id": "yellow-2025-013",
       "category": "yellow",
       "difficulty": "hard",
-      "questionText": "In 2025, Claude 4 was released by Anthropic. Which version came just before it in February 2025, noted for its 'extended thinking' feature? A) Claude 3.5  B) Claude 3.7  C) Claude 3.9  D) Claude 4 Preview",
+      "questionText": "Before Anthropic launched its 4th-generation AI models in 2025, which February 2025 release introduced its hybrid 'extended thinking' mode? A) Claude 3.5, B) Claude 3.7 Sonnet, C) Claude 3.9, D) Claude 3 Opus",
       "answerText": "Claude 3.7 Sonnet (B)",
-      "tidbits": "Anthropic released Claude 3.7 Sonnet in February 2025, introducing 'extended thinking' — a visible chain-of-thought reasoning mode that let users see Claude working through complex problems step by step. It was seen as a direct response to OpenAI's o1 reasoning models. The Claude 4 family followed in June 2025."
+      "tidbits": "Hybrid reasoning let users toggle between quick answers and step-by-step visible chain-of-thought within a single model."
     },
     {
       "id": "yellow-2025-014",
@@ -394,9 +394,9 @@
       "id": "purple-2025-002",
       "category": "purple",
       "difficulty": "easy",
-      "questionText": "Which Studio Ghibli film style went viral in March 2025 when AI chatbots began generating images mimicking its distinctive hand-drawn animation aesthetic?",
-      "answerText": "Studio Ghibli style (My Neighbor Totoro / Spirited Away aesthetic)",
-      "tidbits": "Studio Ghibli co-founder Hayao Miyazaki had previously described AI-generated animation as 'an insult to life itself.' The viral AI Ghibli trend in 2025 reignited that debate, prompting discussion about copyright, artistic identity, and whether AI can truly replicate a style built from decades of hand-crafted animation."
+      "questionText": "In March 2025, OpenAI's new native image generator sparked a viral trend turning everyday photos into the hand-drawn animation style of which legendary Japanese studio?",
+      "answerText": "Studio Ghibli",
+      "tidbits": "The wave of Ghibli-style memes was so intense that OpenAI CEO Sam Altman joked their GPUs were 'melting.'"
     },
     {
       "id": "purple-2025-003",
@@ -410,9 +410,9 @@
       "id": "purple-2025-004",
       "category": "purple",
       "difficulty": "easy",
-      "questionText": "Which animated superhero film sequel released in 2025 continued the story of Miles Morales following the acclaimed 'Spider-Man: Across the Spider-Verse'?",
-      "answerText": "Spider-Man: Beyond the Spider-Verse",
-      "tidbits": "Beyond the Spider-Verse was one of the most anticipated animated sequels ever, following the critical and commercial success of its predecessors. The film continued Miles Morales's journey across parallel Spider-Man universes. The trilogy's unique animation technique blended multiple distinct art styles for each universe."
+      "questionText": "Which live-action Disney remake of a beloved 2002 animated film about a Hawaiian girl and a mischievous blue alien became a huge box office hit in May 2025?",
+      "answerText": "Lilo & Stitch",
+      "tidbits": "Opening over Memorial Day weekend 2025, 'Lilo & Stitch' crossed $1 billion at the worldwide box office."
     },
     {
       "id": "purple-2025-005",
@@ -426,9 +426,9 @@
       "id": "purple-2025-006",
       "category": "purple",
       "difficulty": "medium",
-      "questionText": "Which major art exhibition opened in 2025 at the Museum of Modern Art in New York, celebrating 100 years of Surrealism as an art movement founded in 1924?",
-      "answerText": "MoMA's Surrealism centenary exhibition (celebrating the 1924 Surrealist Manifesto)",
-      "tidbits": "André Breton published the Surrealist Manifesto in 1924, making 2025 its centennial year. MoMA and other major institutions worldwide marked the occasion with special exhibitions featuring works by Salvador Dalí, René Magritte, and Frida Kahlo. Surrealism remains one of art history's most recognized and commercially successful movements."
+      "questionText": "Which 2025 biographical sports drama starring Timothée Chalamet as a young folk-rock icon earned eight Academy Award nominations?",
+      "answerText": "A Complete Unknown",
+      "tidbits": "Directed by James Mangold, the film chronicled Bob Dylan's electric transition in the early 1960s and was a major awards-season contender in early 2025."
     },
     {
       "id": "purple-2025-007",
@@ -450,9 +450,9 @@
       "id": "purple-2025-009",
       "category": "purple",
       "difficulty": "medium",
-      "questionText": "The 2025 Venice Biennale of Art focused on which global theme — exploring how artists respond to climate crisis, displacement, and identity across the globe?",
-      "answerText": "Stranieri Ovunque / Foreigners Everywhere (2024 Biennale continuing into 2025 discourse)",
-      "tidbits": "The Venice Biennale of Art, held biennially since 1895, is the world's oldest and most prestigious art exhibition. The 2024 theme 'Foreigners Everywhere' addressed migration, belonging, and cultural identity, themes that remained highly relevant through 2025. The Biennale attracts hundreds of thousands of visitors to Venice each cycle."
+      "questionText": "Which 2025 vampire period horror film directed by Ryan Coogler and starring Michael B. Jordan in dual roles earned critical acclaim and box office success?",
+      "answerText": "Sinners",
+      "tidbits": "Set in 1930s Mississippi, 'Sinners' blended Southern Gothic blues music with supernatural horror."
     },
     {
       "id": "purple-2025-010",
@@ -474,9 +474,9 @@
       "id": "purple-2025-012",
       "category": "purple",
       "difficulty": "hard",
-      "questionText": "Which 2025 animated film by Pixar explored the inner workings of the adolescent mind, serving as a follow-up to the 2015 film 'Inside Out'?",
-      "answerText": "Inside Out 2",
-      "tidbits": "Inside Out 2, released in June 2024, broke box office records for animated films and remained a dominant cultural force through 2025. It introduced new emotions including Anxiety, Ennui, and Nostalgia joining the original cast. The film became the highest-grossing animated film of 2024 globally."
+      "questionText": "Which original 2025 Pixar animated film follows a space-obsessed 11-year-old boy who is accidentally beamed up as Earth's intergalactic ambassador?",
+      "answerText": "Elio",
+      "tidbits": "Released in June 2025, 'Elio' was Pixar's 29th feature film."
     },
     {
       "id": "purple-2025-013",
@@ -490,17 +490,17 @@
       "id": "purple-2025-014",
       "category": "purple",
       "difficulty": "hard",
-      "questionText": "Which anime aired in 2025 — adapted from a manga about a student who discovers he is the 'weakest' mage and rebuilds himself — that broke streaming records on Crunchyroll?",
-      "answerText": "Frieren: Beyond Journey's End (Season 2, 2025) / or Kaiju No. 8 Season 2",
-      "tidbits": "Frieren: Beyond Journey's End became a global phenomenon for its meditative take on fantasy and grief, following an elven mage processing centuries of loss. Season 2 aired in 2025 to widespread acclaim. Its quiet, philosophical tone stood in sharp contrast to the action-heavy shonen anime that typically dominated streaming charts."
+      "questionText": "Which action-fantasy anime—following hunter Sung Jinwoo as he levels up from the world's weakest hunter—swept the 2025 Crunchyroll Anime Awards, winning Anime of the Year?",
+      "answerText": "Solo Leveling",
+      "tidbits": "Adapted from the hit South Korean web novel and manhwa, 'Solo Leveling' became Crunchyroll's most-watched series."
     },
     {
       "id": "purple-2025-015",
       "category": "purple",
       "difficulty": "hard",
-      "questionText": "In 2025, which Marvel Comics storyline served as the basis for a Disney+ animated series exploring alternate universe versions of the Avengers — a 'what if' this legendary team never formed?",
-      "answerText": "What If...? Season 3 (Marvel's What If animated anthology)",
-      "tidbits": "Marvel's What If...? animated anthology series explored alternate Marvel Cinematic Universe timelines, adapting classic comic storylines into animated form. The series featured voice actors from the live-action films. Each episode examined how one changed decision could lead to radically different Marvel universes."
+      "questionText": "Which Marvel Studios film released in July 2025 introduced Pedro Pascal, Vanessa Kirby, Joseph Quinn, and Ebon Moss-Bachrach as Marvel's 'First Family'?",
+      "answerText": "The Fantastic Four: First Steps",
+      "tidbits": "Set in a retro-futuristic 1960s-inspired alternate Earth, the film kicked off Phase Six of the MCU."
     },
     {
       "id": "green-2025-001",
@@ -522,9 +522,9 @@
       "id": "green-2025-003",
       "category": "green",
       "difficulty": "easy",
-      "questionText": "Which Google AI model family released 'Gemini 2.5 Pro' in 2025, topping multiple AI leaderboards for reasoning and coding tasks?",
-      "answerText": "Gemini (Google DeepMind's Gemini 2.5 Pro)",
-      "tidbits": "Gemini 2.5 Pro topped the LMSYS Chatbot Arena leaderboard and excelled at long-context tasks thanks to its expanded million-token context window. Google positioned it as the centerpiece of a broader push to integrate AI across its Search, Workspace, and Android products."
+      "questionText": "What is the name of Google DeepMind's flagship AI model family, whose 2.5 Pro release in 2025 topped major coding and reasoning benchmarks?",
+      "answerText": "Gemini",
+      "tidbits": "Named after NASA's two-person spaceflight program, Gemini replaced Google's earlier Bard branding."
     },
     {
       "id": "green-2025-004",
@@ -538,9 +538,9 @@
       "id": "green-2025-005",
       "category": "green",
       "difficulty": "easy",
-      "questionText": "Anthropic released the 'Claude 4' family of AI models in June 2025. What is the name of Anthropic's AI assistant product?",
+      "questionText": "What is the name of Anthropic's flagship AI assistant family, named in honor of the 20th-century pioneer of information theory?",
       "answerText": "Claude",
-      "tidbits": "Anthropic named its AI assistant Claude, reportedly as an homage to Claude Shannon, the mathematician who founded information theory. The Claude 4 family, released in June 2025, included models designed for both speed and advanced reasoning. Anthropic was founded in 2021 by former OpenAI researchers Dario and Daniela Amodei."
+      "tidbits": "Anthropic named its assistant after mathematician Claude Shannon, whose 1948 paper founded modern digital communication."
     },
     {
       "id": "green-2025-006",
@@ -666,9 +666,9 @@
       "id": "orange-2025-006",
       "category": "orange",
       "difficulty": "medium",
-      "questionText": "Which esports team won the League of Legends World Championship (Worlds 2025) — a tournament consistently dominated by East Asian teams?",
-      "answerText": "T1 / Gen.G (Korean teams dominated Worlds 2025 — T1 or Gen.G won)",
-      "tidbits": "League of Legends Worlds 2025 continued the trend of Korean and Chinese teams dominating international play. T1, featuring legendary player Faker, remained one of the most celebrated organizations in esports history. The tournament draws tens of millions of concurrent viewers globally, rivaling traditional sports viewership."
+      "questionText": "Which South Korean esports powerhouse defeated KT Rolster 3–2 in Chengdu to win the 2025 League of Legends World Championship (Worlds 2025)?",
+      "answerText": "T1",
+      "tidbits": "Led by Faker, T1 captured an unprecedented third consecutive Worlds title (2023, 2024, and 2025)."
     },
     {
       "id": "orange-2025-007",
@@ -690,9 +690,9 @@
       "id": "orange-2025-009",
       "category": "orange",
       "difficulty": "medium",
-      "questionText": "Which NHL team won the Stanley Cup in 2025, ending a long championship drought for their fan base?",
-      "answerText": "Florida Panthers (back-to-back 2024-2025) or Toronto Maple Leafs (if they finally won in 2025)",
-      "tidbits": "The Florida Panthers won the 2024 Stanley Cup and remained a powerhouse heading into the 2025 playoffs. The NHL continued its trend of new-market teams breaking through in the salary cap era. The Stanley Cup is the oldest trophy competed for in professional North American sports, dating to 1892."
+      "questionText": "Which NHL team defeated the Edmonton Oilers in six games in June 2025 to win their second consecutive Stanley Cup?",
+      "answerText": "Florida Panthers",
+      "tidbits": "It was a rematch of the 2024 Final, making the Panthers the first team to repeat since the Tampa Bay Lightning (2020–2021)."
     },
     {
       "id": "orange-2025-010",
@@ -706,25 +706,25 @@
       "id": "orange-2025-011",
       "category": "orange",
       "difficulty": "hard",
-      "questionText": "Shai Gilgeous-Alexander's Oklahoma City Thunder won the 2025 NBA Finals. Which team had the best regular season record in the NBA that year — also the Thunder? A) Yes, OKC had best record  B) No, Boston Celtics  C) No, Cleveland Cavaliers  D) No, Golden State Warriors",
-      "answerText": "Yes, OKC had the best record (A)",
-      "tidbits": "The Oklahoma City Thunder led the NBA in wins during the 2024-25 regular season behind the play of Shai Gilgeous-Alexander and a deep young roster. Winning both the regular season title and the championship is relatively rare in the modern NBA. It validated Oklahoma City's patient rebuilding process through years of high draft picks."
+      "questionText": "How many regular-season wins did the Oklahoma City Thunder post in 2024–25 to finish with the NBA's best record? A) 58, B) 62, C) 68, D) 72",
+      "answerText": "68 wins (C) — 68–14 record",
+      "tidbits": "The Thunder's 68–14 mark tied for the fifth-best regular-season record in NBA history before they went on to win the 2025 NBA Finals."
     },
     {
       "id": "orange-2025-012",
       "category": "orange",
       "difficulty": "hard",
-      "questionText": "Carlos Alcaraz won both the French Open and Wimbledon in 2025. Which player has won the most Wimbledon titles in the Open Era (since 1968)? A) Roger Federer  B) Pete Sampras  C) Rafael Nadal  D) Novak Djokovic",
+      "questionText": "Which men's tennis legend holds the Open Era record for the most Wimbledon singles titles? A) Roger Federer, B) Pete Sampras, C) Rafael Nadal, D) Novak Djokovic",
       "answerText": "Roger Federer (A) — 8 Wimbledon titles",
-      "tidbits": "Roger Federer won a record eight Wimbledon titles in the Open Era, from 2003 to 2017. Pete Sampras won seven. Alcaraz's 2025 Wimbledon title was his third, putting him on a trajectory to challenge these all-time records if he remains healthy. Federer retired in 2022 as the most celebrated player in Wimbledon history."
+      "tidbits": "Federer won 8 Wimbledon crowns between 2003 and 2017, one ahead of Novak Djokovic and Pete Sampras (7 each)."
     },
     {
       "id": "orange-2025-013",
       "category": "orange",
       "difficulty": "hard",
-      "questionText": "Which 2025 game release broke records for concurrent players on Steam within its first week — a survival monster-hunting title from Capcom? A) Monster Hunter Wilds  B) Dragon's Dogma 3  C) Devil May Cry 6  D) Street Fighter 7",
+      "questionText": "Which Capcom action RPG broke Steam concurrent-player records upon its February 2025 launch, sending hunters across the Forbidden Lands? A) Monster Hunter Wilds, B) Dragon's Dogma 2, C) Devil May Cry 5, D) Elden Ring Nightreign",
       "answerText": "Monster Hunter Wilds (A)",
-      "tidbits": "Monster Hunter Wilds, released in February 2025, broke Steam's all-time peak concurrent player record for the franchise. The game featured an expansive open world with dynamic weather systems affecting monster behavior. Capcom had already made Monster Hunter a global phenomenon with 2018's Monster Hunter: World, and Wilds continued that momentum."
+      "tidbits": "It surpassed 1.3 million concurrent players on Steam within hours of launch, becoming Capcom's fastest-selling game ever."
     },
     {
       "id": "orange-2025-014",

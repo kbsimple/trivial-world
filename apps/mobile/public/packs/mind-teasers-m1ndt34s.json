@@ -3,16 +3,23 @@
     "id": "3a2c7b19-e559-41ff-94e0-ee85aa8df5da",
     "name": "Mind Teasers",
     "description": "120 short riddles and lateral thinking puzzles that test logic, wordplay, pattern recognition, and creative reasoning — from classic brain teasers to surprising gotchas.",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "author": "Trivial World Team",
     "createdAt": "2026-06-19T00:00:00.000Z",
     "updatedAt": "2026-06-19T00:00:00.000Z",
-    "categoryCounts": { "blue": 20, "pink": 20, "yellow": 20, "purple": 20, "green": 20, "orange": 20 },
+    "categoryCounts": {
+      "blue": 20,
+      "pink": 20,
+      "yellow": 20,
+      "purple": 20,
+      "green": 20,
+      "orange": 20
+    },
     "totalQuestions": 120,
-    "checksum": "c1b0bf9e0a2eb2fb30cff3c82574d6a9aebd4f390c0eb3b89a1a4156fe73b298",
+    "checksum": "3a4d19bb5d68ef92c40f0dfd2882bee94fd6e971de1548d5994ccf3bfbbd3831",
     "schemaVersion": "1.0.0",
     "contentEncoding": "identity",
-    "size": 50388
+    "size": 50144
   },
   "questions": [
     {
@@ -107,9 +114,9 @@
       "id": "blue-012",
       "category": "blue",
       "difficulty": "medium",
-      "questionText": "What can travel around the world without moving from its place?",
-      "answerText": "The sun",
-      "tidbits": "The sun appears to travel around the world each day — rising in the east and setting in the west — but it is actually the Earth rotating. The sun stays put."
+      "questionText": "What can travel all around the world while staying fixed in a single corner?",
+      "answerText": "A postage stamp",
+      "tidbits": "Stuck in the corner of an envelope, a stamp journeys across oceans and continents without ever leaving its spot."
     },
     {
       "id": "blue-013",
@@ -155,9 +162,9 @@
       "id": "blue-018",
       "category": "blue",
       "difficulty": "hard",
-      "questionText": "Two mountains face each other across a valley. Between them is nothing. What is nothing?",
-      "answerText": "A valley",
-      "tidbits": "The 'nothing' between two mountains — the low ground, the gap — is exactly what defines a valley. The absence of mountain IS the valley."
+      "questionText": "What has keys that open no locks, space but no room, and lets you enter without ever going inside?",
+      "answerText": "A keyboard",
+      "tidbits": "Every word in the riddle—keys, space, enter—is a double meaning referencing a standard computer keyboard."
     },
     {
       "id": "blue-019",
@@ -171,9 +178,9 @@
       "id": "blue-020",
       "category": "blue",
       "difficulty": "hard",
-      "questionText": "I have a head and a tail, but no body. I can cross a river in one leap. What am I?",
-      "answerText": "A coin",
-      "tidbits": "Coins have a 'heads' and 'tails' side. To 'skip' a coin across water (stone skipping) is a real activity where a flat coin or stone crosses a river in hops."
+      "questionText": "What has many teeth, yet can never bite?",
+      "answerText": "A comb",
+      "tidbits": "Other classic objects that fit the same wordplay—like a saw or a zipper—also borrow 'teeth' from anatomy."
     },
     {
       "id": "pink-001",
@@ -227,9 +234,9 @@
       "id": "pink-007",
       "category": "pink",
       "difficulty": "easy",
-      "questionText": "I go viral without a fever. I spread without touch. What am I?",
-      "answerText": "A viral post",
-      "tidbits": "'Going viral' in internet culture means content spreads rapidly across social media — the word is borrowed from biology but nothing physical is transmitted."
+      "questionText": "I spread across millions of screens in hours without ever catching a fever or touching a single person. What am I?",
+      "answerText": "A viral post (or internet meme)",
+      "tidbits": "Biologist Richard Dawkins coined the word 'meme' in 1976 to describe cultural ideas that replicate and spread like genes."
     },
     {
       "id": "pink-008",
@@ -267,9 +274,9 @@
       "id": "pink-012",
       "category": "pink",
       "difficulty": "medium",
-      "questionText": "I'm spoiled before I'm seen. I ruin something I've never touched. What am I?",
+      "questionText": "I can ruin a movie, a book, or a sports game in a single sentence—even though I never touch the screen or page. What am I?",
       "answerText": "A spoiler",
-      "tidbits": "A plot spoiler reveals key story details before someone has watched or read it — ruining the surprise without the person having seen the content."
+      "tidbits": "Interestingly, a 2011 UC San Diego psychology study found that mild plot spoilers can sometimes increase enjoyment by letting readers appreciate foreshadowing."
     },
     {
       "id": "pink-013",
@@ -411,9 +418,9 @@
       "id": "yellow-010",
       "category": "yellow",
       "difficulty": "medium",
-      "questionText": "What was the largest number ever counted to, before history was written down?",
-      "answerText": "There is no such number — history was never 'not written'",
-      "tidbits": "This is a trick question. 'Before history was written' is a contradiction — by definition, prehistory has no written records, so no number was written down then either."
+      "questionText": "Before Mount Everest was discovered by surveyors in 1852, what was the tallest mountain on Earth?",
+      "answerText": "Mount Everest (it was still the tallest, even before it was discovered)",
+      "tidbits": "Known locally as Chomolungma in Tibetan and Sagarmatha in Nepali, Everest stood 8,849 meters tall long before Western surveyors measured it."
     },
     {
       "id": "yellow-011",
@@ -859,9 +866,9 @@
       "id": "orange-006",
       "category": "orange",
       "difficulty": "easy",
-      "questionText": "You're last in a race but you pass the last-place runner. What position are you in now?",
-      "answerText": "Last place",
-      "tidbits": "If you were last and passed the last-place runner, you took their spot — which was last. Wait, this is a trick: if there was a runner behind you and you passed them, you move up. But if you were already last, there's no one behind you to pass."
+      "questionText": "A baseball team plays a full game and wins 4–0, yet not a single man on either team touches home plate. How is that possible?",
+      "answerText": "It's a women's baseball (or softball) team",
+      "tidbits": "This classic lateral-thinking puzzle plays on our brain's hidden assumptions about gender in sports."
     },
     {
       "id": "orange-007",
@@ -939,9 +946,9 @@
       "id": "orange-016",
       "category": "orange",
       "difficulty": "hard",
-      "questionText": "A runner finishes a 10-kilometer race. Halfway through, she was last. At the finish line, she passed everyone who passed her. What place did she finish?",
-      "answerText": "Last place",
-      "tidbits": "If she was last at the halfway point, everyone who later passed her was already ahead of her. 'Passing everyone who passed her' just means she re-caught up to those who overtook her in the second half — she ends exactly where she was: last."
+      "questionText": "Two chess grandmasters each play five games on the same afternoon. Each wins three games, and there are no draws or ties. How is that possible?",
+      "answerText": "They weren't playing against each other",
+      "tidbits": "Nowhere did the puzzle say they were playing each other—they simply played different opponents!"
     },
     {
       "id": "orange-017",
@@ -971,9 +978,9 @@
       "id": "orange-020",
       "category": "orange",
       "difficulty": "hard",
-      "questionText": "A game has two players. One always wins, one always loses. Yet both players always leave happy. What game is it?",
-      "answerText": "A cooperative game played as friendly practice (or a parent playing against a child)",
-      "tidbits": "When a parent lets a child win at a game — both the parent (happy to see the child's joy) and the child (thrilled to win) leave satisfied. The outcome is fixed but the experience is fulfilling for both."
+      "questionText": "What sport awards points for hitting nothing but air on a 'love' score, yet forbids you from ever catching the ball with your hands?",
+      "answerText": "Tennis (or badminton / table tennis — 'love' means zero)",
+      "tidbits": "One popular theory traces tennis's 'love' for zero to the French 'l'œuf' (the egg), shaped just like a 0."
     }
   ]
 }

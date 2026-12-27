@@ -2,8 +2,8 @@
   "metadata": {
     "id": "0c3ee36e-f0b0-4dd9-918a-b47d39529834",
     "name": "UND Football (96 - 00)",
-    "description": "Questions about the Notre Dame Fighting Irish football program from 1996 to 2000 \u2014 coaches, players, rivalries, season records, traditions, and bowl games.",
-    "version": "1.0.0",
+    "description": "Questions about the Notre Dame Fighting Irish football program from 1996 to 2000 — coaches, players, rivalries, season records, traditions, and bowl games.",
+    "version": "1.1.0",
     "author": "Trivial World Team",
     "createdAt": "2026-06-14T12:00:00.000Z",
     "updatedAt": "2026-06-14T12:00:00.000Z",
@@ -16,10 +16,10 @@
       "orange": 10
     },
     "totalQuestions": 60,
-    "checksum": "60d2e389c64ca6f053c38fb44fa43035492f68878addd3ce140664dbe0eb5b83",
+    "checksum": "03fae50f9b99a3e3e13e24f524b69e802639860bafc963f52bb503a731c46699",
     "schemaVersion": "1.0.0",
     "contentEncoding": "identity",
-    "size": 26845
+    "size": 26833
   },
   "questions": [
     {
@@ -44,15 +44,15 @@
       "difficulty": "easy",
       "questionText": "Notre Dame is a football independent, meaning it is not a member of any athletic conference. What does 'independent' mean for their schedule?",
       "answerText": "They schedule all games individually without conference obligations",
-      "tidbits": "Notre Dame's independence is one of the most debated topics in college football \u2014 it allows them to arrange national matchups but denies them conference championship access."
+      "tidbits": "Notre Dame's independence is one of the most debated topics in college football — it allows them to arrange national matchups but denies them conference championship access."
     },
     {
       "id": "blue-004",
       "category": "blue",
       "difficulty": "medium",
-      "questionText": "What is the approximate seating capacity of Notre Dame Stadium as it stood in the late 1990s after a major expansion completed in 1997?",
-      "answerText": "Approximately 80,000 to 80,795",
-      "tidbits": "The 1997 expansion added over 20,000 seats by building a new upper deck, making Notre Dame Stadium one of the largest college football venues in the US."
+      "questionText": "After its major 1997 expansion added 21,000 seats, what was Notre Dame Stadium's official seating capacity? A) 65,400, B) 72,500, C) 80,795, D) 94,200",
+      "answerText": "80,795 (C)",
+      "tidbits": "The 1997 expansion raised capacity from 59,075 to 80,795 while preserving the stadium's classic brick bowl look."
     },
     {
       "id": "blue-005",
@@ -81,8 +81,9 @@
       "id": "blue-008",
       "category": "blue",
       "difficulty": "hard",
-      "questionText": "Notre Dame played Michigan in an away game in Ann Arbor multiple times in the late 1990s. What is the name of Michigan's massive football stadium?",
-      "answerText": "Michigan Stadium (The Big House)"
+      "questionText": "When Notre Dame traveled to Ann Arbor in the late 1990s to play the Wolverines, what is the famous nickname of Michigan's massive home venue?",
+      "answerText": "The Big House (Michigan Stadium)",
+      "tidbits": "Opened in 1927, Michigan Stadium is the largest stadium in the Western Hemisphere, holding over 107,000 fans."
     },
     {
       "id": "blue-009",
@@ -95,8 +96,9 @@
       "id": "blue-010",
       "category": "blue",
       "difficulty": "hard",
-      "questionText": "Notre Dame Stadium's playing surface in the late 1990s was natural grass. What specific shade of blue appears in the official Notre Dame color palette alongside gold?",
-      "answerText": "Navy blue"
+      "questionText": "What iconic gold-topped landmark building on Notre Dame's campus is crowned by a 19-foot statue of the Virgin Mary?",
+      "answerText": "The Golden Dome (Main Building)",
+      "tidbits": "Gilded with 23.9-karat gold leaf, the Main Building's Golden Dome is visible from miles around and appears on Notre Dame's iconic helmets."
     },
     {
       "id": "pink-001",
@@ -120,7 +122,7 @@
       "difficulty": "easy",
       "questionText": "What Notre Dame quarterback played from 1993 to 1997 and was heavily hyped coming out of high school as a potential future Heisman winner?",
       "answerText": "Ron Powlus",
-      "tidbits": "Ron Powlus was predicted by one analyst to 'win two Heisman Trophies' \u2014 a quote that followed him throughout his career as he never won the award."
+      "tidbits": "Ron Powlus was predicted by one analyst to 'win two Heisman Trophies' — a quote that followed him throughout his career as he never won the award."
     },
     {
       "id": "pink-004",
@@ -149,9 +151,9 @@
       "id": "pink-007",
       "category": "pink",
       "difficulty": "medium",
-      "questionText": "Lou Holtz's 1996 season \u2014 his last at Notre Dame \u2014 ended with what record?",
-      "answerText": "8-3",
-      "tidbits": "Holtz resigned after the 1996 season, citing a desire to step down on his own terms. Notre Dame finished the year unranked after several close losses."
+      "questionText": "Which Notre Dame offensive tackle—a 1998 All-American—was drafted in the first round (14th overall) by the Kansas City Chiefs in 1999?",
+      "answerText": "John Tait",
+      "tidbits": "Tait went on to play 10 seasons in the NFL for the Kansas City Chiefs and Chicago Bears."
     },
     {
       "id": "pink-008",
@@ -165,8 +167,9 @@
       "id": "pink-009",
       "category": "pink",
       "difficulty": "hard",
-      "questionText": "Bob Davie came to Notre Dame in what year as defensive coordinator before becoming head coach?",
-      "answerText": "1994"
+      "questionText": "In what year did Bob Davie first join Notre Dame's staff as defensive coordinator before becoming head coach in 1997? A) 1991, B) 1994, C) 1996, D) 1997",
+      "answerText": "1994 (B)",
+      "tidbits": "Before South Bend, Davie served as defensive coordinator at Texas A&M under R.C. Slocum."
     },
     {
       "id": "pink-010",
@@ -180,9 +183,9 @@
       "id": "yellow-001",
       "category": "yellow",
       "difficulty": "easy",
-      "questionText": "What was Notre Dame's season record under Lou Holtz in 1996, his final season as head coach?",
-      "answerText": "8-3",
-      "tidbits": "Holtz's 11-year record at Notre Dame was 100-30-2, including the 1988 national championship \u2014 making him one of the most successful coaches in program history."
+      "questionText": "What was Notre Dame's final record in 1996, Lou Holtz's last season as head coach? A) 6–5, B) 8–3, C) 10–2, D) 11–1",
+      "answerText": "8–3 (B)",
+      "tidbits": "Despite finishing 8–3 and ranked #19 in the AP Poll, Notre Dame declined a bowl invitation in Holtz's farewell season."
     },
     {
       "id": "yellow-002",
@@ -190,31 +193,31 @@
       "difficulty": "easy",
       "questionText": "What bowl game did Notre Dame appear in at the end of the 2000 season (following their 9-3 record), where they faced Oregon State?",
       "answerText": "Fiesta Bowl",
-      "tidbits": "The 2001 Fiesta Bowl (played January 1, 2001, for the 2000 season) was a BCS game \u2014 one of the most prestigious bowl game slots available at the time."
+      "tidbits": "The 2001 Fiesta Bowl (played January 1, 2001, for the 2000 season) was a BCS game — one of the most prestigious bowl game slots available at the time."
     },
     {
       "id": "yellow-003",
       "category": "yellow",
       "difficulty": "easy",
-      "questionText": "Notre Dame suffered a historically lopsided defeat in the 2001 Fiesta Bowl. What was the final score against Oregon State?",
-      "answerText": "Notre Dame 9, Oregon State 41",
-      "tidbits": "The 41-9 loss to Oregon State in the Fiesta Bowl remains one of the worst bowl game performances in Notre Dame history."
+      "questionText": "Notre Dame suffered a lopsided defeat to Oregon State in the January 2001 Fiesta Bowl. What was the final score? A) 24–10, B) 31–17, C) 41–9, D) 52–14",
+      "answerText": "Oregon State 41, Notre Dame 9 (C)",
+      "tidbits": "Led by quarterback Jonathan Smith and receiver Chad Johnson, Oregon State finished the 2000 season 11–1 and ranked #4."
     },
     {
       "id": "yellow-004",
       "category": "yellow",
       "difficulty": "medium",
-      "questionText": "What was Notre Dame's overall season record in 1997, Bob Davie's first year as head coach?",
-      "answerText": "7-6",
-      "tidbits": "Notre Dame's 1997 season ended with a Gator Bowl loss to Georgia Tech, giving Davie a winning record but a disappointing bowl exit in his debut season."
+      "questionText": "What was Notre Dame's overall record in 1997, Bob Davie's first season as head coach (including their Independence Bowl loss to LSU)? A) 5–6, B) 7–6, C) 9–3, D) 10–2",
+      "answerText": "7–6 (B)",
+      "tidbits": "After starting 1–4, the Irish rallied to win six of their final seven regular-season games to reach the 1997 Independence Bowl."
     },
     {
       "id": "yellow-005",
       "category": "yellow",
       "difficulty": "medium",
-      "questionText": "In 1999, Notre Dame posted what record \u2014 the program's first losing season under Bob Davie and one of the rare losing seasons in modern Notre Dame football?",
-      "answerText": "5-7",
-      "tidbits": "Notre Dame's 1999 losing season put Davie's job security in question and led to significant roster and scheme adjustments for the 2000 bounce-back campaign."
+      "questionText": "What was Notre Dame's record in 1999—the program's first losing season under Bob Davie? A) 3–9, B) 5–7, C) 6–6, D) 4–8",
+      "answerText": "5–7 (B)",
+      "tidbits": "Despite opening with a thrilling win over Kansas, the 1999 Irish dropped four straight games to close the year."
     },
     {
       "id": "yellow-006",
@@ -227,17 +230,17 @@
       "id": "yellow-007",
       "category": "yellow",
       "difficulty": "medium",
-      "questionText": "What was Notre Dame's overall season record in 1998 under Bob Davie?",
-      "answerText": "7-5",
-      "tidbits": "Notre Dame did not play in a bowl game after the 1998 season despite their winning record, as they declined a bowl invitation \u2014 a controversial decision at the time."
+      "questionText": "What was Notre Dame's overall record in the 1998 season, culminating in a Gator Bowl appearance? A) 6–6, B) 7–5, C) 9–3, D) 11–1",
+      "answerText": "9–3 (C)",
+      "tidbits": "The 1998 Irish opened with a huge upset of #5 Michigan and finished #22 in the AP Poll after falling to Georgia Tech in the Gator Bowl."
     },
     {
       "id": "yellow-008",
       "category": "yellow",
       "difficulty": "hard",
-      "questionText": "In the 1997 Gator Bowl, Notre Dame lost to Georgia Tech. What was the final score of that game?",
-      "answerText": "Georgia Tech 35, Notre Dame 28",
-      "tidbits": "The Gator Bowl loss capped a season in which Notre Dame struggled with consistency under first-year coach Bob Davie."
+      "questionText": "In the January 1, 1999 Gator Bowl (following the 1998 season), Georgia Tech edged Notre Dame by what final score? A) 21–17, B) 28–24, C) 35–28, D) 42–31",
+      "answerText": "Georgia Tech 35, Notre Dame 28 (C)",
+      "tidbits": "Quarterback Joe Hamilton threw three touchdown passes to lead George O'Leary's Yellow Jackets past the Irish in Jacksonville."
     },
     {
       "id": "yellow-009",
@@ -251,9 +254,9 @@
       "id": "yellow-010",
       "category": "yellow",
       "difficulty": "hard",
-      "questionText": "Lou Holtz won a national championship at Notre Dame. In what season did the Irish win their last consensus national title before the 1996-2000 era?",
-      "answerText": "1988 season",
-      "tidbits": "The 1988 Fighting Irish finished 12-0 and defeated West Virginia 34-21 in the Fiesta Bowl to claim the national championship \u2014 Lou Holtz's only title at Notre Dame."
+      "questionText": "In which season did Lou Holtz lead Notre Dame to its last consensus national championship before the 1996–2000 era? A) 1986, B) 1988, C) 1990, D) 1993",
+      "answerText": "1988 (B)",
+      "tidbits": "The 1988 Irish went a perfect 12–0, beating West Virginia 34–21 in the Fiesta Bowl."
     },
     {
       "id": "purple-001",
@@ -269,13 +272,13 @@
       "difficulty": "easy",
       "questionText": "What color are Notre Dame's distinctive football helmets, which are painted with real metallic paint rather than using decals?",
       "answerText": "Gold",
-      "tidbits": "Notre Dame's helmets are painted with a gold paint made from actual gold flakes \u2014 a tradition maintained by the equipment staff to this day."
+      "tidbits": "Notre Dame's helmets are painted with a gold paint made from actual gold flakes — a tradition maintained by the equipment staff to this day."
     },
     {
       "id": "purple-003",
       "category": "purple",
       "difficulty": "easy",
-      "questionText": "What is the name of Notre Dame's mascot \u2014 a small, mustachioed character in a green hat seen at the sideline and in the logo?",
+      "questionText": "What is the name of Notre Dame's mascot — a small, mustachioed character in a green hat seen at the sideline and in the logo?",
       "answerText": "The Leprechaun",
       "tidbits": "Notre Dame adopted the leprechaun as its mascot in the 1960s, embracing the Irish heritage connection. The human student Leprechaun has performed since 1965."
     },
@@ -285,7 +288,7 @@
       "difficulty": "medium",
       "questionText": "What large mosaic on the side of the Hesburgh Library overlooking Notre Dame Stadium depicts Christ with arms raised and is nicknamed by football fans?",
       "answerText": "Touchdown Jesus",
-      "tidbits": "'Touchdown Jesus' is officially called 'The Word of Life' mural \u2014 it depicts Christ with arms raised and is visible above the north end zone of Notre Dame Stadium."
+      "tidbits": "'Touchdown Jesus' is officially called 'The Word of Life' mural — it depicts Christ with arms raised and is visible above the north end zone of Notre Dame Stadium."
     },
     {
       "id": "purple-005",
@@ -299,14 +302,14 @@
       "id": "purple-006",
       "category": "purple",
       "difficulty": "medium",
-      "questionText": "What is the name of the statue outside Notre Dame Stadium depicting the legendary coach with his arm raised \u2014 a tribute to the man who built the program's early dynasty?",
+      "questionText": "What is the name of the statue outside Notre Dame Stadium depicting the legendary coach with his arm raised — a tribute to the man who built the program's early dynasty?",
       "answerText": "The Knute Rockne statue"
     },
     {
       "id": "purple-007",
       "category": "purple",
       "difficulty": "medium",
-      "questionText": "Notre Dame's nickname \u2014 the Fighting Irish \u2014 is believed to have what origin, tied to the university's student population in the late 1800s?",
+      "questionText": "Notre Dame's nickname — the Fighting Irish — is believed to have what origin, tied to the university's student population in the late 1800s?",
       "answerText": "Irish immigrant students who composed much of the early student body and athletic teams",
       "tidbits": "The 'Fighting Irish' nickname was initially used disparagingly by opponents but was embraced by Notre Dame, officially adopted in 1927."
     },
@@ -321,7 +324,7 @@
       "id": "purple-009",
       "category": "purple",
       "difficulty": "hard",
-      "questionText": "What dome atop the main administration building at Notre Dame is covered in gold leaf and is a symbol of the university \u2014 often referenced when describing the school?",
+      "questionText": "What dome atop the main administration building at Notre Dame is covered in gold leaf and is a symbol of the university — often referenced when describing the school?",
       "answerText": "The Golden Dome (topped with a statue of Mary)",
       "tidbits": "The Golden Dome of the Main Building is covered with 23-karat gold leaf and is one of the most iconic architectural symbols in American higher education."
     },
@@ -329,17 +332,17 @@
       "id": "purple-010",
       "category": "purple",
       "difficulty": "hard",
-      "questionText": "In Notre Dame football lore, what name is given to the tradition where the starting lineup is introduced to the crowd by name and number before home games?",
-      "answerText": "Introductions at Notre Dame Stadium (the public address announcements)",
-      "tidbits": "Notre Dame home games are famous for their electric atmosphere, with over 80,000 fans turning the stadium into one of the loudest venues in college football."
+      "questionText": "What famous yellow sign hangs inside the Notre Dame locker room stairwell, slapped by players as they run onto the field?",
+      "answerText": "Play Like a Champion Today",
+      "tidbits": "Lou Holtz introduced the sign in 1986 after seeing a similar slogan at Oklahoma, and it instantly became an iconic Notre Dame tradition."
     },
     {
       "id": "green-001",
       "category": "green",
       "difficulty": "easy",
-      "questionText": "How many wins did Notre Dame achieve in the 2000 regular season before their Fiesta Bowl appearance?",
-      "answerText": "9 wins (9-3 record)",
-      "tidbits": "The 2000 Fighting Irish ranked as high as 9th in the AP Poll during the season before the lopsided Fiesta Bowl loss."
+      "questionText": "How many regular-season wins did Notre Dame earn in 2000 to punch its ticket to the BCS Fiesta Bowl? A) 7, B) 8, C) 9, D) 11",
+      "answerText": "9 wins (C) — finished 9–3 overall",
+      "tidbits": "The 2000 Irish went 9–2 in the regular season before falling to Oregon State in the Fiesta Bowl."
     },
     {
       "id": "green-002",
@@ -353,64 +356,65 @@
       "id": "green-003",
       "category": "green",
       "difficulty": "easy",
-      "questionText": "Under Lou Holtz's 11 seasons from 1986 to 1996, approximately how many total wins did Notre Dame accumulate?",
-      "answerText": "100 wins (100-30-2 record)",
-      "tidbits": "Holtz is one of only two coaches in history to win 100 or more games at Notre Dame, and his winning percentage of .765 is the best in the modern era."
+      "questionText": "How many total wins did Notre Dame record across Lou Holtz's 11 seasons from 1986 to 1996? A) 75, B) 88, C) 100, D) 115",
+      "answerText": "100 wins (C) — 100–30–2 record",
+      "tidbits": "Holtz is one of only three Notre Dame coaches—alongside Knute Rockne and Brian Kelly—to reach 100 wins in South Bend."
     },
     {
       "id": "green-004",
       "category": "green",
       "difficulty": "medium",
-      "questionText": "What was Bob Davie's overall win-loss record across his five seasons as Notre Dame head coach from 1997 to 2001?",
-      "answerText": "35-25",
-      "tidbits": "Bob Davie's .583 winning percentage was considered below Notre Dame's high standards, leading to his dismissal after the 2001 season."
+      "questionText": "What was Bob Davie's overall win-loss record across his five seasons as Notre Dame head coach (1997–2001)? A) 28–32, B) 35–25, C) 42–18, D) 48–12",
+      "answerText": "35–25 (B)",
+      "tidbits": "Davie posted winning records in three of his five years, reaching three bowl games before being replaced after 2001."
     },
     {
       "id": "green-005",
       "category": "green",
       "difficulty": "medium",
-      "questionText": "In the 1999 season \u2014 Notre Dame's worst of the era \u2014 how many total losses did the Fighting Irish suffer?",
-      "answerText": "7 losses (5-7 record)",
-      "tidbits": "The 1999 season was the first losing season under Bob Davie and one of just a handful of losing seasons in Notre Dame's storied history."
+      "questionText": "How many games did Notre Dame lose in the 1999 season, their worst finish of the 1996–2000 span? A) 5, B) 6, C) 7, D) 9",
+      "answerText": "7 losses (C) — 5–7 record",
+      "tidbits": "It was Notre Dame's first 7-loss season since Gerry Faust's 5–6 campaign in 1985."
     },
     {
       "id": "green-006",
       "category": "green",
       "difficulty": "medium",
-      "questionText": "What was the final score of the 2001 Fiesta Bowl (2000 season) between Notre Dame and Oregon State?",
-      "answerText": "Oregon State 41, Notre Dame 9"
+      "questionText": "Which Notre Dame quarterback—who started in 2000 as a freshman—later led the Irish to the 2001 Fiesta Bowl?",
+      "answerText": "Matt LoVecchio",
+      "tidbits": "LoVecchio took over early in the 2000 season and went 7–1 as a starter in the regular season."
     },
     {
       "id": "green-007",
       "category": "green",
       "difficulty": "medium",
-      "questionText": "Approximately how many points did Notre Dame average per game in the 1997 season under Bob Davie?",
-      "answerText": "Approximately 24 points per game",
-      "tidbits": "Notre Dame's 1997 offense struggled for consistency in Davie's first year, averaging modest scoring totals while relying heavily on the defense."
+      "questionText": "How many rushing yards did Autry Denson finish with from 1995–1998 to become Notre Dame's all-time career rushing leader? A) 2,950, B) 3,520, C) 4,318, D) 5,110",
+      "answerText": "4,318 yards (C)",
+      "tidbits": "Denson surpassed Allen Pinkett's record and held Notre Dame's all-time rushing crown for over two decades."
     },
     {
       "id": "green-008",
       "category": "green",
       "difficulty": "hard",
-      "questionText": "In how many of the five seasons from 1996 to 2000 did Notre Dame finish with a winning record?",
-      "answerText": "Four seasons (1996: 8-3, 1997: 7-6, 1998: 7-5, 2000: 9-3; losing season was 1999 at 5-7)",
-      "tidbits": "Despite four winning seasons in the era, Notre Dame never cracked the Top 10 at season's end during the Davie era, reflecting concerns about strength of schedule."
+      "questionText": "In how many of the five seasons from 1996 through 2000 did Notre Dame finish with a winning record? A) 2, B) 3, C) 4, D) 5",
+      "answerText": "4 seasons (C) — 1996, 1997, 1998, and 2000",
+      "tidbits": "Only the 5–7 campaign in 1999 kept the Irish from posting five straight winning seasons."
     },
     {
       "id": "green-009",
       "category": "green",
       "difficulty": "hard",
-      "questionText": "How many bowl game appearances did Notre Dame make across the five seasons from 1996 to 2000?",
-      "answerText": "Two bowl games (1997 Gator Bowl and 2001 Fiesta Bowl for the 2000 season)",
-      "tidbits": "Notre Dame was bowl-eligible but declined bowl invitations after the 1996 and 1998 seasons \u2014 a controversial practice that frustrated fans and boosters."
+      "questionText": "How many bowl games did Notre Dame play in across the five seasons from 1996 through 2000? A) 1, B) 2, C) 3, D) 5",
+      "answerText": "3 bowl games (C) — 1997 Independence, 1999 Gator, and 2001 Fiesta",
+      "tidbits": "The Irish went 0–3 in those bowls, losing to LSU (1997), Georgia Tech (1998 season), and Oregon State (2000 season)."
     },
     {
       "id": "green-010",
       "category": "green",
       "difficulty": "hard",
-      "questionText": "Ron Powlus finished his Notre Dame career with approximately how many career passing yards?",
-      "answerText": "Approximately 7,602 career passing yards",
-      "tidbits": "Despite the Heisman hype coming out of high school, Ron Powlus finished his Notre Dame career as the program's all-time passing leader at the time of his graduation."
+      "questionText": "Quarterback Ron Powlus graduated after the 1997 season as Notre Dame's all-time leader in passing yards—roughly how many career yards did he throw for? A) 5,200, B) 6,400, C) 7,602, D) 9,150",
+      "answerText": "7,602 yards (C)",
+      "tidbits": "Powlus started 44 games for Notre Dame and threw 52 career touchdown passes before Brady Quinn later broke his records."
     },
     {
       "id": "orange-001",
@@ -432,25 +436,25 @@
       "id": "orange-003",
       "category": "orange",
       "difficulty": "easy",
-      "questionText": "What annual rivalry game is played between Notre Dame and Purdue, with Notre Dame typically having the upper hand in the series?",
-      "answerText": "The Notre Dame-Purdue rivalry game",
-      "tidbits": "Notre Dame has dominated the Purdue series historically, but the Boilermakers have pulled off notable upsets including a memorable 1998 victory."
+      "questionText": "What coveted trophy is awarded every year to the winner of the rivalry football game between Notre Dame and Purdue?",
+      "answerText": "The Shillelagh Trophy",
+      "tidbits": "An authentic Irish shillelagh club from Ireland, it has been contested between the two Indiana schools since 1957."
     },
     {
       "id": "orange-004",
       "category": "orange",
       "difficulty": "medium",
-      "questionText": "Notre Dame's rivalry with Michigan includes games played in the late 1990s. In what stadium do the Wolverines play their home games?",
-      "answerText": "Michigan Stadium (The Big House) in Ann Arbor, Michigan",
-      "tidbits": "Michigan Stadium, with capacity over 107,000, is the largest stadium in the Western Hemisphere and one of the most intimidating road venues in college football."
+      "questionText": "What is the name of the trophy awarded to the winner of the Notre Dame–USC football rivalry, featuring an emerald-studded Irish club?",
+      "answerText": "The Jeweled Shillelagh",
+      "tidbits": "An emerald shamrock is added for each Notre Dame win, and a ruby Trojan head for each USC victory."
     },
     {
       "id": "orange-005",
       "category": "orange",
       "difficulty": "medium",
-      "questionText": "In Notre Dame's 1997 bowl game \u2014 the Gator Bowl \u2014 what was the final score and which team won?",
-      "answerText": "Georgia Tech 35, Notre Dame 28",
-      "tidbits": "The Gator Bowl loss under Bob Davie's first season highlighted the transition challenges facing Notre Dame as they moved away from the Lou Holtz era."
+      "questionText": "Which SEC powerhouse defeated Notre Dame 27–9 in the December 1997 Independence Bowl in Shreveport, Louisiana?",
+      "answerText": "LSU (Louisiana State University)",
+      "tidbits": "It was a rematch from earlier that November, when Notre Dame had upset #11 LSU 24–6 in Baton Rouge."
     },
     {
       "id": "orange-006",
@@ -471,9 +475,9 @@
       "id": "orange-008",
       "category": "orange",
       "difficulty": "hard",
-      "questionText": "How did Notre Dame perform against USC in the 1996-2000 era \u2014 did they have a winning, losing, or even record in the rivalry during those five seasons?",
-      "answerText": "Notre Dame had a mixed record \u2014 approximately 3 wins and 2 losses against USC over those five seasons",
-      "tidbits": "The USC-Notre Dame series fluctuated during the Davie years, with neither team establishing sustained dominance over the other in that period."
+      "questionText": "In the five meetings between Notre Dame and USC from 1996 through 2000, what was Notre Dame's record against the Trojans? A) 4–1, B) 3–2, C) 2–3, D) 1–4",
+      "answerText": "2–3 (C) — ND won in 1999 and 2000; USC won in 1996, 1997, and 1998",
+      "tidbits": "USC snapped a 13-year winless streak against Notre Dame in 1996 with a 27–20 overtime victory in Los Angeles."
     },
     {
       "id": "orange-009",
@@ -487,9 +491,9 @@
       "id": "orange-010",
       "category": "orange",
       "difficulty": "hard",
-      "questionText": "Which state rivalry game did Notre Dame play against Michigan State during the 1996-2000 era, and what is Michigan State's nickname?",
-      "answerText": "Notre Dame vs. Michigan State Spartans",
-      "tidbits": "The Notre Dame-Michigan State rivalry, sometimes called the 'Megaphone Trophy Game,' features one of college football's most storied series between Indiana and Michigan programs."
+      "questionText": "What historic trophy is awarded annually to the winner of the Notre Dame–Michigan State football rivalry?",
+      "answerText": "The Megaphone Trophy",
+      "tidbits": "Half blue-and-gold and half green-and-white, the Megaphone Trophy has been awarded since 1949."
     }
   ],
   "checksum": "60d2e389c64ca6f053c38fb44fa43035492f68878addd3ce140664dbe0eb5b83",

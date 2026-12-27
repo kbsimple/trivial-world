@@ -3,7 +3,7 @@
     "id": "597a6b21-26c6-4622-a53f-3a566b708d7f",
     "name": "Who Said It — Life Wisdom",
     "description": "120 multiple-choice quotes from history's greatest minds — philosophers, scientists, artists, athletes, and leaders. Read the quote; name the source. 20 questions per category, all difficulties.",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "author": "Trivial World Team",
     "createdAt": "2026-07-18T00:00:00.000Z",
     "updatedAt": "2026-07-18T00:00:00.000Z",
@@ -16,10 +16,10 @@
       "orange": 20
     },
     "totalQuestions": 120,
-    "checksum": "7422de7727be8e4224531d398c051c78f2ee893ac53779b294c89eb7e575dbd6",
+    "checksum": "3e1de3166c445068c684596cdb02d3ef02ce9d1ffb0b3a740097b258b8cf9f63",
     "schemaVersion": "1.0.0",
     "contentEncoding": "identity",
-    "size": 76640
+    "size": 76719
   },
   "questions": [
     {
@@ -56,16 +56,16 @@
       "id": "blue-003",
       "category": "blue",
       "difficulty": "easy",
-      "questionText": "\"Look deep into nature, and then you will understand everything better.\" — Who said this?",
-      "answerText": "Albert Einstein",
+      "questionText": "\"Those who contemplate the beauty of the earth find reserves of strength that will endure as long as life lasts.\" — Who said this?",
+      "answerText": "Rachel Carson",
       "choices": [
-        "Charles Darwin",
-        "Carl Sagan",
-        "Albert Einstein",
-        "Richard Feynman"
+        "John Muir",
+        "Jane Goodall",
+        "Rachel Carson",
+        "David Attenborough"
       ],
       "correctChoiceIndex": 2,
-      "tidbits": "Einstein said this in 1951. Despite being a theoretical physicist, he often wrote about nature as the deepest teacher of truth."
+      "tidbits": "Marine biologist Rachel Carson wrote this in 'The Sense of Wonder.' Her 1962 book 'Silent Spring' helped launch the modern environmental movement."
     },
     {
       "id": "blue-004",
@@ -1751,7 +1751,7 @@
       "id": "orange-016",
       "category": "orange",
       "difficulty": "medium",
-      "questionText": "\"I'm not the next Usain Bolt or Michael Phelps. I'm the first Simone Biles.\" — Who said this?",
+      "questionText": "\"I'd rather regret the risks that didn't work out than the chances I didn't take at all.\" — Who said this?",
       "answerText": "Simone Biles",
       "choices": [
         "Simone Biles",
@@ -1760,7 +1760,7 @@
         "Aly Raisman"
       ],
       "correctChoiceIndex": 0,
-      "tidbits": "Biles has 37 World and Olympic medals — the most decorated gymnast of all time. Her declaration is a lesson in not measuring yourself against others but creating your own standard of excellence."
+      "tidbits": "With 11 Olympic medals and 30 World Championship medals, Simone Biles is the most decorated gymnast in history—famous for pushing the boundaries of difficulty and advocating for athlete mental health."
     },
     {
       "id": "orange-017",

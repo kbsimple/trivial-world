@@ -4,7 +4,7 @@
       "id": "7f3a9c2e-1b4d-4f8a-9e6c-3d2a1b5f8e7d",
       "name": "Trivial World Starter Pack",
       "author": "Trivial World Team",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "totalQuestions": 78,
       "categoryCounts": {
         "blue": 13,
@@ -15,14 +15,14 @@
         "orange": 13
       },
       "downloadUrl": "https://trivial-world.netlify.app/packs/trivial-world-starter-7f3a9c2e.json",
-      "checksum": "e31bcf080f5637a5dfd30ebed1dbf1682eedc8d196ad3c07ea1c17038fc057b4",
-      "size": 17112
+      "checksum": "e3d1f32c0a746119386a14ea93859a6d0800c9c9bd76cc1f05f0029c4ccc4053",
+      "size": 23768
     },
     {
       "id": "2722b331-e6bd-4042-a34d-b4d7ab8b6e51",
       "name": "Diary of a Wimpy Kid",
       "author": "Trivial World Team",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "totalQuestions": 120,
       "categoryCounts": {
         "blue": 20,
@@ -33,14 +33,14 @@
         "orange": 20
       },
       "downloadUrl": "https://trivial-world.netlify.app/packs/diary-of-a-wimpy-kid-2722b331.json",
-      "checksum": "c954a6fc98cfd986b4aafcad3f263c7297a9d7e30e90a5f3278b935349ad68e2",
-      "size": 36138
+      "checksum": "e8547fb05a6912708aaf3a7e7023388d97178b66d386f9295f52b63bc09b03bd",
+      "size": 38682
     },
     {
       "id": "6ac4973a-4ef2-4a13-a261-5cd1de052df1",
       "name": "Young Sheldon",
       "author": "Trivial World Team",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "totalQuestions": 150,
       "categoryCounts": {
         "blue": 25,
@@ -51,14 +51,14 @@
         "orange": 25
       },
       "downloadUrl": "https://trivial-world.netlify.app/packs/young-sheldon-6ac4973a.json",
-      "checksum": "6ca863d72ff8b9c255625be0120103790733b64351208e8527afca2a73337cb0",
-      "size": 42170
+      "checksum": "231d700c8f7c81913fe31cdcdf1abf39e54aa8170f97f6df215c4de3a275cde9",
+      "size": 45135
     },
     {
       "id": "dadd53ef-d68e-4018-a394-6d81119ce810",
       "name": "American History (1700's)",
       "author": "Trivial World Team",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "totalQuestions": 60,
       "categoryCounts": {
         "blue": 10,
@@ -69,8 +69,8 @@
         "orange": 10
       },
       "downloadUrl": "https://trivial-world.netlify.app/packs/american-history-1700s-dadd53ef.json",
-      "checksum": "3c2b3a7b2a541030efaad788f0eddf779835dd98ac94bd13b81dab843a689210",
-      "size": 16505
+      "checksum": "394f8e974e324daa34868b7b431ca7febee31e5bb7b52b9a054e6f87105c1858",
+      "size": 21460
     },
     {
       "id": "26180b72-0e16-4850-8d8d-c021d1ed990c",
@@ -94,7 +94,7 @@
       "id": "4b4b6cea-8c58-4eab-b261-46bfb54e8fde",
       "name": "YouTube Streams",
       "author": "Trivial World Team",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "totalQuestions": 60,
       "categoryCounts": {
         "blue": 10,
@@ -105,14 +105,14 @@
         "orange": 10
       },
       "downloadUrl": "https://trivial-world.netlify.app/packs/youtube-streams-b7b0b001.json",
-      "checksum": "bc911b9e39cd804a74a3927fce814ef77e3e5b10049fae1f21c81d1e34eabca6",
-      "size": 33779
+      "checksum": "95d5ae7beca8ebe1a19099574c0d48110a09f0b24327ea3536987538e4c23cf6",
+      "size": 34847
     },
     {
       "id": "a2025e00-2025-4000-8000-202500000001",
       "name": "The Year of 2025",
       "author": "Trivial World Team",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "totalQuestions": 90,
       "categoryCounts": {
         "blue": 15,
@@ -123,8 +123,8 @@
         "orange": 15
       },
       "downloadUrl": "https://trivial-world.netlify.app/packs/year-of-2025-a2025e00.json",
-      "checksum": "f19922e79594796d480b2d6013d61789048b090f92533b532789c36fb99b3ece",
-      "size": 50314
+      "checksum": "4dd4f4dc8ac0a2ecfaa4f64fcd4f47d5f41f748ff1e1453ef8d3503b237dda88",
+      "size": 53128
     },
     {
       "id": "a67c891c-63b9-4e20-b04b-c651ea0c60c7",
@@ -206,7 +206,7 @@
       "name": "Fundamentals of Exercise, Nutrition, and Health",
       "description": "From macronutrients and muscle anatomy to athletic performance and wellness culture — a deep dive into health science.",
       "author": "Trivial World Team",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "totalQuestions": 60,
       "categoryCounts": {
         "blue": 10,
@@ -217,15 +217,15 @@
         "orange": 10
       },
       "downloadUrl": "https://trivial-world.netlify.app/packs/fundamentals-of-exercise-nutrition-and-health-d4e5f6a7.json",
-      "checksum": "c0d19cd1027040c18cce84c5aaca3af1c31d46085617c598e3ea579fbce69942",
-      "size": 16023
+      "checksum": "7631afce023c447cc184dfbc0e96f914abfbda8e9ebc82095373f7573fa133cc",
+      "size": 19941
     },
     {
       "id": "6b2383e7-6907-40e7-828d-56eff8ce5483",
       "name": "Applied Computer Science",
       "description": "Questions covering data structures, algorithms, machine learning, applied AI, software architecture, and the people and companies driving modern computing.",
       "author": "Trivial World Team",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "totalQuestions": 60,
       "categoryCounts": {
         "blue": 10,
@@ -236,15 +236,15 @@
         "orange": 10
       },
       "downloadUrl": "https://trivial-world.netlify.app/packs/applied-computer-science-6b2383e7.json",
-      "checksum": "2dfe6dd673c64812a2cdc8d0046e006573b1627a34229cce9de88ad5aeb1deaf",
-      "size": 28699
+      "checksum": "759b203fc14c194669185b8e22abe910a16781cef7b5b753f0f549ffb42df50e",
+      "size": 28583
     },
     {
       "id": "0c3ee36e-f0b0-4dd9-918a-b47d39529834",
       "name": "UND Football (96 - 00)",
       "description": "Questions about the Notre Dame Fighting Irish football program from 1996 to 2000 — coaches, players, rivalries, season records, traditions, and bowl games.",
       "author": "Trivial World Team",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "totalQuestions": 60,
       "categoryCounts": {
         "blue": 10,
@@ -255,15 +255,15 @@
         "orange": 10
       },
       "downloadUrl": "https://trivial-world.netlify.app/packs/und-football-96-00-0c3ee36e.json",
-      "checksum": "60d2e389c64ca6f053c38fb44fa43035492f68878addd3ce140664dbe0eb5b83",
-      "size": 26845
+      "checksum": "03fae50f9b99a3e3e13e24f524b69e802639860bafc963f52bb503a731c46699",
+      "size": 26833
     },
     {
       "id": "96d14293-009a-4bbd-8036-fcf2351e874c",
       "name": "Thinking HowTO",
       "description": "Questions about mental models, critical thinking frameworks, logical fallacies, and the reasoning tools used by great thinkers to make better decisions.",
       "author": "Trivial World Team",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "totalQuestions": 60,
       "categoryCounts": {
         "blue": 10,
@@ -274,15 +274,15 @@
         "orange": 10
       },
       "downloadUrl": "https://trivial-world.netlify.app/packs/thinking-howto-96d14293.json",
-      "checksum": "44888ff70568e48f6bb445971331387b3603732e267003d03a8471b2dc48056f",
-      "size": 31474
+      "checksum": "140e92a46a6a0d0e9e474a9d245e66c1cdc4e0282efa911160a2f125949f3a75",
+      "size": 30863
     },
     {
       "id": "0da2ef60-a275-46f0-a736-cac6fb5ba835",
       "name": "Big Government",
       "description": "Questions about US taxation policy, government regulation, constitutional rights, and the ongoing tension between government authority and personal freedoms.",
       "author": "Trivial World Team",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "totalQuestions": 60,
       "categoryCounts": {
         "blue": 10,
@@ -293,8 +293,8 @@
         "orange": 10
       },
       "downloadUrl": "https://trivial-world.netlify.app/packs/big-government-0da2ef60.json",
-      "checksum": "e346ee55d936601217333a535c9feb511b607f36f7da67b8c29657a70b8a9279",
-      "size": 32524
+      "checksum": "edd8b2ce08b995b2e3fc51e4cf05790bdb75511866fc0d97b501d8cf11ecc06f",
+      "size": 31398
     },
     {
       "id": "7ccccf32-8a20-4bc4-bab2-9dbe4d9c399e",
@@ -320,7 +320,7 @@
       "name": "American History (1800s)",
       "description": "The century that defined the United States — westward expansion, the Civil War, Reconstruction, industrialization, and the era of robber barons and reform.",
       "author": "Trivial World Team",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "totalQuestions": 60,
       "categoryCounts": {
         "blue": 10,
@@ -331,15 +331,15 @@
         "orange": 10
       },
       "downloadUrl": "https://trivial-world.netlify.app/packs/american-history-1800s-75e63a07.json",
-      "checksum": "e740dd60dd7befcba1ce6a60130ed95f34e0fb213d84da717af5c389bb645ff6",
-      "size": 28048
+      "checksum": "8e554f4eb761a8f25edfb7aaa58202bb304f9d5c8ec9aa6732b21b1645710ec0",
+      "size": 28358
     },
     {
       "id": "8a547a65-eeb0-46e2-be73-c35e07983a82",
       "name": "NBA Basketball (2020s)",
       "description": "The modern NBA from 2020 to today — championships, MVP awards, record-breakers, draft classes, and the biggest stars of the decade.",
       "author": "Trivial World Team",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "totalQuestions": 60,
       "categoryCounts": {
         "blue": 10,
@@ -350,15 +350,15 @@
         "orange": 10
       },
       "downloadUrl": "https://trivial-world.netlify.app/packs/nba-basketball-2020s-8a547a65.json",
-      "checksum": "0eb41458bb91162e8d59c944f73a9df9644c4cde835df07f3e215e59d9a5ad5b",
-      "size": 26921
+      "checksum": "3ef98d0b416dbc4593d2adb15748d0628a993d8682bc83b9a373fdd41d58bbc5",
+      "size": 27157
     },
     {
       "id": "02e00d9b-ad50-49c6-bb14-5953efdcda9c",
       "name": "Food Cuisines",
       "description": "120 questions about world food cuisines — covering geography, culture, history, cooking techniques, ingredients, and iconic dishes from around the globe.",
       "author": "Trivial World Team",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "totalQuestions": 120,
       "categoryCounts": {
         "blue": 20,
@@ -369,15 +369,15 @@
         "orange": 20
       },
       "downloadUrl": "https://trivial-world.netlify.app/packs/food-cuisines-fc00d001.json",
-      "checksum": "e64c4f1023b71362bc1c30964587e4ffda57be1f350bc795eb9a8bc43ebc2e23",
-      "size": 56145
+      "checksum": "b5223760bbc8aa378ca5e5a40dcfe525f05e48ea077052cd9bdf35fb2891f914",
+      "size": 55487
     },
     {
       "id": "f9a33f02-30d6-4d0f-8d28-df63da6fa96c",
       "name": "Video Games (MKW, Minecraft, BSs)",
       "description": "120 questions about Mario Kart World (Nintendo Switch 2), Minecraft, and Brawl Stars — covering characters, maps, mechanics, lore, history, and competitive play.",
       "author": "Trivial World Team",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "totalQuestions": 120,
       "categoryCounts": {
         "blue": 20,
@@ -388,15 +388,15 @@
         "orange": 20
       },
       "downloadUrl": "https://trivial-world.netlify.app/packs/video-games-mkw-mc-bs-v1d30001.json",
-      "checksum": "e1e7ab8e16dc8fa4dba186f8bd5f86d53289b05f70c17511bfdbc1bac9dc7b1e",
-      "size": 43625
+      "checksum": "2f1c9a318a0c2e55cda4465d5861bd582ed3f2cb470c8b017e9b3cdbeaf99705",
+      "size": 46072
     },
     {
       "id": "3a2c7b19-e559-41ff-94e0-ee85aa8df5da",
       "name": "Mind Teasers",
       "description": "120 short riddles and lateral thinking puzzles that test logic, wordplay, pattern recognition, and creative reasoning — from classic brain teasers to surprising gotchas.",
       "author": "Trivial World Team",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "totalQuestions": 120,
       "categoryCounts": {
         "blue": 20,
@@ -407,15 +407,15 @@
         "orange": 20
       },
       "downloadUrl": "https://trivial-world.netlify.app/packs/mind-teasers-m1ndt34s.json",
-      "checksum": "c1b0bf9e0a2eb2fb30cff3c82574d6a9aebd4f390c0eb3b89a1a4156fe73b298",
-      "size": 50388
+      "checksum": "3a4d19bb5d68ef92c40f0dfd2882bee94fd6e971de1548d5994ccf3bfbbd3831",
+      "size": 50144
     },
     {
       "id": "25837339-83dc-41b7-9749-bd32cc1d8683",
       "name": "Groaner Jokes",
       "description": "120 puns and dad jokes — 20 per category — where the conductor reads the setup and players must deliver the punchline without laughing.",
       "author": "Trivial World Team",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "totalQuestions": 120,
       "categoryCounts": {
         "blue": 20,
@@ -426,15 +426,15 @@
         "orange": 20
       },
       "downloadUrl": "https://trivial-world.netlify.app/packs/groaner-jokes-25837339.json",
-      "checksum": "bec2cfa5e45ed0994b39cc9fc647c0eef1efaed3406f548f48893f6fbcfbae75",
-      "size": 47654
+      "checksum": "d1d1b4a45e2618a24149ce1c5057f5c3dc56672fb35c9189c5c2870772cf981f",
+      "size": 47498
     },
     {
       "id": "597a6b21-26c6-4622-a53f-3a566b708d7f",
       "name": "Who Said It — Life Wisdom",
       "description": "120 multiple-choice quotes from history's greatest minds — philosophers, scientists, artists, athletes, and leaders. Read the quote; name the source.",
       "author": "Trivial World Team",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "totalQuestions": 120,
       "categoryCounts": {
         "blue": 20,
@@ -445,8 +445,8 @@
         "orange": 20
       },
       "downloadUrl": "https://trivial-world.netlify.app/packs/who-said-it-life-wisdom-597a6b21.json",
-      "checksum": "7422de7727be8e4224531d398c051c78f2ee893ac53779b294c89eb7e575dbd6",
-      "size": 76640
+      "checksum": "3e1de3166c445068c684596cdb02d3ef02ce9d1ffb0b3a740097b258b8cf9f63",
+      "size": 76719
     },
     {
       "id": "0a79c5cf-37c1-418d-be0b-4c75ba2ba16e",

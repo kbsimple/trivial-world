@@ -3,16 +3,23 @@
     "id": "02e00d9b-ad50-49c6-bb14-5953efdcda9c",
     "name": "Food Cuisines",
     "description": "120 questions about world food cuisines — covering geography, culture, history, cooking techniques, ingredients, and iconic dishes from around the globe.",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "author": "Trivial World Team",
     "createdAt": "2026-06-19T00:00:00.000Z",
     "updatedAt": "2026-06-19T00:00:00.000Z",
-    "categoryCounts": { "blue": 20, "pink": 20, "yellow": 20, "purple": 20, "green": 20, "orange": 20 },
+    "categoryCounts": {
+      "blue": 20,
+      "pink": 20,
+      "yellow": 20,
+      "purple": 20,
+      "green": 20,
+      "orange": 20
+    },
     "totalQuestions": 120,
-    "checksum": "e64c4f1023b71362bc1c30964587e4ffda57be1f350bc795eb9a8bc43ebc2e23",
+    "checksum": "b5223760bbc8aa378ca5e5a40dcfe525f05e48ea077052cd9bdf35fb2891f914",
     "schemaVersion": "1.0.0",
     "contentEncoding": "identity",
-    "size": 56145
+    "size": 55487
   },
   "questions": [
     {
@@ -65,9 +72,9 @@
       "id": "blue-007",
       "category": "blue",
       "difficulty": "easy",
-      "questionText": "In which country would you find the famous Tsukiji (and now Toyosu) fish market, one of the largest in the world?",
-      "answerText": "Japan",
-      "tidbits": "The Toyosu Market, which replaced Tsukiji in 2018, handles over 480 species of seafood and processes around 2,000 tonnes of fish per day."
+      "questionText": "In which European capital would you find La Boqueria, one of the world's most famous covered public food markets off La Rambla?",
+      "answerText": "Barcelona, Spain",
+      "tidbits": "Tracing its roots back to a 13th-century meat market, Mercat de la Boqueria is famous for jamón ibérico, fresh seafood, and fruit juices."
     },
     {
       "id": "blue-008",
@@ -118,8 +125,9 @@
       "id": "blue-014",
       "category": "blue",
       "difficulty": "medium",
-      "questionText": "Which South American country is the world's largest producer of coffee beans?",
-      "answerText": "Brazil"
+      "questionText": "Which South American country—famous for the fictional coffee grower Juan Valdez—is renowned for its high-altitude Andean Arabica beans?",
+      "answerText": "Colombia",
+      "tidbits": "Colombia's volcanic soil and microclimates allow farmers to harvest ripe coffee cherries twice a year."
     },
     {
       "id": "blue-015",
@@ -156,8 +164,9 @@
       "id": "blue-019",
       "category": "blue",
       "difficulty": "hard",
-      "questionText": "Which tiny archipelago nation in the Pacific — comprising just 21 square kilometres — lends its name to the Nauru phosphate-driven diet shift, used as a case study in food geography?",
-      "answerText": "Nauru"
+      "questionText": "Which tiny 21-square-kilometer Pacific island nation became a famous case study in food geography after phosphate mining led to heavy reliance on imported processed foods?",
+      "answerText": "Nauru",
+      "tidbits": "Nauru is the world's smallest island nation and third-smallest country overall after Vatican City and Monaco."
     },
     {
       "id": "blue-020",
@@ -194,8 +203,9 @@
       "id": "pink-004",
       "category": "pink",
       "difficulty": "easy",
-      "questionText": "In the Pixar film 'Ratatouille,' what kind of dish does Remy cook that wins over the famously harsh food critic Anton Ego?",
-      "answerText": "Ratatouille (Provençal vegetable dish)"
+      "questionText": "In Pixar's 2007 film about a Parisian rat chef, what traditional Provençal layered vegetable dish moves harsh food critic Anton Ego to tears?",
+      "answerText": "Ratatouille",
+      "tidbits": "Chef Thomas Keller designed the film's thinly sliced version—called 'confit byaldi'—instead of a rustic stew."
     },
     {
       "id": "pink-005",
@@ -209,8 +219,9 @@
       "id": "pink-006",
       "category": "pink",
       "difficulty": "easy",
-      "questionText": "Which YouTube channel, created by brothers who review food from around the world while traveling, is one of the most-watched food channels globally?",
-      "answerText": "Best Ever Food Review Show"
+      "questionText": "Which globe-trotting YouTube food channel, hosted by American filmmaker Sonny Side, explores extreme street food and traditional dishes in dozens of countries?",
+      "answerText": "Best Ever Food Review Show",
+      "tidbits": "Based in Vietnam for years, the channel has racked up billions of views showcasing everything from Mongolian barbecue to Filipino street classics."
     },
     {
       "id": "pink-007",
@@ -286,9 +297,9 @@
       "id": "pink-016",
       "category": "pink",
       "difficulty": "hard",
-      "questionText": "Joël Robuchon, sometimes called 'Chef of the Century,' held the world record for the most Michelin stars of any chef. What was the peak total?",
-      "answerText": "32 Michelin stars",
-      "tidbits": "Joël Robuchon retired at age 50 at the height of his career, then returned 15 years later to open L'Atelier restaurants worldwide, accumulating more stars than any chef in history."
+      "questionText": "French culinary icon Joël Robuchon held the all-time world record for the most Michelin stars held simultaneously across his restaurants—what was his peak total? A) 16, B) 24, C) 32, D) 45",
+      "answerText": "32 Michelin stars (C)",
+      "tidbits": "Named 'Chef of the Century' by Gault Millau in 1989, Robuchon was famously known for his silky, butter-rich mashed potatoes."
     },
     {
       "id": "pink-017",
@@ -433,17 +444,17 @@
       "id": "yellow-015",
       "category": "yellow",
       "difficulty": "medium",
-      "questionText": "Napoleon Bonaparte is said to have popularized which chicken dish, first cooked after his victory at the 1800 Battle of Marengo, using ingredients foraged from the battlefield?",
+      "questionText": "Which classic French sautéed poultry dish—made with tomatoes, garlic, mushrooms, and brandy—is said to have been improvised for Napoleon after his 1800 Italian campaign victory?",
       "answerText": "Chicken Marengo",
-      "tidbits": "According to legend, Napoleon's cook Dunand scavenged a local farm after the battle and created the dish from a chicken, tomatoes, crayfish, eggs, and brandy — Napoleon demanded it after every subsequent victory."
+      "tidbits": "According to legend, Napoleon's chef Dunand foraged local ingredients after the Battle of Marengo, even garnishing the dish with crayfish and a fried egg."
     },
     {
       "id": "yellow-016",
       "category": "yellow",
       "difficulty": "hard",
-      "questionText": "Which French chef published 'La Varenne Cuisinier' in 1651, a cookbook considered the first major break from medieval cooking and the foundation of modern French cuisine?",
+      "questionText": "Which 17th-century French chef wrote 'Le Cuisinier François' (1651), breaking away from heavily spiced medieval dishes and laying the foundation of modern French cuisine?",
       "answerText": "François Pierre de la Varenne",
-      "tidbits": "La Varenne introduced the use of roux (butter and flour) to thicken sauces, replacing the medieval practice of thickening with bread — a fundamental technique still central to French cooking."
+      "tidbits": "La Varenne popularized roux-thickened sauces, bouillon reductions, and letting natural flavors like herbs and mushrooms shine."
     },
     {
       "id": "yellow-017",
@@ -480,16 +491,17 @@
       "id": "purple-001",
       "category": "purple",
       "difficulty": "easy",
-      "questionText": "What is the term for the high-end culinary art of decorative sugar work — pulling, blowing, and casting sugar into sculptures and showpieces?",
-      "answerText": "Sugar art / pulled sugar sculpture",
-      "tidbits": "Pulled sugar is heated to around 160°C (320°F), then manipulated by hand like blown glass — the technique creates translucent, jewel-like petals and ribbons used to decorate competition-level desserts."
+      "questionText": "What pastry discipline involves heating, pulling, blowing, and casting molten sucrose into translucent ribbons, flowers, and showpiece sculptures?",
+      "answerText": "Sugar art (pulled and blown sugar)",
+      "tidbits": "Master pastry chefs work under heat lamps with silk-textured satin sugar at temperatures above 150°C."
     },
     {
       "id": "purple-002",
       "category": "purple",
       "difficulty": "easy",
-      "questionText": "What artistic technique — borrowed from Japanese lacquerware — involves coating food layers with edible gold or silver leaf?",
-      "answerText": "Gilding / edible gold leaf application"
+      "questionText": "What decorative culinary technique—popular in luxury Japanese wagashi and Indian mithai—coats desserts in ultra-thin sheets of 24-karat edible metal?",
+      "answerText": "Gilding (edible gold leaf)",
+      "tidbits": "Pure 24-karat gold is chemically inert, meaning it passes harmlessly through the human digestive system with zero flavor."
     },
     {
       "id": "purple-003",
@@ -503,9 +515,9 @@
       "id": "purple-004",
       "category": "purple",
       "difficulty": "easy",
-      "questionText": "What is the name of the plating technique where sauce is spread in an elegant arc across the plate using the back of a spoon or a specialized tool?",
-      "answerText": "Quenelle technique / sauce smear (or swoosh)",
-      "tidbits": "Modern fine dining plating was heavily influenced by nouvelle cuisine chefs in the 1970s who moved away from silver service domes toward painterly individual plates that doubled as visual compositions."
+      "questionText": "What French culinary term refers to an oval, three-sided football-shaped scoop of mousse, ice cream, or sorbet formed neatly using two spoons?",
+      "answerText": "Quenelle",
+      "tidbits": "Originally referring to poached fish or poultry dumplings from Lyon, 'quenelle' is now equally famous for its sleek fine-dining plating shape."
     },
     {
       "id": "purple-005",
@@ -526,8 +538,9 @@
       "id": "purple-007",
       "category": "purple",
       "difficulty": "easy",
-      "questionText": "What is the culinary term for the practice of painting chocolate molds or cocoa butter onto surfaces to create decorative colored chocolate shells?",
-      "answerText": "Cocoa butter airbrushing / painting chocolate"
+      "questionText": "What fat extracted from cacao beans do chocolatiers tint and airbrush inside polycarbonate molds to create glossy, colorful bonbon shells?",
+      "answerText": "Cocoa butter",
+      "tidbits": "Properly tempered cocoa butter crystallizes into Form V crystals, giving fine chocolates their mirror shine and crisp snap."
     },
     {
       "id": "purple-008",
@@ -573,9 +586,9 @@
       "id": "purple-013",
       "category": "purple",
       "difficulty": "medium",
-      "questionText": "Cake sculpting — carving cakes into hyper-realistic shapes such as sneakers, handbags, or even full human faces — is associated with which popular television competition?",
-      "answerText": "Cake Boss (or Cake Masters / various competition shows)",
-      "tidbits": "The hyper-realistic cake trend was propelled by shows like Cake Boss and Ace of Cakes, which spawned a global fondant sculpture movement with artists like Sylvester Staline and Debbie Brown."
+      "questionText": "Which hit Netflix baking competition, hosted by Mikey Day, challenges hyper-realistic cake artists to fool celebrity judges by disguising cakes as everyday objects?",
+      "answerText": "Is It Cake?",
+      "tidbits": "Inspired by the viral 2020 internet meme of cutting into seemingly ordinary sneakers and handbags to reveal sponge cake inside."
     },
     {
       "id": "purple-014",
@@ -597,9 +610,9 @@
       "id": "purple-016",
       "category": "purple",
       "difficulty": "hard",
-      "questionText": "The Japanese concept of 'Moritsuke' refers to the art of arranging food on a dish. How many principal styles of arrangement does traditional Moritsuke recognize?",
-      "answerText": "Five principal styles",
-      "tidbits": "The five Moritsuke styles — yamamori (mountain), hiramori (flat), tawaramori (barrel), sugimori (cedar) and yosemori (gathered) — each convey different aesthetic moods and are matched to specific ingredients and seasons."
+      "questionText": "Traditional Japanese food plating—known as 'Moritsuke'—recognizes how many classical geometric styles of arranging ingredients on a plate? A) 3, B) 5, C) 7, D) 9",
+      "answerText": "5 styles (B)",
+      "tidbits": "Among the classical Moritsuke styles is 'Sugimori,' where food is piled vertically like a cedar tree to create height and drama."
     },
     {
       "id": "purple-017",
@@ -680,8 +693,9 @@
       "id": "green-007",
       "category": "green",
       "difficulty": "easy",
-      "questionText": "What is the name of the food preservation process, developed by Louis Pasteur, that uses controlled heating to kill harmful bacteria in liquids like milk and juice?",
-      "answerText": "Pasteurization"
+      "questionText": "What controlled-heating food safety process, invented in the 1860s by a French microbiologist, destroys harmful pathogens in milk and juice without boiling them?",
+      "answerText": "Pasteurization",
+      "tidbits": "Louis Pasteur originally developed the method to keep French wine and beer from souring before it was applied to dairy."
     },
     {
       "id": "green-008",
@@ -711,9 +725,9 @@
       "id": "green-011",
       "category": "green",
       "difficulty": "medium",
-      "questionText": "What is the term for the culinary science technique where a liquid is transformed into small spheres with a liquid interior and gel membrane, pioneered at elBulli?",
+      "questionText": "Pioneered at Spain's elBulli, what molecular gastronomy technique uses sodium alginate and calcium to trap flavorful liquids inside delicate, caviar-like edible bubbles?",
       "answerText": "Spherification",
-      "tidbits": "Basic spherification uses sodium alginate and calcium chloride — the alginate-coated liquid forms a gel skin on contact with calcium; Ferran Adrià and his team spent years perfecting olive oil spheres, mango 'caviar,' and other variations."
+      "tidbits": "When you bite into a reverse-spherified olive or mango pearl, the thin gel membrane bursts cleanly on your tongue."
     },
     {
       "id": "green-012",
@@ -773,8 +787,9 @@
       "id": "green-019",
       "category": "green",
       "difficulty": "hard",
-      "questionText": "What is the specific scientific name for the microbial culture — a mixture of bacteria and yeasts — used to ferment milk into kefir?",
-      "answerText": "Kefir grains (containing Lactobacillus, Lactococcus, and Saccharomyces species in a polysaccharide matrix called kefiran)"
+      "questionText": "What cauliflower-like symbiotic clusters of bacteria and yeast are used to ferment milk into the tangy, fizzy Eastern European drink kefir?",
+      "answerText": "Kefir grains",
+      "tidbits": "Despite the name, kefir grains contain no cereal grain at all—they are living colonies held together by a polysaccharide matrix called kefiran."
     },
     {
       "id": "green-020",
@@ -804,17 +819,17 @@
       "id": "orange-003",
       "category": "orange",
       "difficulty": "easy",
-      "questionText": "Iron Chef — the Japanese culinary competition show that inspired multiple international versions — originated in which country?",
-      "answerText": "Japan",
-      "tidbits": "The original Iron Chef (Ryori no Tetsujin) aired on Fuji TV from 1993 to 1999; its dramatic staging — a flamboyant chairman, secret ingredients revealed from beneath a dome — made it a global cult phenomenon."
+      "questionText": "What iconic television kitchen arena served as the dramatic battleground on the original 1990s Japanese series 'Iron Chef'?",
+      "answerText": "Kitchen Stadium",
+      "tidbits": "Built inside Fuji TV's studios in Tokyo, Kitchen Stadium featured dramatic lighting, rising platforms, and a towering wall of secret ingredients."
     },
     {
       "id": "orange-004",
       "category": "orange",
       "difficulty": "easy",
-      "questionText": "What name is given to the culinary competition format where a 'challenger' chef battles a resident 'Iron Chef' to create dishes using a secret theme ingredient in exactly one hour?",
-      "answerText": "Iron Chef format (Battle format)",
-      "tidbits": "Each Iron Chef battle requires both chefs to create a full multi-course menu — typically 4–5 dishes — incorporating the secret ingredient into every course, scored on taste, presentation, and originality."
+      "questionText": "What iconic catchphrase did Chairman Takeshi Kaga shout—followed by biting into a yellow bell pepper—to launch every episode of the original 'Iron Chef'?",
+      "answerText": "Allez cuisine!",
+      "tidbits": "French for 'Go, kitchen!', the phrase became one of food television's most recognizable battle cries."
     },
     {
       "id": "orange-005",
@@ -850,17 +865,17 @@
       "id": "orange-009",
       "category": "orange",
       "difficulty": "medium",
-      "questionText": "The International Federation of Competitive Eating officially recognizes eating contests as a sport. What is the world record (as of 2024) for the number of chicken wings eaten in 30 minutes?",
-      "answerText": "Approximately 409 chicken wings (held by Molly Schuyler)",
-      "tidbits": "Molly Schuyler set the chicken wing record while weighing under 130 lbs — she is renowned for demolishing records held by much larger competitors, including eating three 72-oz steaks in under 20 minutes total."
+      "questionText": "Competitive eater Molly Schuyler set the famous Wing Bowl record in 2018 by eating how many chicken wings in 30 minutes? A) 280, B) 365, C) 501, D) 640",
+      "answerText": "501 chicken wings (C)",
+      "tidbits": "Schuyler shattered her own previous record at Philadelphia's final Wing Bowl 26 in February 2018."
     },
     {
       "id": "orange-010",
       "category": "orange",
       "difficulty": "medium",
-      "questionText": "Which annual food competition, held in New Mexico, determines the world's best red and green chili dishes and crowns a 'Chili Champion'?",
-      "answerText": "Terlingua International Chili Championship (or World Championship Chili Cook-off)",
-      "tidbits": "The Terlingua championship, held since 1967 in the West Texas desert, has strict rules: no beans allowed in competition chili, reflecting the fierce regional debate about authentic Texas-style chili con carne."
+      "questionText": "Held every November in a West Texas ghost town since 1967, what famous cook-off is considered the original world championship of Texas-style chili?",
+      "answerText": "Terlingua International Chili Championship",
+      "tidbits": "True Texas red chili rules at Terlingua strictly forbid beans—any bean found in a judging cup means instant disqualification."
     },
     {
       "id": "orange-011",
@@ -882,9 +897,9 @@
       "id": "orange-013",
       "category": "orange",
       "difficulty": "medium",
-      "questionText": "Which annual eating contest at the Wisconsin State Fair features deep-fried butter on a stick as one of its novelty competition foods?",
-      "answerText": "Wisconsin State Fair Cream Puff Eating Contest (or state fair novelty eating contests)",
-      "tidbits": "Deep-fried butter — sometimes called 'Fried Butter on a Stick' — was popularized at the Texas State Fair; the fairground food competition circuit has become its own subculture of culinary creativity and extremity."
+      "questionText": "Which famous Midwest state fair is synonymous with its signature cream puffs—selling over 350,000 of them every August—and quirky foods on a stick?",
+      "answerText": "Wisconsin State Fair",
+      "tidbits": "The Original Cream Puff has been baked fresh on-site at the Wisconsin State Fair in West Allis since 1924."
     },
     {
       "id": "orange-014",
@@ -904,9 +919,9 @@
       "id": "orange-016",
       "category": "orange",
       "difficulty": "hard",
-      "questionText": "The Eating World Records organization separately tracks 'speed eating' and 'capacity eating.' What is the official term for eating a fixed large quantity as fast as possible (versus eating the maximum quantity in a fixed time)?",
-      "answerText": "Speed eating (timed fixed-quantity record)",
-      "tidbits": "Speed eating records include specific food items — like 'fastest to eat a pound of butter' or 'fastest to eat 3 lbs of ramen' — and are governed by strict rules about chewing, water use, and defined completion criteria."
+      "questionText": "In competitive eating, what category measures how fast a competitor can finish a fixed huge portion—as opposed to eating the maximum amount within a time limit?",
+      "answerText": "Speed eating",
+      "tidbits": "Record organizations track both fixed-quantity sprints (like a 72-ounce steak) and fixed-time marathons (like 10 minutes of hot dogs)."
     },
     {
       "id": "orange-017",
@@ -933,9 +948,9 @@
       "id": "orange-020",
       "category": "orange",
       "difficulty": "hard",
-      "questionText": "In Japan's food competition culture, 'Oogui' refers to competitive big eating. Which Japanese TV program — airing since the 1990s — is credited with making competitive food challenges mainstream in Japanese pop culture?",
-      "answerText": "Densetsu no Kyojin (Gyōza Man) or 'Viking' challenge shows — specifically Kiki no Tabishoku (Food of Doom) / TV Tokyo challenge specials",
-      "tidbits": "Japanese TV 'oogui' culture predates American competitive eating by decades; programs featured challengers attempting to eat enormous restaurant portions for free meals and prize money, normalizing the spectacle of extreme eating on mainstream primetime."
+      "questionText": "Which long-running TV Tokyo variety competition show helped launch the careers of Japanese competitive eating legends like Takeru Kobayashi in the 1990s and 2000s?",
+      "answerText": "TV Champion",
+      "tidbits": "Kobayashi burst onto the scene in 2000 on 'TV Champion' before shocking America at Coney Island's Nathan's contest in 2001."
     }
   ]
 }

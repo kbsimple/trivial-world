@@ -3,7 +3,7 @@
     "id": "2722b331-e6bd-4042-a34d-b4d7ab8b6e51",
     "name": "Diary of a Wimpy Kid",
     "description": "Trivia based on Jeff Kinney's Diary of a Wimpy Kid book series.",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "author": "Trivial World Team",
     "createdAt": "2026-06-13T07:07:21.049Z",
     "updatedAt": "2026-06-14T12:00:00.000Z",
@@ -16,10 +16,10 @@
       "orange": 20
     },
     "totalQuestions": 120,
-    "checksum": "c954a6fc98cfd986b4aafcad3f263c7297a9d7e30e90a5f3278b935349ad68e2",
+    "checksum": "e8547fb05a6912708aaf3a7e7023388d97178b66d386f9295f52b63bc09b03bd",
     "schemaVersion": "1.0.0",
     "contentEncoding": "identity",
-    "size": 36138
+    "size": 38682
   },
   "questions": [
     {
@@ -106,8 +106,9 @@
       "id": "blue-012",
       "category": "blue",
       "difficulty": "easy",
-      "questionText": "What is the name of the subdivision or neighborhood where the Heffley family lives?",
-      "answerText": "Surrey Street neighborhood"
+      "questionText": "What is the name of the summer retreat in 'Old School' where Greg's class must spend a week without electronics?",
+      "answerText": "Hardscrabble Farms",
+      "tidbits": "Greg dreads the rustic farm trip, especially after his dad tells him the legend of Silas Scratch."
     },
     {
       "id": "blue-013",
@@ -141,8 +142,9 @@
       "id": "blue-017",
       "category": "blue",
       "difficulty": "hard",
-      "questionText": "What is the name of the rival school that Greg's friend group competes against in various academic and sports events?",
-      "answerText": "Jefferson Middle School"
+      "questionText": "In 'The Deep End,' what flooded recreation spot forces the Heffley family to leave their campsite early?",
+      "answerText": "Campers' Eden",
+      "tidbits": "After getting stuck in their uncle's RV during a torrential storm, the Heffleys end up in chaotic camp drama."
     },
     {
       "id": "blue-018",
@@ -200,8 +202,9 @@
       "id": "pink-005",
       "category": "pink",
       "difficulty": "medium",
-      "questionText": "Which book served as the basis for the 2022 Disney+ animated film 'Diary of a Wimpy Kid: Rodrick Rules'?",
-      "answerText": "Rodrick Rules (book 2)"
+      "questionText": "What is the name of the quirky, hyperactive neighborhood kid in 'Diary of a Wimpy Kid' who lives on Surrey Street and has a 'secret freckle'?",
+      "answerText": "Fregley",
+      "tidbits": "Fregley's bizarre habits—like drinking juice from his belly button—make Greg go out of his way to avoid sitting near him."
     },
     {
       "id": "pink-006",
@@ -214,8 +217,9 @@
       "id": "pink-007",
       "category": "pink",
       "difficulty": "hard",
-      "questionText": "What is the name of the fictional in-universe horror movie that Greg and Rowley watch on their date in 'Diary of a Wimpy Kid'?",
-      "answerText": "The Foot (or a monster movie — Greg describes a scary movie; the specific fictional title is not named)"
+      "questionText": "In 'The Ugly Truth,' what is the name of the teen heartthrob actor whose poster hangs in Holly Hills's locker and whom girls obsess over?",
+      "answerText": "Joshie",
+      "tidbits": "Rowley is actually a huge fan of the European pop star Joshie, whose motto is 'Respect your parents and follow your dreams!'"
     },
     {
       "id": "pink-008",
@@ -228,8 +232,9 @@
       "id": "pink-009",
       "category": "pink",
       "difficulty": "hard",
-      "questionText": "Jeff Kinney won which prestigious award for his contributions to children's literature, given by Nickelodeon's Kids' Choice Awards multiple times?",
-      "answerText": "Kids' Choice Award for Favorite Book"
+      "questionText": "Which annual Nickelodeon fan-voted award has the 'Diary of a Wimpy Kid' series won more than any other children's book franchise?",
+      "answerText": "Kids' Choice Award for Favorite Book",
+      "tidbits": "The series dominated the Favorite Book category throughout the 2010s, winning over half a dozen orange blimps."
     },
     {
       "id": "pink-010",
@@ -284,8 +289,9 @@
       "id": "pink-017",
       "category": "pink",
       "difficulty": "hard",
-      "questionText": "In what year was the first Diary of a Wimpy Kid book published?",
-      "answerText": "2007"
+      "questionText": "In what year was the first 'Diary of a Wimpy Kid' print book published? A) 2004, B) 2007, C) 2009, D) 2011",
+      "answerText": "2007 (B)",
+      "tidbits": "Before hitting bookstores in April 2007, Jeff Kinney serialized the story online on Funbrain starting in 2004."
     },
     {
       "id": "pink-018",
@@ -298,8 +304,9 @@
       "id": "pink-019",
       "category": "pink",
       "difficulty": "hard",
-      "questionText": "What is the name of the spin-off book series featuring Rowley Jefferson as the main narrator?",
-      "answerText": "Rowley Jefferson's Awesome Friendly Adventure"
+      "questionText": "In the spin-off series narrated by Greg's best friend, what is the title of the third book, which features spooky campfire tales?",
+      "answerText": "Rowley Jefferson's Awesome Friendly Spooky Stories",
+      "tidbits": "Published in 2021, the collection features 14 mildly spooky—and very goofy—short stories written in Rowley's earnest voice."
     },
     {
       "id": "pink-020",
@@ -328,9 +335,9 @@
       "id": "yellow-003",
       "category": "yellow",
       "difficulty": "easy",
-      "questionText": "What is the name of Greg's best friend throughout the series?",
-      "answerText": "Rowley Jefferson",
-      "tidbits": "The first Diary of a Wimpy Kid film was released in 2010, with Zachary Gordon playing Greg Heffley."
+      "questionText": "Who is Greg Heffley's sneaky older brother who loves drumming and playing pranks on him?",
+      "answerText": "Rodrick Heffley",
+      "tidbits": "Rodrick once tricked Greg into thinking he slept through the entire summer by setting the clocks ahead."
     },
     {
       "id": "yellow-004",
@@ -357,8 +364,9 @@
       "id": "yellow-007",
       "category": "yellow",
       "difficulty": "medium",
-      "questionText": "In 'The Last Straw,' Greg's dad threatens to send him where if he doesn't shape up?",
-      "answerText": "Spag Union military academy"
+      "questionText": "In 'The Last Straw,' what youth scouting organization does Frank Heffley enroll Greg in to build character?",
+      "answerText": "Boy Scouts (Troop 133)",
+      "tidbits": "Greg hates camping and ends up making a disaster out of the troop's wilderness trip."
     },
     {
       "id": "yellow-008",
@@ -385,8 +393,9 @@
       "id": "yellow-011",
       "category": "yellow",
       "difficulty": "easy",
-      "questionText": "What is the infectious playground game where touching a moldy piece of cheese passes a social curse to another student?",
-      "answerText": "The Cheese Touch"
+      "questionText": "What notorious playground curse begins when someone makes contact with a moldy slice of dairy left on the blacktop?",
+      "answerText": "The Cheese Touch",
+      "tidbits": "The only way to pass it on is to tag someone else—unless you keep your fingers crossed!"
     },
     {
       "id": "yellow-012",
@@ -427,8 +436,9 @@
       "id": "yellow-017",
       "category": "yellow",
       "difficulty": "hard",
-      "questionText": "In 'No Brainer,' what does Greg discover about the school's history that he uses in his campaign to save it?",
-      "answerText": "Historical significance of the school building"
+      "questionText": "In 'No Brainer,' what is the official name finally revealed for Greg's struggling middle school?",
+      "answerText": "Larry Mack Junior Middle School",
+      "tidbits": "For the first 17 books, the school's name was never stated in the books until 'No Brainer' revealed it."
     },
     {
       "id": "yellow-018",
@@ -448,8 +458,9 @@
       "id": "yellow-020",
       "category": "yellow",
       "difficulty": "medium",
-      "questionText": "What is the name of the haunted attraction Greg and Rowley try to set up in 'Diary of a Wimpy Kid' to make money?",
-      "answerText": "A haunted house"
+      "questionText": "In the first book, what spooky Halloween business do Greg and Rowley try to run in Rowley's basement to earn money?",
+      "answerText": "A haunted house",
+      "tidbits": "They advertise it with flyers, charge 50 cents, and accidentally terrify a neighborhood kid so badly that Rowley's dad shuts it down."
     },
     {
       "id": "purple-001",
@@ -492,36 +503,41 @@
       "id": "purple-006",
       "category": "purple",
       "difficulty": "medium",
-      "questionText": "What is the name of the superhero comic Greg and Rowley create together in 'Diary of a Wimpy Kid'?",
-      "answerText": "They don't create a superhero comic — Greg writes 'Creighton the Cretin'; Rowley makes 'Zoo-Wee Mama!' They briefly collaborate on a story called 'The Big Ones'"
+      "questionText": "In 'The Long Haul,' what runaway farm animal does Manny win at a county fair and bring along on the family road trip?",
+      "answerText": "A pig",
+      "tidbits": "The Heffleys' pet pig ends up causing chaos in hotels and water parks—and even learns to walk on two legs in later books."
     },
     {
       "id": "purple-007",
       "category": "purple",
       "difficulty": "hard",
-      "questionText": "In 'Diper Överlöde,' Rodrick's band creates a graphic novel/comic. What is the name of that graphic novel?",
-      "answerText": "Diper Överlöde (the in-book band graphic novel tie-in)"
+      "questionText": "In 'Diper Överlöde,' what famous heavy metal band does Löded Diper hope to open for at a big Battle of the Bands?",
+      "answerText": "Metallichihuahua",
+      "tidbits": "Rodrick idolizes the veteran rockers, though Greg quickly discovers that life on the road with a band is far less glamorous than it looks."
     },
     {
       "id": "purple-008",
       "category": "purple",
       "difficulty": "hard",
-      "questionText": "Jeff Kinney studied what subject in college before becoming an author and game designer?",
-      "answerText": "Computer science (and criminal justice — he studied both; he is best known for citing computer science/game design background)"
+      "questionText": "After switching out of computer science at the University of Maryland, what major did author Jeff Kinney actually graduate with?",
+      "answerText": "Criminal justice",
+      "tidbits": "While at Maryland, Kinney drew the popular college newspaper comic strip 'Igdoof' before pivoting to children's books."
     },
     {
       "id": "purple-009",
       "category": "purple",
       "difficulty": "medium",
-      "questionText": "Which spin-off book series features Rowley Jefferson as the main character and narrator, with a fairy-tale visual style?",
-      "answerText": "Rowley Jefferson's Awesome Friendly Adventure series"
+      "questionText": "In the fantasy-themed second spin-off book narrated by Greg's best friend, what is the name of the hero's questing alter ego?",
+      "answerText": "Roland",
+      "tidbits": "'Rowley Jefferson's Awesome Friendly Adventure' lets Rowley write his own medieval fantasy starring Roland and Garg the Barbarian."
     },
     {
       "id": "purple-010",
       "category": "purple",
       "difficulty": "hard",
-      "questionText": "In 'Cabin Fever,' a drawing Greg made appears on wanted posters around school. What did he accidentally deface?",
-      "answerText": "A holiday fund-raising banner (he drew on the school's Christmas banner)"
+      "questionText": "In 'Cabin Fever,' what winter weather event traps the Heffley family indoors right as Greg panics about being caught for vandalizing school property?",
+      "answerText": "A massive blizzard",
+      "tidbits": "With the power out and roads snowed in, Greg worries the police are coming for him over the ruined holiday banner."
     },
     {
       "id": "purple-011",
@@ -555,8 +571,9 @@
       "id": "purple-015",
       "category": "purple",
       "difficulty": "medium",
-      "questionText": "What is the name of the fictional in-world video game series whose cartoons inspire Greg's imagination?",
-      "answerText": "Twisted Wizard"
+      "questionText": "What is the name of the fictional newspaper comic strip in the books about a grumpy elderly couple that Greg tries to imitate?",
+      "answerText": "Li'l Cutie",
+      "tidbits": "Greg's dad Frank despises 'Li'l Cutie' so much that he reads it every single morning just to complain about how unfunny it is."
     },
     {
       "id": "purple-016",
@@ -590,8 +607,9 @@
       "id": "purple-020",
       "category": "purple",
       "difficulty": "medium",
-      "questionText": "In what year did the animated Diary of a Wimpy Kid film debut on Disney+, rebooting the franchise with a new art style?",
-      "answerText": "2021"
+      "questionText": "In what year did the 3D-animated 'Diary of a Wimpy Kid' reboot film debut on Disney+? A) 2019, B) 2021, C) 2023, D) 2024",
+      "answerText": "2021 (B)",
+      "tidbits": "Jeff Kinney wrote and produced the 2021 Disney+ film to closely mirror the hand-drawn look of the original books."
     },
     {
       "id": "green-001",
@@ -648,8 +666,9 @@
       "id": "green-008",
       "category": "green",
       "difficulty": "hard",
-      "questionText": "In 'No Brainer,' Greg devises a plan to save his school. What key piece of information does he use to argue the school should stay open?",
-      "answerText": "He finds evidence about the school's historical/founding significance (the school's value to the community)"
+      "questionText": "In 'The Meltdown,' what huge neighborhood battle breaks out on Surrey Street during a snow day?",
+      "answerText": "A massive snowball fight",
+      "tidbits": "Rival kid factions—the Upper Surrey Street kids and the Lower Surrey Street kids—clash over a giant snow fort."
     },
     {
       "id": "green-009",
@@ -769,15 +788,17 @@
       "id": "orange-005",
       "category": "orange",
       "difficulty": "medium",
-      "questionText": "In 'Diary of a Wimpy Kid' (book 1), what role does Greg get in the school play, and how does it humiliate him?",
-      "answerText": "A tree (he is cast as a tree in the school play)"
+      "questionText": "In the first 'Diary of a Wimpy Kid' book, what non-speaking role does Greg get cast as in the school play 'The Wizard of Oz'?",
+      "answerText": "A tree",
+      "tidbits": "Greg only auditions to avoid singing, and ends up throwing apples at Patty Farrell onstage."
     },
     {
       "id": "orange-006",
       "category": "orange",
       "difficulty": "medium",
-      "questionText": "In 'Rodrick Rules,' what is the name of the video game Rodrick and Greg compete at?",
-      "answerText": "Twisted Wizard (same game — Rodrick beats Greg's high score)"
+      "questionText": "What mischievous little brother of Greg's gets away with almost everything, including calling Greg 'Bubby'?",
+      "answerText": "Manny Heffley",
+      "tidbits": "Manny once shoved a chocolate chip cookie into Greg's video game console and blamed it on an imaginary friend."
     },
     {
       "id": "orange-007",
@@ -818,8 +839,9 @@
       "id": "orange-012",
       "category": "orange",
       "difficulty": "easy",
-      "questionText": "What playground game causes social catastrophe when an old piece of cheese is left on the blacktop?",
-      "answerText": "Cheese Touch"
+      "questionText": "In 'The Third Wheel,' what school event is Greg desperately trying to find a date for?",
+      "answerText": "The Valentine's Day dance",
+      "tidbits": "Greg ends up taking Abigail Brown as a 'third wheel' alongside Rowley—only for Rowley and Abigail to hit it off instead."
     },
     {
       "id": "orange-013",

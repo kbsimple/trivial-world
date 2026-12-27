@@ -3,7 +3,7 @@
     "id": "4b4b6cea-8c58-4eab-b261-46bfb54e8fde",
     "name": "YouTube Streams",
     "description": "Test your knowledge of YouTube creators, viral moments, platform history, and streaming culture.",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "author": "Trivial World Team",
     "createdAt": "2026-06-13T00:00:00.000Z",
     "updatedAt": "2026-06-13T00:00:00.000Z",
@@ -16,10 +16,10 @@
       "orange": 10
     },
     "totalQuestions": 60,
-    "checksum": "f934e7e0968575755352eb658ba1d057c49d0f3b69b42791182837d043e5715c",
+    "checksum": "95d5ae7beca8ebe1a19099574c0d48110a09f0b24327ea3536987538e4c23cf6",
     "schemaVersion": "1.0.0",
     "contentEncoding": "identity",
-    "size": 41109
+    "size": 34847
   },
   "questions": [
     {
@@ -74,9 +74,9 @@
       "id": "blue-yt-007",
       "category": "blue",
       "difficulty": "medium",
-      "questionText": "The YouTube channel 'Good Mythical Morning,' hosted by Rhett & Link, originates from which U.S. state where the duo grew up together?",
-      "answerText": "North Carolina",
-      "tidbits": "Rhett McLaughlin and Link Neal met in first grade in Buies Creek, North Carolina, and have been best friends ever since. They later produced their show from Los Angeles but their friendship traces back to their North Carolina childhoods. Their long-running partnership, spanning decades, is a rarity in the entertainment world."
+      "questionText": "Rhett & Link, hosts of 'Good Mythical Morning,' moved their production company Mythical Entertainment to which Los Angeles–area city?",
+      "answerText": "Burbank, California",
+      "tidbits": "The lifelong friends grew up in Buies Creek, North Carolina before building a major studio in Burbank."
     },
     {
       "id": "blue-yt-008",
@@ -114,9 +114,9 @@
       "id": "pink-yt-002",
       "category": "pink",
       "difficulty": "easy",
-      "questionText": "What was the name of the 2019 subscriber battle where fans rallied behind the slogan 'Subscribe to PewDiePie'?",
-      "answerText": "PewDiePie vs T-Series",
-      "tidbits": "T-Series, the Indian music label, raced to overtake PewDiePie as the most-subscribed YouTube channel in 2019, prompting fans to plaster 'Subscribe to PewDiePie' across billboards, printer hacks, and even a Super Bowl ad. Despite the massive campaign, T-Series ultimately surpassed him, making it the first non-individual account to hold the top spot."
+      "questionText": "In 2018–2019, Swedish creator PewDiePie waged a viral subscriber race against which Indian music label and film production channel?",
+      "answerText": "T-Series",
+      "tidbits": "Fans bought billboards and ran 'Subscribe to PewDiePie' campaigns worldwide before T-Series became the first channel to pass 100 million subscribers."
     },
     {
       "id": "pink-yt-003",
@@ -138,17 +138,17 @@
       "id": "pink-yt-005",
       "category": "pink",
       "difficulty": "medium",
-      "questionText": "What is the name of the collaborative Minecraft server that Dream created, which became a cultural phenomenon featuring many top creators?",
+      "questionText": "What was the name of the massively popular, roleplay-driven invite-only Minecraft server launched in 2020 that starred TommyInnit, Wilbur Soot, and Technoblade?",
       "answerText": "Dream SMP",
-      "tidbits": "The Dream SMP (Survival Multiplayer) server featured scripted storylines and improvised roleplay between dozens of prominent Minecraft creators, blending gaming with collaborative fiction. At its peak, individual SMP stream events drew over 650,000 concurrent viewers. It became a defining piece of early 2020s internet culture."
+      "tidbits": "Short for 'Survival Multiplayer,' the server blended unscripted Minecraft gameplay with theatrical story arcs watched by millions."
     },
     {
       "id": "pink-yt-006",
       "category": "pink",
       "difficulty": "medium",
-      "questionText": "In which year did Dream reveal his face for the first time in a video titled 'hi, I'm Dream'?",
-      "answerText": "2022",
-      "tidbits": "Dream uploaded his face reveal video in October 2022, after years of being one of YouTube's most recognized anonymous creators. The reveal generated massive attention across social media, with millions watching within hours. Despite building his identity around anonymity, Dream had already amassed over 30 million subscribers before showing his face."
+      "questionText": "In what year did masked Minecraft creator Dream reveal his face for the first time in a video titled 'hi, I'm Dream'? A) 2020, B) 2021, C) 2022, D) 2024",
+      "answerText": "2022 (C)",
+      "tidbits": "The October 2022 face reveal video racked up over 30 million views within its first 48 hours."
     },
     {
       "id": "pink-yt-007",
@@ -178,9 +178,9 @@
       "id": "pink-yt-010",
       "category": "pink",
       "difficulty": "hard",
-      "questionText": "What phrase became a beloved motto in the Minecraft YouTube community following the death of creator Technoblade in June 2022?",
-      "answerText": "\"Technoblade Never Dies\"",
-      "tidbits": "Technoblade was beloved for his skill, sharp humor, and self-deprecating catchphrase, which took on a deeply emotional resonance after he passed away from cancer at age 23. His final video, narrated from a script he left behind, was uploaded posthumously by his father and received over 40 million views. YouTube itself paid tribute by adding a crown to the platform's logo, a reference to his in-game achievements."
+      "questionText": "What defiant three-word catchphrase became a lasting tribute in the Minecraft community following the passing of creator Technoblade in June 2022?",
+      "answerText": "Technoblade Never Dies",
+      "tidbits": "Mojang even added a crown to the pig on the Minecraft launcher artwork to honor his memory."
     },
     {
       "id": "yellow-yt-001",
@@ -274,9 +274,9 @@
       "id": "purple-yt-002",
       "category": "purple",
       "difficulty": "easy",
-      "questionText": "Which YouTube animator, known for 'The Odd1sOut' channel, became famous for relatable storytime animations about everyday life?",
-      "answerText": "James Rallison (The Odd1sOut)",
-      "tidbits": "James Rallison started The Odd1sOut as a webcomic before transitioning to animated YouTube videos about his own mundane experiences — working at Subway, attending school, dealing with awkward social situations. His self-deprecating, plainly drawn style made his channel one of the most-subscribed animation channels on YouTube."
+      "questionText": "What is the real name of the YouTube storytime animator behind the channel 'TheOdd1sOut'?",
+      "answerText": "James Rallison",
+      "tidbits": "Rallison started by drawing webcomics before his marshmallow-like animated character earned him a Netflix series, 'Oddballs.'"
     },
     {
       "id": "purple-yt-003",
@@ -290,33 +290,33 @@
       "id": "purple-yt-004",
       "category": "purple",
       "difficulty": "medium",
-      "questionText": "CGP Grey is known for highly detailed animated explainer videos. What do the initials 'CGP' stand for in his channel name?",
-      "answerText": "Nothing — CGP are not an abbreviation of anything meaningful (Grey has confirmed they are essentially made up)",
-      "tidbits": "CGP Grey deliberately keeps his identity private, rarely appearing on camera and avoiding personal social media. He typically takes months or even years between video releases, with each one exhaustively researched and scripted. His video 'This Video Will Make You Angry' is a notable piece of early YouTube commentary on how outrage spreads online."
+      "questionText": "Educational YouTuber CGP Grey is known for stick-figure explainer videos. What is the real meaning behind the initials 'CGP'?",
+      "answerText": "Nothing (they are made-up initials)",
+      "tidbits": "Grey has joked that he picked the letters simply because they sounded crisp and memorable."
     },
     {
       "id": "purple-yt-005",
       "category": "purple",
       "difficulty": "medium",
-      "questionText": "Which animation-focused YouTuber is known for the 'Draw My Life' video format, where creators illustrate their biography in real time on a whiteboard?",
-      "answerText": "The 'Draw My Life' format was popularized broadly, but Sam Pepper and later numerous creators adopted it — its mainstream YouTube spread is most associated with Shane Dawson and community-wide adopti…",
-      "tidbits": "YouTube's algorithm favors watch time and click-through rate over raw view counts when recommending videos."
+      "questionText": "Which viral 2013 YouTube trend had creators narrate their personal biographies while sketching scenes on a whiteboard in fast-motion?",
+      "answerText": "Draw My Life",
+      "tidbits": "British YouTuber Sam Pepper posted the first 'Draw My Life' video in January 2013, sparking thousands of creator responses."
     },
     {
       "id": "purple-yt-006",
       "category": "purple",
       "difficulty": "medium",
-      "questionText": "Which YouTube channel produces long-form animated documentaries about Disney, Pixar, and animation history, often exceeding one hour in length?",
-      "answerText": "schaffrillas productions (or channels like Like Stories of Old / Folding Ideas — but the Disney-specific long-form space is most associated with schaffrillas productions)",
-      "tidbits": "Long-form animation analysis YouTube experienced rapid growth in the 2020s, with channels like schaffrillas productions attracting millions of viewers for multi-hour deep dives into Disney and Pixar films. These videos challenge the assumption that YouTube audiences have short attention spans. Some individual videos in this genre have accumulated tens of millions of views, rivaling mainstream media coverage of the same films."
+      "questionText": "Which YouTube animator and comedian is famous for the absurd stick-figure comedy series 'asdfmovie'?",
+      "answerText": "TomSka (Thomas Ridgewell)",
+      "tidbits": "First uploaded in 2008, 'asdfmovie' gave birth to early internet memes like 'I like trains' and 'The Muffin Song.'"
     },
     {
       "id": "purple-yt-007",
       "category": "purple",
       "difficulty": "medium",
-      "questionText": "Which YouTube art channel hosted by Chloe Rose Art and similar creators specializes in teaching viewers to draw through step-by-step tutorials for beginners?",
-      "answerText": "Art tutorial / step-by-step drawing channels (the genre broadly; Art for Kids Hub is among the most prominent for children)",
-      "tidbits": "Art for Kids Hub, run by Rob and his family, has become one of the most popular art education channels on YouTube, with videos specifically designed for young children. The channel's straightforward, encouraging format has made it a staple in elementary school classrooms worldwide. Rob's calm instructional style is often cited by parents as one of the most child-friendly educational formats on the platform."
+      "questionText": "Which family-run YouTube channel, founded by Rob Jensen and his kids, is one of the platform's biggest step-by-step drawing channels for children?",
+      "answerText": "Art for Kids Hub",
+      "tidbits": "Launched in 2012, Art for Kids Hub has helped millions of kids and classrooms learn to draw cartoon characters."
     },
     {
       "id": "purple-yt-008",
@@ -330,17 +330,17 @@
       "id": "purple-yt-009",
       "category": "purple",
       "difficulty": "hard",
-      "questionText": "What is the name of the surrealist animated YouTube series created by Michael Cusack and Zach Hadel, featuring extremely crude animation and absurdist humor, that went viral in the mid-2010s?",
-      "answerText": "Smiling Friends (preceded by the viral shorts from Zach Hadel / Psychicpebbles and Michael Cusack's CHIKN NUGGIT / Cyanide & Happiness collaborations — the direct answer is 'Smiling Friends' which or…",
-      "tidbits": "Smiling Friends began as a YouTube-submitted pilot for Adult Swim's 'Off the Air' programming block and went viral before being greenlit as a full series. The show's deliberately crude animation style is intentional, with the creators using limited motion to heighten comedic impact. Its success represents a rare path from YouTube creator to mainstream animated television."
+      "questionText": "Before co-creating the Adult Swim hit 'Smiling Friends,' animators Zach Hadel (psychicpebbles) and Michael Cusack built their fanbases on YouTube and which classic Flash animation site?",
+      "answerText": "Newgrounds",
+      "tidbits": "Newgrounds was the 2000s breeding ground for indie animators who later shaped YouTube comedy and Adult Swim."
     },
     {
       "id": "purple-yt-010",
       "category": "purple",
       "difficulty": "hard",
-      "questionText": "The animation studio behind Kurzgesagt published a video in 2019 called 'Optimistic Nihilism' that became one of their most-watched. What philosophical school does the title reference?",
-      "answerText": "Nihilism (specifically a reframed, hopeful interpretation of existential nihilism)",
-      "tidbits": "Kurzgesagt's 'Optimistic Nihilism' video argued that the absence of inherent cosmic meaning in the universe is actually liberating rather than depressing. The video struck a chord with millions of viewers and is considered one of the channel's landmark pieces, showcasing their ability to tackle heavy philosophical topics accessibly. It accumulated over 20 million views and sparked widespread philosophical discussion in YouTube comment sections — which is not something you often say."
+      "questionText": "In 2017, science animation channel Kurzgesagt released a viral video framing life's lack of inherent cosmic meaning in a joyful way—what philosophy did it rebrand as 'Optimistic'?",
+      "answerText": "Nihilism",
+      "tidbits": "'Optimistic Nihilism' became one of Kurzgesagt's signature videos, arguing that if the universe has no rules, we are free to enjoy it and be kind."
     },
     {
       "id": "green-yt-001",
@@ -370,9 +370,9 @@
       "id": "green-yt-004",
       "category": "green",
       "difficulty": "medium",
-      "questionText": "Linus Tech Tips became embroiled in a 2023 controversy involving a GPU cooler designed by a small company. What was the name of that company and product?",
-      "answerText": "Billet Labs and the Billet Labs Monoblock GPU cooler",
-      "tidbits": "The controversy erupted when Linus Tech Tips allegedly lost or sold a one-of-a-kind prototype GPU cooler belonging to Billet Labs without consent. The incident, combined with accusations of rushed and inaccurate product testing, forced LTT to pause production and overhaul its editorial review processes. It became one of the most scrutinized creator accountability moments in YouTube history."
+      "questionText": "In 2023, Linus Tech Tips drew backlash after accidentally auctioning off a prototype GPU water block loaned by which small UK engineering company?",
+      "answerText": "Billet Labs",
+      "tidbits": "Following a Gamers Nexus exposé, Linus Media Group paused production to overhaul its testing and editorial processes."
     },
     {
       "id": "green-yt-005",
@@ -394,33 +394,33 @@
       "id": "green-yt-007",
       "category": "green",
       "difficulty": "medium",
-      "questionText": "Mark Rober's annual charity event, done in partnership with MrBeast and others, raises money for autism research. What is it called?",
-      "answerText": "AUTASTIC (formerly CureCon) — specifically the annual 'Autism Science Foundation' charity stream, but most widely known as the charity event connected to Mark's son and co-organized with MrBeast",
-      "tidbits": "Mark Rober has been open about his son's autism diagnosis and has partnered with MrBeast on charity livestreams raising millions of dollars for autism research and awareness. The events blend entertainment with philanthropy in the style that both creators are known for. These streams have become among the highest-grossing charity events in YouTube history."
+      "questionText": "What was the name of the 2021 livestream charity event organized by Mark Rober and Jimmy Kimmel—featuring MrBeast and top creators—that raised over $3 million for autism support?",
+      "answerText": "Color the Spectrum",
+      "tidbits": "Rober was inspired by his own son with autism to raise money for NEXT for AUTISM."
     },
     {
       "id": "green-yt-008",
       "category": "green",
       "difficulty": "hard",
-      "questionText": "Linus Tech Tips (LTT) hosts a secondary channel where a team builds, tests, and explores PC hardware projects. What is that channel called?",
-      "answerText": "TechLinked (for news) and Linus Tech Tips also has ShortCircuit — but the flagship secondary experimentation channel is 'TechLinked' for news and 'ShortCircuit' for unboxings; the project/build-focus…",
-      "tidbits": "Linus Media Group operates multiple YouTube channels under its umbrella, including TechLinked for daily tech news, ShortCircuit for quick unboxings, and Floatplane as their own subscription platform. The multi-channel strategy allows them to segment audiences by interest level and content pace. At its peak, the LMG network collectively published dozens of videos per week across all properties."
+      "questionText": "What is the name of Linus Media Group's dedicated tech-news sister channel that publishes rapid-fire hardware updates?",
+      "answerText": "TechLinked",
+      "tidbits": "Linus Media Group also runs ShortCircuit for unboxings and Techquickie for bite-sized tech explainers."
     },
     {
       "id": "green-yt-009",
       "category": "green",
       "difficulty": "hard",
-      "questionText": "Vsauce, the science and philosophy YouTube channel, is hosted by which creator whose real name is Michael Stevens?",
-      "answerText": "Michael Stevens (Vsauce / Michael from Vsauce)",
-      "tidbits": "Michael Stevens launched Vsauce in 2010 and became known for his deeply meandering, thought-provoking videos that often start with a simple question and end in philosophical territory. Videos like 'What If Everyone Jumped At Once?' and 'How Much Does a Shadow Weigh?' became templates for a genre of cerebral YouTube content. He briefly collaborated with YouTube on an interactive series called 'Mind Field' that explored psychology experiments."
+      "questionText": "What is the real name of the curious, glasses-wearing host who asks 'Hey, Vsauce!' at the start of his science and philosophy videos?",
+      "answerText": "Michael Stevens",
+      "tidbits": "Vsauce began in 2010 as a gaming channel before pivoting to mind-bending science, math, and psychology deep dives."
     },
     {
       "id": "green-yt-010",
       "category": "green",
       "difficulty": "hard",
-      "questionText": "Which YouTube science communicator, known for explaining complex engineering and space topics, worked on the New Horizons Pluto mission and later created the 'Smarter Every Day' channel?",
-      "answerText": "Destin Sandlin (Smarter Every Day)",
-      "tidbits": "Destin Sandlin is an aerospace engineer who worked on missile defense systems for the U.S. Army while running Smarter Every Day on the side. His video about the 'backwards brain bicycle' — a bike modified so steering is reversed — became one of the most shared science demonstrations on YouTube. He holds a genuine security clearance and has documented rare access to military and scientific facilities in his videos."
+      "questionText": "Which aerospace engineer runs the YouTube science channel 'SmarterEveryDay,' famous for high-speed camera experiments like the backwards brain bicycle?",
+      "answerText": "Destin Sandlin",
+      "tidbits": "Based in Huntsville, Alabama, Sandlin worked as a missile flight test engineer before doing YouTube full-time."
     },
     {
       "id": "orange-yt-001",
@@ -434,9 +434,9 @@
       "id": "orange-yt-002",
       "category": "orange",
       "difficulty": "easy",
-      "questionText": "Which Irish YouTuber, known for his green hair and energetic personality, runs the channel 'jacksepticeye' and is celebrated for charity work?",
-      "answerText": "Seán McLoughlin (jacksepticeye)",
-      "tidbits": "The KSI vs. Logan Paul boxing matches in 2018 and 2019 demonstrated the crossover appeal of YouTube creators to sports audiences."
+      "questionText": "What is the real name of the energetic Irish gaming YouTuber better known as 'jacksepticeye'?",
+      "answerText": "Seán McLoughlin",
+      "tidbits": "His annual 'Thankmas' charity livestreams have raised tens of millions of dollars for causes like World Central Kitchen."
     },
     {
       "id": "orange-yt-003",
@@ -458,17 +458,17 @@
       "id": "orange-yt-005",
       "category": "orange",
       "difficulty": "medium",
-      "questionText": "Which gaming YouTuber and former competitive gamer founded the 'Sidemen,' one of the UK's most prominent YouTube creator groups?",
-      "answerText": "KSI (JJ Olatunji) is among the founding members; the group was co-founded by KSI, Miniminter, Zerkaa, TBJZL, Behzinga, Vikkstar123, and W2S",
-      "tidbits": "YouTube gaming streams compete directly with Twitch, with creators like Ludwig and Valkyrae making high-profile platform switches."
+      "questionText": "Which British YouTuber, rapper, and boxer is the most famous founding member of the UK creator collective the Sidemen?",
+      "answerText": "KSI (JJ Olatunji)",
+      "tidbits": "Formed in 2013 around GTA V videos, the seven-member Sidemen grew into a business empire including Prime Hydration and Sidemen Clothing."
     },
     {
       "id": "orange-yt-006",
       "category": "orange",
       "difficulty": "medium",
-      "questionText": "Which annual YouTube gaming event, historically streamed live on YouTube, features esports tournaments and gaming announcements, often branded as the 'E3 of online gaming'?",
-      "answerText": "YouTube Gaming's Gamescom streams / Summer Game Fest (Geoff Keighley's event, streamed on YouTube) — or more specifically 'YouTube Gaming's own live events,' but the broadest correct answer is The Ga…",
-      "tidbits": "The Game Awards, produced by Geoff Keighley and streamed live on YouTube, has become the de facto successor to traditional gaming press events. The 2023 ceremony drew over 118 million livestreams, making it the most-watched gaming show in history. YouTube's role as the primary broadcast platform for these events has cemented its position as the dominant destination for gaming culture."
+      "questionText": "Which annual live-streamed video game awards show, hosted by Geoff Keighley, draws tens of millions of concurrent viewers on YouTube every December?",
+      "answerText": "The Game Awards",
+      "tidbits": "First held in 2014, The Game Awards combines Game of the Year honors with major world-premiere trailers."
     },
     {
       "id": "orange-yt-007",
@@ -482,25 +482,25 @@
       "id": "orange-yt-008",
       "category": "orange",
       "difficulty": "hard",
-      "questionText": "Felix 'PewDiePie' Kjellberg got his start on YouTube primarily playing which genre of video games that built his initial audience?",
-      "answerText": "Horror games (particularly 'Amnesia: The Dark Descent' and similar survival horror titles)",
-      "tidbits": "PewDiePie's early channel was built almost entirely on let's-play videos of horror games, with his loud, panicked reactions becoming a viral format in 2012–2013. Amnesia: The Dark Descent was his most-played early title and arguably the game most responsible for his initial subscriber surge. The horror let's-play genre he helped popularize has since spawned thousands of imitators across the platform."
+      "questionText": "PewDiePie built his earliest YouTube fanbase in 2010–2012 recording loud reaction videos to which genre of video games?",
+      "answerText": "Survival horror games",
+      "tidbits": "His panicked playthroughs of 'Amnesia: The Dark Descent' helped turn Let's Play videos into a YouTube staple."
     },
     {
       "id": "orange-yt-009",
       "category": "orange",
       "difficulty": "hard",
-      "questionText": "In 2019, YouTube signed a deal to become the exclusive streaming home of which major professional sports league's live games in certain markets?",
-      "answerText": "The NFL (NFL Sunday Ticket — though the YouTube TV deal for NFL Sunday Ticket was announced in 2022 and launched in 2023; the 2019 deal was MLB)",
-      "tidbits": "YouTube TV secured the rights to the NFL Sunday Ticket package starting with the 2023 NFL season, ending its decades-long exclusive run on DirecTV. The deal cost YouTube approximately $2 billion per year, signaling how seriously Google views YouTube TV's role in the live sports market. This made YouTube the first streaming platform to carry a major U.S. sports league's out-of-market game package at full scale."
+      "questionText": "In December 2022, YouTube signed a multi-year deal worth roughly $2 billion per year to become the exclusive home of which major U.S. sports package?",
+      "answerText": "NFL Sunday Ticket",
+      "tidbits": "The move ended DirecTV's nearly 30-year run as the exclusive provider of out-of-market Sunday afternoon NFL games."
     },
     {
       "id": "orange-yt-010",
       "category": "orange",
       "difficulty": "hard",
-      "questionText": "Dream's Minecraft speedrunning career was surrounded by controversy in 2020 when analysis suggested his runs may have involved manipulated game code. What specifically was alleged to have been altered?",
-      "answerText": "His luck/drop rates — specifically, the probability of getting blaze rods and ender pearl drops was alleged to be statistically impossibly high",
-      "tidbits": "A team of statisticians and speedrunners analyzed Dream's Minecraft speedruns and concluded that the probability of his luck occurring naturally was astronomically small, suggesting the game's random number generator may have been modified. Dream initially denied and disputed the findings, hiring his own statistician. He later admitted in 2021 that a mod had inadvertently altered the drop rates, though he maintained he hadn't known about it at the time."
+      "questionText": "In 2020, Minecraft speedrun moderators invalidated Dream's record runs after statistical analysis showed impossibly high odds for what in-game mechanic?",
+      "answerText": "Item drop rates (ender pearls and blaze rods)",
+      "tidbits": "Months later, Dream acknowledged that a custom mod adjusting drop rates had accidentally been left active during the streams."
     }
   ],
   "checksum": "bc911b9e39cd804a74a3927fce814ef77e3e5b10049fae1f21c81d1e34eabca6",

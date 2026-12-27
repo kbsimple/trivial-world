@@ -3,7 +3,7 @@
     "id": "7f3a9c2e-1b4d-4f8a-9e6c-3d2a1b5f8e7d",
     "name": "Trivial World Starter Pack",
     "description": "A sample trivia pack covering all six categories: geography, pop culture, history, art, science, and sports.",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "author": "Trivial World Team",
     "createdAt": "2026-06-12T00:00:00.000Z",
     "updatedAt": "2026-06-12T00:00:00.000Z",
@@ -16,10 +16,10 @@
       "orange": 13
     },
     "totalQuestions": 78,
-    "checksum": "7e7aeeac3cf11eea06c375faa3dc6d5c985655cf416dc4cf5aac1fb151651c64",
+    "checksum": "e3d1f32c0a746119386a14ea93859a6d0800c9c9bd76cc1f05f0029c4ccc4053",
     "schemaVersion": "1.0.0",
     "contentEncoding": "identity",
-    "size": 15801
+    "size": 23768
   },
   "questions": [
     {
@@ -237,8 +237,9 @@
       "id": "yellow-009",
       "category": "yellow",
       "difficulty": "medium",
-      "questionText": "What ancient wonder of the world stood at the entrance to the harbor of Rhodes?",
-      "answerText": "The Colossus of Rhodes"
+      "questionText": "What giant bronze statue of the sun god Helios stood over a Greek island harbor as one of the Seven Wonders of the Ancient World?",
+      "answerText": "The Colossus of Rhodes",
+      "tidbits": "Built around 280 BCE, it stood roughly as tall as the Statue of Liberty from feet to head before an earthquake toppled it."
     },
     {
       "id": "yellow-010",
@@ -275,9 +276,9 @@
       "id": "purple-004",
       "category": "purple",
       "difficulty": "easy",
-      "questionText": "In which country did manga (Japanese comics) originate?",
+      "questionText": "In which Asian country did the comic art form known as manga originate?",
       "answerText": "Japan",
-      "tidbits": "The Louvre in Paris is the world's most visited art museum, welcoming about 9 million visitors per year."
+      "tidbits": "Modern manga evolved after WWII, heavily influenced by Osamu Tezuka, often called the 'God of Manga.'"
     },
     {
       "id": "purple-005",
@@ -379,8 +380,9 @@
       "id": "green-008",
       "category": "green",
       "difficulty": "medium",
-      "questionText": "Who proposed the \"Turing Test\" as a way to measure machine intelligence?",
-      "answerText": "Alan Turing"
+      "questionText": "Which British mathematician proposed a famous 1950 'imitation game' to test whether a machine can exhibit human-like intelligence?",
+      "answerText": "Alan Turing",
+      "tidbits": "Turing's 1950 paper 'Computing Machinery and Intelligence' laid the philosophical groundwork for artificial intelligence."
     },
     {
       "id": "green-009",
@@ -496,8 +498,9 @@
       "id": "pink-mc-001",
       "category": "pink",
       "difficulty": "easy",
-      "questionText": "Which streaming platform released \"Stranger Things\"?",
-      "answerText": "Netflix"
+      "questionText": "Which streaming service launched the original sci-fi series 'The Mandalorian' in 2019?",
+      "answerText": "Disney+",
+      "tidbits": "Baby Yoda (Grogu) became an overnight cultural sensation when Disney+ debuted in November 2019."
     },
     {
       "id": "pink-mc-002",
@@ -517,29 +520,33 @@
       "id": "yellow-mc-001",
       "category": "yellow",
       "difficulty": "medium",
-      "questionText": "In which year did the Berlin Wall fall?",
-      "answerText": "1989"
+      "questionText": "In which year was the United Nations officially founded after World War II? A) 1942, B) 1945, C) 1948, D) 1951",
+      "answerText": "1945 (B)",
+      "tidbits": "The UN Charter was signed in San Francisco on June 26, 1945, and entered into force on October 24, 1945."
     },
     {
       "id": "yellow-mc-002",
       "category": "yellow",
       "difficulty": "hard",
-      "questionText": "Which ancient wonder of the world was located in Alexandria, Egypt?",
-      "answerText": "The Lighthouse of Alexandria"
+      "questionText": "Which Ancient Wonder of the World stood on the island of Pharos in Egypt to guide sailors safely into port?",
+      "answerText": "The Lighthouse of Alexandria",
+      "tidbits": "Standing over 100 meters tall, it was one of the tallest human-made structures on Earth for centuries."
     },
     {
       "id": "yellow-mc-003",
       "category": "yellow",
       "difficulty": "easy",
-      "questionText": "Who invented the World Wide Web?",
-      "answerText": "Tim Berners-Lee"
+      "questionText": "Who invented the movable-type printing press in Europe around 1440?",
+      "answerText": "Johannes Gutenberg",
+      "tidbits": "Gutenberg's press sparked a European information revolution, starting with the Gutenberg Bible in Mainz, Germany."
     },
     {
       "id": "purple-mc-001",
       "category": "purple",
       "difficulty": "easy",
-      "questionText": "Which studio produced the animated film \"Spirited Away\"?",
-      "answerText": "Studio Ghibli"
+      "questionText": "Which Pixar film follows a rat named Remy who dreams of becoming a chef in Paris?",
+      "answerText": "Ratatouille",
+      "tidbits": "Pixar animators consulted real French chefs, including Thomas Keller, to make the kitchen scenes authentic."
     },
     {
       "id": "purple-mc-002",
@@ -552,8 +559,9 @@
       "id": "purple-mc-003",
       "category": "purple",
       "difficulty": "hard",
-      "questionText": "In \"Spider-Man: Into the Spider-Verse\", what is Miles Morales's home dimension?",
-      "answerText": "Earth-1610"
+      "questionText": "In 'Spider-Man: Into the Spider-Verse,' what is the numerical designation of Miles Morales's home universe? A) Earth-616, B) Earth-1610, C) Earth-199999, D) Earth-928",
+      "answerText": "Earth-1610 (B)",
+      "tidbits": "Earth-1610 is a nod to Marvel's Ultimate Comics universe, where Miles Morales was first introduced in 2011."
     },
     {
       "id": "green-mc-001",
@@ -573,8 +581,9 @@
       "id": "green-mc-003",
       "category": "green",
       "difficulty": "medium",
-      "questionText": "What is the speed of light in a vacuum, approximately?",
-      "answerText": "300,000 km/s"
+      "questionText": "What is the approximate speed of light in a vacuum? A) 30,000 km/s, B) 150,000 km/s, C) 300,000 km/s, D) 1,000,000 km/s",
+      "answerText": "300,000 km/s (C)",
+      "tidbits": "More precisely, light travels at 299,792 kilometers per second—fast enough to circle Earth's equator 7.5 times in one second."
     },
     {
       "id": "orange-mc-001",
