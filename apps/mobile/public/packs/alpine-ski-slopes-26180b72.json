@@ -3,7 +3,7 @@
     "id": "26180b72-0e16-4850-8d8d-c021d1ed990c",
     "name": "Alpine Ski Slopes",
     "description": "60 questions about the ski slopes of Alpine Meadows and Squaw Valley (now Palisades Tahoe) — covering geography, history, culture, art, science, and racing.",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "author": "Trivial World Team",
     "createdAt": "2026-06-13T07:07:21.049Z",
     "updatedAt": "2026-06-14T12:00:00.000Z",
@@ -16,10 +16,10 @@
       "orange": 20
     },
     "totalQuestions": 120,
-    "checksum": "ef5c14435412c29b5e33c4a03753d410bb2cf9ae4553534fd5535949b2a825bd",
+    "checksum": "a5025088ee6b041d7f9952b11772a32ffed0321eee88760faf15eda6e356acb1",
     "schemaVersion": "1.0.0",
     "contentEncoding": "identity",
-    "size": 37188
+    "size": 39571
   },
   "questions": [
     {
@@ -34,7 +34,7 @@
       "id": "blue-002",
       "category": "blue",
       "difficulty": "easy",
-      "questionText": "What large alpine lake lies just a few miles east of Palisades Tahoe?",
+      "questionText": "What large alpine body of water straddling the California-Nevada border lies just east of Olympic Valley?",
       "answerText": "Lake Tahoe",
       "tidbits": "Chamonix hosted the first Winter Olympics in 1924, making it a historic landmark in alpine skiing history."
     },
@@ -50,7 +50,7 @@
       "id": "blue-004",
       "category": "blue",
       "difficulty": "medium",
-      "questionText": "What small town on the north shore of Lake Tahoe sits just a few miles from Palisades Tahoe?",
+      "questionText": "At the northwest outlet of North America's largest alpine lake, where the Truckee River begins, sits which unincorporated resort town?",
       "answerText": "Tahoe City",
       "tidbits": "Val Thorens in France is the highest ski resort in the Alps at 2,300 meters, with skiing possible into May."
     },
@@ -66,29 +66,30 @@
       "id": "blue-006",
       "category": "blue",
       "difficulty": "medium",
-      "questionText": "The valley in which Squaw Valley sits is drained by which creek that flows into the Truckee River?",
-      "answerText": "Squaw Creek"
+      "questionText": "Which iconic Sierra Nevada mountain pass carries Interstate 80 across the range just north of Palisades Tahoe?",
+      "answerText": "Donner Pass",
+      "tidbits": "Named for the ill-fated 1846-47 Donner Party, Donner Pass sits at 7,057 feet and averages over 400 inches of snow per winter."
     },
     {
       "id": "blue-007",
       "category": "blue",
       "difficulty": "medium",
-      "questionText": "Approximately how many acres of skiable terrain does Palisades Tahoe (both villages combined) offer?",
-      "answerText": "6,000 acres"
+      "questionText": "Approximately how many acres of skiable terrain does Palisades Tahoe (both villages combined) offer? A) 2,500 acres, B) 4,000 acres, C) 6,000 acres, D) 8,500 acres",
+      "answerText": "6,000 acres (C)"
     },
     {
       "id": "blue-008",
       "category": "blue",
       "difficulty": "hard",
-      "questionText": "What is the base elevation in feet at the Alpine Meadows village?",
-      "answerText": "6,835 feet"
+      "questionText": "What is the base elevation at the Alpine Meadows village? A) 5,400 feet, B) 6,835 feet, C) 7,950 feet, D) 8,600 feet",
+      "answerText": "6,835 feet (B)"
     },
     {
       "id": "blue-009",
       "category": "blue",
       "difficulty": "hard",
-      "questionText": "At roughly what elevation in feet does the summit of KT-22 chair at Palisades Tahoe sit?",
-      "answerText": "8,200 feet"
+      "questionText": "At roughly what elevation does the summit of the KT-22 chairlift at Palisades Tahoe sit? A) 7,100 feet, B) 8,200 feet, C) 9,400 feet, D) 10,300 feet",
+      "answerText": "8,200 feet (B)"
     },
     {
       "id": "blue-010",
@@ -108,7 +109,7 @@
       "id": "blue-012",
       "category": "blue",
       "difficulty": "easy",
-      "questionText": "What famous ski resort in Sun Valley is located in which US state?",
+      "questionText": "In which US state is the historic Sun Valley ski resort located?",
       "answerText": "Idaho"
     },
     {
@@ -122,14 +123,15 @@
       "id": "blue-014",
       "category": "blue",
       "difficulty": "medium",
-      "questionText": "What is the name of the high-speed gondola that connects the two base areas of Palisades Tahoe without requiring a car?",
-      "answerText": "Funitel"
+      "questionText": "What is the name of the 2.4-mile aerial lift opened in December 2022 that connects the Olympic Valley and Alpine Meadows base areas without requiring a car?",
+      "answerText": "Base to Base Gondola",
+      "tidbits": "The Base to Base Gondola takes about 16 minutes end-to-end and links all 6,000 acres of Palisades Tahoe's two mountains."
     },
     {
       "id": "blue-015",
       "category": "blue",
       "difficulty": "medium",
-      "questionText": "Which Austrian resort town, famous for the Hahnenkamm race, sits at the base of the Kitzbüheler Alps?",
+      "questionText": "Which Austrian resort town in Tyrol hosts the legendary Hahnenkamm downhill race on the Streif course every January?",
       "answerText": "Kitzbühel"
     },
     {
@@ -171,15 +173,15 @@
       "id": "pink-001",
       "category": "pink",
       "difficulty": "easy",
-      "questionText": "Which 1993 snowboard comedy film features the character Charles 'Chunk' Godfrey and was largely set at a ski resort?",
+      "questionText": "Which 1993 cult-classic ski drama follows two Detroit autoworkers, T.J. Burke and Dexter Rutecki, who move to Colorado to become ski instructors?",
       "answerText": "Aspen Extreme",
-      "tidbits": "The FIS Alpine Ski World Cup circuit was established in 1966 and features events across Europe, North America, and occasionally Asia."
+      "tidbits": "Directed by Patrick Hasburgh, Aspen Extreme became a beloved ski-bum classic thanks to its real Colorado powder footage and 1990s mountain culture."
     },
     {
       "id": "pink-002",
       "category": "pink",
       "difficulty": "easy",
-      "questionText": "What iconic 1998 snowboard trick competition at the Winter X Games made halfpipe a mainstream spectator sport?",
+      "questionText": "What U-shaped snow structure, originally adapted from skateboarding, became a headline Winter X Games and Olympic snowboarding event in 1998?",
       "answerText": "Halfpipe",
       "tidbits": "Lindsey Vonn holds the record for the most World Cup wins by a female alpine skier with 82 victories."
     },
@@ -187,9 +189,9 @@
       "id": "pink-003",
       "category": "pink",
       "difficulty": "easy",
-      "questionText": "Which legendary American skier nicknamed 'The Herminator' dominated World Cup racing in the late 1990s?",
+      "questionText": "Which legendary Austrian skier nicknamed 'The Herminator' dominated World Cup racing in the late 1990s?",
       "answerText": "Hermann Maier",
-      "tidbits": "Mikaela Shiffrin surpassed Ingemar Stenmark's all-time World Cup win record in 2023, earning over 90 victories."
+      "tidbits": "Maier famously survived a dramatic crash in the 1998 Nagano Olympic downhill before coming back days later to win gold in both the Super-G and Giant Slalom."
     },
     {
       "id": "pink-004",
@@ -211,8 +213,9 @@
       "id": "pink-006",
       "category": "pink",
       "difficulty": "medium",
-      "questionText": "Which Tahoe-area skier won back-to-back Olympic downhill golds in 2010 and 2014?",
-      "answerText": "Bode Miller"
+      "questionText": "Which American alpine ski racer, known for his aggressive style, won six Olympic medals including gold in the 2010 Super Combined?",
+      "answerText": "Bode Miller",
+      "tidbits": "New Hampshire-born Bode Miller is the most decorated male U.S. Olympic alpine skier in history, winning medals across three different Winter Games."
     },
     {
       "id": "pink-007",
@@ -253,8 +256,8 @@
       "id": "pink-012",
       "category": "pink",
       "difficulty": "easy",
-      "questionText": "What famous ski movie franchise, produced by Warren Miller, has released an annual film since 1949?",
-      "answerText": "Warren Miller Films"
+      "questionText": "Which pioneering ski filmmaker began releasing annual feature-length ski movies in 1949, creating a staple autumn tradition for skiers?",
+      "answerText": "Warren Miller"
     },
     {
       "id": "pink-013",
@@ -281,8 +284,9 @@
       "id": "pink-016",
       "category": "pink",
       "difficulty": "medium",
-      "questionText": "What famous beer brand sponsors the aprés-ski culture that became iconic at European resorts in the 1980s and 90s?",
-      "answerText": "Jägermeister"
+      "questionText": "What German herbal liqueur, served ice-cold in tiny green bottles, became synonymous with European après-ski parties?",
+      "answerText": "Jägermeister",
+      "tidbits": "Made from 56 herbs and spices, Jägermeister translates to 'hunting master' and became a fixture at alpine ski bars across Austria and Switzerland."
     },
     {
       "id": "pink-017",
@@ -332,9 +336,9 @@
       "id": "yellow-003",
       "category": "yellow",
       "difficulty": "easy",
-      "questionText": "In what decade was Alpine Meadows ski resort originally founded?",
-      "answerText": "1960s",
-      "tidbits": "Ski boots evolved from leather lace-up boots to the rigid plastic shell design in the 1960s, improving control significantly."
+      "questionText": "Which country is home to the world's oldest ski club, founded in 1861 in Trysil?",
+      "answerText": "Norway",
+      "tidbits": "Trysilgutten, founded in Norway in 1861, helped formalize ski jumping and cross-country racing as organized sports."
     },
     {
       "id": "yellow-004",
@@ -391,22 +395,22 @@
       "id": "yellow-011",
       "category": "yellow",
       "difficulty": "easy",
-      "questionText": "In what year did the first Winter Olympic Games take place in Chamonix, France?",
-      "answerText": "1924"
+      "questionText": "In what year did the first Winter Olympic Games take place in Chamonix, France? A) 1912, B) 1924, C) 1932, D) 1936",
+      "answerText": "1924 (B)"
     },
     {
       "id": "yellow-012",
       "category": "yellow",
       "difficulty": "easy",
-      "questionText": "What decade saw the invention of fiberglass skis, which largely replaced wooden skis for recreational use?",
-      "answerText": "1950s"
+      "questionText": "In which decade were fiberglass skis introduced, eventually replacing wooden skis for recreational use? A) 1930s, B) 1950s, C) 1970s, D) 1980s",
+      "answerText": "1950s (B)"
     },
     {
       "id": "yellow-013",
       "category": "yellow",
       "difficulty": "medium",
-      "questionText": "The FIS Alpine Ski World Cup tour was founded in which decade?",
-      "answerText": "1960s (1966)"
+      "questionText": "In what year was the FIS Alpine Ski World Cup tour founded? A) 1954, B) 1966, C) 1974, D) 1982",
+      "answerText": "1966 (B)"
     },
     {
       "id": "yellow-014",
@@ -419,49 +423,51 @@
       "id": "yellow-015",
       "category": "yellow",
       "difficulty": "medium",
-      "questionText": "What year did snowboarding debut as an official Olympic discipline at the Nagano Winter Games?",
-      "answerText": "1998"
+      "questionText": "In what year did snowboarding debut as an official Olympic discipline at the Nagano Winter Games? A) 1992, B) 1994, C) 1998, D) 2002",
+      "answerText": "1998 (C)"
     },
     {
       "id": "yellow-016",
       "category": "yellow",
       "difficulty": "medium",
-      "questionText": "The first rope tow ski lift in North America was installed in which decade?",
-      "answerText": "1930s (1934)"
+      "questionText": "In which decade was the first rope tow ski lift in North America installed? A) 1910s, B) 1930s, C) 1950s, D) 1960s",
+      "answerText": "1930s (B)"
     },
     {
       "id": "yellow-017",
       "category": "yellow",
       "difficulty": "hard",
-      "questionText": "What was the name of the company founded by Alex Cushing that originally built and operated Squaw Valley before it was sold?",
-      "answerText": "Squaw Valley Ski Corporation"
+      "questionText": "Which Harvard-educated lawyer and resort visionary took over development of Squaw Valley in 1949 and famously lobbied the IOC to win the 1960 Winter Olympics?",
+      "answerText": "Alex Cushing",
+      "tidbits": "Cushing stunned the ski world by winning the 1960 Winter Olympics bid when Squaw Valley still had only one chairlift and a single lodge."
     },
     {
       "id": "yellow-018",
       "category": "yellow",
       "difficulty": "hard",
-      "questionText": "In what year did Austria's Anton Seelos develop the parallel turn technique that transformed alpine skiing instruction?",
-      "answerText": "1930s"
+      "questionText": "In which decade did Austria's Anton Seelos develop the parallel turn technique that transformed alpine skiing instruction? A) 1910s, B) 1930s, C) 1950s, D) 1970s",
+      "answerText": "1930s (B)"
     },
     {
       "id": "yellow-019",
       "category": "yellow",
       "difficulty": "hard",
-      "questionText": "What Norwegian skier is credited as the father of modern alpine skiing, having developed the slalom race format in the 1920s?",
-      "answerText": "Arnold Lunn"
+      "questionText": "Which British mountaineer and writer is credited as the father of modern alpine ski racing, having invented the modern slalom format in 1922?",
+      "answerText": "Sir Arnold Lunn",
+      "tidbits": "Lunn set the first modern slalom course in Mürren, Switzerland in 1922 and later helped establish the Arlberg-Kandahar race."
     },
     {
       "id": "yellow-020",
       "category": "yellow",
       "difficulty": "medium",
-      "questionText": "In what decade did snowmaking technology first become widely used at commercial ski resorts in North America?",
-      "answerText": "1950s"
+      "questionText": "In which decade did snowmaking technology first become widely used at commercial ski resorts in North America? A) 1930s, B) 1950s, C) 1970s, D) 1980s",
+      "answerText": "1950s (B)"
     },
     {
       "id": "purple-001",
       "category": "purple",
       "difficulty": "easy",
-      "questionText": "What iconic style of illustrated resort map, showing a bird's-eye perspective of the mountain with labeled runs, is called a what?",
+      "questionText": "What pocket-sized illustrated guide handed out at ski resorts shows every run, lift, and difficulty rating on the mountain?",
       "answerText": "Trail map",
       "tidbits": "The iconic bright colors of ski gear emerged in the 1980s when synthetic materials replaced wool and made bold dyeing easy."
     },
@@ -493,7 +499,7 @@
       "id": "purple-005",
       "category": "purple",
       "difficulty": "medium",
-      "questionText": "The official Palisades Tahoe trail map uses an oblique aerial illustration style. What term describes this artistic bird's-eye mountain perspective technique?",
+      "questionText": "What term describes the wide-angle, bird's-eye illustrated mountain perspective used on classic ski resort guides?",
       "answerText": "Panoramic map",
       "tidbits": "Modern ski helmets meet EN 1077 or ASTM F2040 safety standards and are designed to absorb impact at speeds up to 25 mph."
     },
@@ -522,22 +528,22 @@
       "id": "purple-009",
       "category": "purple",
       "difficulty": "hard",
-      "questionText": "The famous illustrated trail maps of many Western ski resorts were produced for decades by which artist collective based in Colorado?",
+      "questionText": "The famous hand-painted trail maps of hundreds of North American ski resorts were created for decades by which Colorado-based illustrator?",
       "answerText": "James Niehues"
     },
     {
       "id": "purple-010",
       "category": "purple",
       "difficulty": "hard",
-      "questionText": "What photographic technique — using a long focal length lens to compress the apparent distance between ski runs — is commonly used in resort promotional photography?",
+      "questionText": "What visual effect occurs when a ski photographer uses a long focal-length lens, making distant peaks appear dramatically closer to the skier?",
       "answerText": "Telephoto compression"
     },
     {
       "id": "purple-011",
       "category": "purple",
       "difficulty": "easy",
-      "questionText": "What bright, one-piece ski outfit popular in the 1980s was named after a colorful style of competition wear?",
-      "answerText": "Ski suit (one-piece)"
+      "questionText": "What colorful, full-body 1980s slope garment combined jacket and pants into a single zipped piece?",
+      "answerText": "One-piece ski suit"
     },
     {
       "id": "purple-012",
@@ -564,7 +570,7 @@
       "id": "purple-015",
       "category": "purple",
       "difficulty": "medium",
-      "questionText": "What type of art installation, featuring snow sculptures and ice carvings, is often featured at winter mountain resort festivals?",
+      "questionText": "What cold-weather art form uses chainsaws and chisels to shape massive frozen blocks into translucent centerpieces at winter resort festivals?",
       "answerText": "Ice sculpture"
     },
     {
@@ -606,7 +612,7 @@
       "id": "green-001",
       "category": "green",
       "difficulty": "easy",
-      "questionText": "What type of mechanical lift carries skiers up a mountain while they sit in chairs hanging from a moving cable?",
+      "questionText": "What overhead cableway transports skiers up a mountain on suspended open-air benches?",
       "answerText": "Chairlift",
       "tidbits": "At high speeds, alpine skiers generate G-forces in turns similar to those experienced by fighter jet pilots — up to 3G."
     },
@@ -622,46 +628,47 @@
       "id": "green-003",
       "category": "green",
       "difficulty": "easy",
-      "questionText": "What is the term for artificially produced snow blown onto ski slopes using machines?",
-      "answerText": "Man-made snow",
-      "tidbits": "Modern carbon-fiber ski poles are engineered to flex slightly on impact, reducing wrist strain during high-speed turns."
+      "questionText": "What device sprays high-pressure atomized water into sub-freezing air to blanket ski runs when natural storms fall short?",
+      "answerText": "Snow gun (or snowmaking cannon)",
+      "tidbits": "Modern fan guns and lance guns can convert hundreds of gallons of water per minute into dry powder when humidity and temperatures cooperate."
     },
     {
       "id": "green-004",
       "category": "green",
       "difficulty": "medium",
-      "questionText": "What explosive device is commonly used by ski patrol to trigger controlled avalanche releases before the slopes open?",
-      "answerText": "Avalanche bomb",
+      "questionText": "What nickname do ski patrollers use for the hand-thrown explosive charges deployed before opening to trigger unstable snowpacks safely?",
+      "answerText": "Avalanche bomb (or hand charge)",
       "tidbits": "Altitude sickness can affect skiers above 2,500 meters — symptoms include headache, nausea, and fatigue."
     },
     {
       "id": "green-005",
       "category": "green",
       "difficulty": "medium",
-      "questionText": "What is the name of the system installed on ski boots and bindings that releases the boot during a fall to prevent leg fractures?",
-      "answerText": "Safety binding",
+      "questionText": "What spring-loaded mechanism attaches a skier's boot to the ski and releases under excess torque to help prevent leg fractures?",
+      "answerText": "Release binding (or safety binding)",
       "tidbits": "UV radiation increases about 10–12% for every 1,000 meters of elevation, making sunscreen essential on ski slopes."
     },
     {
       "id": "green-006",
       "category": "green",
       "difficulty": "medium",
-      "questionText": "What type of high-speed enclosed gondola system connects the two Palisades Tahoe base areas — replacing the need to drive between resorts?",
-      "answerText": "Funitel"
+      "questionText": "What type of dual-haul-rope aerial gondola, famously used at Palisades Tahoe to reach Gold Coast in high winds, resists swaying better than a single-cable lift?",
+      "answerText": "Funitel",
+      "tidbits": "Palisades Tahoe's Funitel, opened in 1998, was the first of its kind in North America and can operate in winds up to 60+ mph."
     },
     {
       "id": "green-007",
       "category": "green",
       "difficulty": "medium",
-      "questionText": "Snowmaking guns mix compressed air with water to produce snow. What minimum temperature in Fahrenheit is typically required for snowmaking to work?",
-      "answerText": "28°F"
+      "questionText": "What wet-bulb temperature threshold in Fahrenheit is generally needed for standard resort snowmaking guns to produce snow? A) 15°F, B) 28°F, C) 35°F, D) 40°F",
+      "answerText": "28°F (B)"
     },
     {
       "id": "green-008",
       "category": "green",
       "difficulty": "hard",
-      "questionText": "What is the term for the specific type of persistent weak layer in a snowpack — a faceted crystal layer — that creates high avalanche danger days after a storm?",
-      "answerText": "Faceted snow"
+      "questionText": "What do avalanche forecasters call the loose, sugary, angular snow crystals that form a persistent weak layer deep inside a snowpack?",
+      "answerText": "Depth hoar (or faceted snow)"
     },
     {
       "id": "green-009",
@@ -674,7 +681,7 @@
       "id": "green-010",
       "category": "green",
       "difficulty": "hard",
-      "questionText": "What is the scientific term for the density measurement of snow — grams per cubic centimeter — that ski patrol uses to assess avalanche potential?",
+      "questionText": "What physical property—expressed in kilograms per cubic meter—determines whether fresh powder feels like light 'champagne' or heavy 'Sierra cement'?",
       "answerText": "Snow density"
     },
     {
@@ -695,7 +702,7 @@
       "id": "green-013",
       "category": "green",
       "difficulty": "medium",
-      "questionText": "Why do modern skis have a curved shape — wider at the tip and tail and narrower at the middle — called a what?",
+      "questionText": "What is the term for the hourglass-like inward curve along the edges of a modern ski that helps it carve smooth turns?",
       "answerText": "Sidecut"
     },
     {
@@ -723,8 +730,8 @@
       "id": "green-017",
       "category": "green",
       "difficulty": "hard",
-      "questionText": "What is the Bernoulli effect, and how does it create lift in aerodynamic speed suits worn by ski racers?",
-      "answerText": "Faster airflow over a curved surface creates lower pressure, generating upward or forward lift"
+      "questionText": "How does the Bernoulli effect explain aerodynamic lift over a curved surface?",
+      "answerText": "Faster airflow over a curved surface creates lower pressure, generating lift"
     },
     {
       "id": "green-018",
@@ -737,8 +744,9 @@
       "id": "green-019",
       "category": "green",
       "difficulty": "hard",
-      "questionText": "What type of avalanche is most dangerous to skiers — a slab avalanche or a loose snow avalanche — and why?",
-      "answerText": "Slab avalanche — it releases as a cohesive block and travels faster with far more destructive mass"
+      "questionText": "Which type of avalanche—slab or loose snow—accounts for the vast majority of backcountry skiing fatalities?",
+      "answerText": "Slab avalanche",
+      "tidbits": "Slab avalanches release as a cohesive block of snow that fractures across a weak layer and accelerates rapidly with massive destructive force."
     },
     {
       "id": "green-020",
@@ -751,7 +759,7 @@
       "id": "orange-001",
       "category": "orange",
       "difficulty": "easy",
-      "questionText": "What is the famous expert chairlift and run at Palisades Tahoe known for steep, ungroomed terrain — abbreviated KT?",
+      "questionText": "Which legendary expert chairlift at Palisades Tahoe is often nicknamed 'The Mothership' for its steep, ungroomed big-mountain terrain?",
       "answerText": "KT-22",
       "tidbits": "The downhill event is the fastest alpine skiing discipline, with top racers exceeding 150 km/h (93 mph)."
     },
@@ -783,9 +791,9 @@
       "id": "orange-005",
       "category": "orange",
       "difficulty": "medium",
-      "questionText": "KT-22 at Palisades Tahoe is named for how many kick turns a pioneer skier needed to descend the face. How many kick turns gave the run its name?",
-      "answerText": "22",
-      "tidbits": "Ski racing suits are aerodynamically tested in wind tunnels and can shave tenths of a second off race times."
+      "questionText": "Why is Palisades Tahoe's famous KT-22 peak named after the number 22?",
+      "answerText": "Pioneer skier Sandy Poulsen needed 22 kick turns to descend its steep face",
+      "tidbits": "Sandy Poulsen, wife of co-founder Wayne Poulsen, skied the intimidating face in the 1940s and counted 22 kick turns on her way down."
     },
     {
       "id": "orange-006",
@@ -840,8 +848,8 @@
       "id": "orange-013",
       "category": "orange",
       "difficulty": "medium",
-      "questionText": "In giant slalom racing, approximately how wide are the gates that racers must pass through?",
-      "answerText": "4 to 8 meters"
+      "questionText": "In giant slalom racing, approximately how wide are the gates that racers must pass through? A) 1 to 2 meters, B) 4 to 8 meters, C) 12 to 16 meters, D) 20 to 25 meters",
+      "answerText": "4 to 8 meters (B)"
     },
     {
       "id": "orange-014",
@@ -868,29 +876,30 @@
       "id": "orange-017",
       "category": "orange",
       "difficulty": "hard",
-      "questionText": "What is the maximum allowable gate interval in a standard FIS downhill course measured in vertical meters?",
-      "answerText": "8 meters"
+      "questionText": "What is the minimum width of a gate in a standard FIS downhill race? A) 4 meters, B) 8 meters, C) 15 meters, D) 25 meters",
+      "answerText": "8 meters (B)",
+      "tidbits": "Because downhill racers exceed 80 mph, FIS rules mandate at least 8 meters of gate width for safety and line choice."
     },
     {
       "id": "orange-018",
       "category": "orange",
       "difficulty": "hard",
-      "questionText": "In super-G racing, approximately how many gates are set on a typical men's World Cup course?",
-      "answerText": "35 to 65 gates"
+      "questionText": "In super-G racing, approximately how many gates are set on a typical men's World Cup course? A) 10 to 20, B) 35 to 65, C) 90 to 120, D) 150 to 200",
+      "answerText": "35 to 65 gates (B)"
     },
     {
       "id": "orange-019",
       "category": "orange",
       "difficulty": "hard",
-      "questionText": "What is the term for the racing technique where a skier crouches low in a tuck position to minimize wind resistance at high speed?",
-      "answerText": "Egg position (or tuck)"
+      "questionText": "What aerodynamic racing posture—named after an oval food—involves crouching compactly with poles held under the arms to cut wind drag?",
+      "answerText": "Egg position (or aerodynamic tuck)"
     },
     {
       "id": "orange-020",
       "category": "orange",
       "difficulty": "medium",
-      "questionText": "What is the name of the Freeride World Tour event held annually at Palisades Tahoe, where athletes ski unmarked big-mountain terrain?",
-      "answerText": "Palisades Tahoe Freeride"
+      "questionText": "Which international big-mountain skiing and snowboarding circuit stages an annual competition on unmarked cliff-lined terrain at Palisades Tahoe?",
+      "answerText": "Freeride World Tour"
     }
   ],
   "checksum": "ef5c14435412c29b5e33c4a03753d410bb2cf9ae4553534fd5535949b2a825bd",

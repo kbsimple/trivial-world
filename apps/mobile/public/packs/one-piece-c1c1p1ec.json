@@ -3,7 +3,7 @@
     "id": "a67c891c-63b9-4e20-b04b-c651ea0c60c7",
     "name": "One Piece",
     "description": "Test your knowledge of the One Piece TV anime — Devil Fruits, Haki, crew members, islands, and the quest for the legendary treasure.",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "author": "Trivial World Team",
     "createdAt": "2026-06-13T00:00:00.000Z",
     "updatedAt": "2026-06-13T00:00:00.000Z",
@@ -16,10 +16,10 @@
       "orange": 10
     },
     "totalQuestions": 60,
-    "checksum": "8301d919b93ad7526775051ad16fc0e3919f92376b452d5813660601c93803ca",
+    "checksum": "40c698e1b56b4253ebfd5c86820dcbcf3579d2176acc8ac3967cf71cc6f85259",
     "schemaVersion": "1.0.0",
     "contentEncoding": "identity",
-    "size": 46054
+    "size": 31966
   },
   "questions": [
     {
@@ -82,7 +82,7 @@
       "id": "blue-op-008",
       "category": "blue",
       "difficulty": "hard",
-      "questionText": "The Grand Line is split into two halves by Reverse Mountain. What are the two halves officially called?",
+      "questionText": "The Grand Line is divided into two halves by the Red Line. What are those two halves officially called?",
       "answerText": "Paradise (first half) and the New World (second half)",
       "tidbits": "The first half is nicknamed \"Paradise\" — sardonically, since it's already brutal — while the second half is the New World, controlled by the Four Emperors and so extreme that even pirates who conquered Paradise often fail to survive it."
     },
@@ -122,8 +122,8 @@
       "id": "pink-op-003",
       "category": "pink",
       "difficulty": "easy",
-      "questionText": "Netflix released a live-action One Piece adaptation. In what year did Season 1 premiere on the platform?",
-      "answerText": "2023 (August 31, 2023)",
+      "questionText": "In what year did Season 1 of Netflix's live-action One Piece adaptation premiere? A) 2021, B) 2022, C) 2023, D) 2024",
+      "answerText": "2023 (C)",
       "tidbits": "Sanji's dream of finding the All Blue (a sea where all four oceans meet) mirrors his identity as a chef — a place with every ingredient."
     },
     {
@@ -202,9 +202,9 @@
       "id": "yellow-op-003",
       "category": "yellow",
       "difficulty": "easy",
-      "questionText": "Portgas D. Ace is Luffy's adopted older brother and the biological son of which legendary pirate?",
-      "answerText": "Gol D. Roger (the Pirate King)",
-      "tidbits": "Dressrosa was the longest arc in One Piece at the time of its airing, spanning over 100 anime episodes."
+      "questionText": "Which former Warlord of the Sea and captain of the Heart Pirates forms a pivotal pirate alliance with Luffy in the New World?",
+      "answerText": "Trafalgar D. Water Law",
+      "tidbits": "Wielding the Ope Ope no Mi, Law teamed up with Luffy on Punk Hazard with the goal of taking down Emperor Kaido."
     },
     {
       "id": "yellow-op-004",
@@ -242,9 +242,9 @@
       "id": "yellow-op-008",
       "category": "yellow",
       "difficulty": "hard",
-      "questionText": "One Piece is often cited as one of the longest-running manga with no hiatus. Approximately how many consecutive years has the manga serialized without a break (as of 2025)? A) 15 years  B) 20 years  C) 25+ years  D) 30 years",
-      "answerText": "25+ years (C) — running since July 1997",
-      "tidbits": "While Oda has taken short health breaks in recent years, One Piece has never gone on a prolonged hiatus like Hunter x Hunter — Oda reportedly slept only 3 hours per night for much of the series to maintain that consistency."
+      "questionText": "What was the title of Eiichiro Oda's 1996 prototype one-shot manga that introduced an early version of Monkey D. Luffy?",
+      "answerText": "Romance Dawn",
+      "tidbits": "Oda actually drew two separate 'Romance Dawn' one-shots in 1996 before launching One Piece in Weekly Shonen Jump in July 1997—and used the same title for Chapter 1."
     },
     {
       "id": "yellow-op-009",
@@ -258,7 +258,7 @@
       "id": "yellow-op-010",
       "category": "yellow",
       "difficulty": "hard",
-      "questionText": "Which Roger Pirate crew member — nicknamed 'Crocus' — served as ship doctor on the Going Merry equivalent for Roger's crew, and later becomes a lighthouse keeper at the Twin Capes entrance to the Grand Line?",
+      "questionText": "Which former Roger Pirates ship doctor later became the lighthouse keeper at Twin Capes at the entrance to the Grand Line, living inside the whale Laboon?",
       "answerText": "Crocus (Dr. Crocus)",
       "tidbits": "Crocus kept Roger alive despite his terminal illness long enough to reach Laugh Tale, then took the solitary post of lighthouse keeper at the Grand Line's entrance — quietly waiting to see if a crew worthy of Roger would eventually pass through."
     },
@@ -266,9 +266,9 @@
       "id": "purple-op-001",
       "category": "purple",
       "difficulty": "easy",
-      "questionText": "What studio has animated every episode of the One Piece anime since its debut in 1999?",
-      "answerText": "Toei Animation",
-      "tidbits": "Eiichiro Oda has said One Piece will end within a few more years, as he has the final chapter already planned out."
+      "questionText": "What iconic piece of headgear—originally gifted to him by Red-Haired Shanks—is Monkey D. Luffy's signature trademark?",
+      "answerText": "His straw hat",
+      "tidbits": "Before Shanks owned it, the straw hat belonged to Gol D. Roger himself, making it a symbol passed down across pirate eras."
     },
     {
       "id": "purple-op-002",
@@ -322,7 +322,7 @@
       "id": "purple-op-008",
       "category": "purple",
       "difficulty": "hard",
-      "questionText": "What visual technique, borrowed from retro animation history, did Toei animators specifically employ in the Gear Fifth sequence of Episode 1071 to match Luffy's 'Nika' cartoon-god powers?",
+      "questionText": "What visual technique, borrowed from retro animation history, did Toei animators specifically employ in the Gear Fifth sequence of Episode 1071 to match Luffy's cartoon-like awakened powers?",
       "answerText": "Classic Western cartoon (Looney Tunes-style) rubber hose animation and physics-defying slapstick visual gags",
       "tidbits": "The animators of Episode 1071 deliberately invoked 1940s–1960s American cartoon physics — flattening, impossible stretching, comedic chaos — because Luffy's Nika form is literally described as bringing \"the freedom of a cartoon,\" making the art style itself part of the storytelling."
     },
@@ -338,8 +338,8 @@
       "id": "purple-op-010",
       "category": "purple",
       "difficulty": "medium",
-      "questionText": "What is the name of the first ship used by the Straw Hat Pirates, and what famous send-off does it receive at the end of the Water 7 arc?",
-      "answerText": "The Going Merry — it receives a Viking funeral (set ablaze and allowed to sink peacefully into the sea)",
+      "questionText": "What was the name of the Straw Hat Pirates' original ship before the Thousand Sunny?",
+      "answerText": "The Going Merry",
       "tidbits": "The Going Merry's farewell in episode 312 is considered one of the most emotionally devastating moments in anime history — the ship had developed a spirit and appeared in Luffy's vision to thank the crew, set to a beautiful score that is regularly cited in discussions of anime's most tear-inducing scenes."
     },
     {
@@ -394,8 +394,8 @@
       "id": "green-op-007",
       "category": "green",
       "difficulty": "medium",
-      "questionText": "The Thousand Sunny, the Straw Hats' second ship, features a special emergency escape system. What is it called and how does it work?",
-      "answerText": "Coup de Burst — a cannon system that fires a massive burst of air propulsion, launching the ship a significant distance in an instant for emergency escape",
+      "questionText": "What is the name of the Thousand Sunny's cola-powered emergency air-cannon system that launches the ship roughly one kilometer through the air?",
+      "answerText": "Coup de Burst",
       "tidbits": "The Coup de Burst can only be used a limited number of times before its gas barrels need refilling — making it a last resort that Franky deliberately designed for situations where the crew must escape a superior force."
     },
     {
@@ -410,16 +410,16 @@
       "id": "green-op-009",
       "category": "green",
       "difficulty": "hard",
-      "questionText": "The Poneglyphs are indestructible stone tablets written in an ancient script. Only one character among the Straw Hats can read them. Who is it and why is this ability so dangerous to the World Government?",
-      "answerText": "Nico Robin — she can read the Poneglyph script, which reveals the history of the Void Century the World Government has suppressed. This makes her a direct threat to their version of history and their…",
+      "questionText": "Which member of the Straw Hat Pirates is the only crewmate capable of reading the ancient Poneglyphs?",
+      "answerText": "Nico Robin",
       "tidbits": "Robin's ability to read Poneglyphs is why the World Government has hunted her since age eight — they destroyed her homeland Ohara and massacred its scholars to eliminate that knowledge, making Robin the sole survivor of a genocide over literacy."
     },
     {
       "id": "green-op-010",
       "category": "green",
       "difficulty": "hard",
-      "questionText": "Luffy's Gear transformations escalate his power at the cost of physical drawbacks. What is the notable physical cost of using Gear Second, and what is Gear Third's drawback?",
-      "answerText": "Gear Second burns through the body's energy reserves rapidly — it shortened Luffy's lifespan with early use. Gear Third (bone inflation) originally caused Luffy to temporarily shrink to chibi size af…",
+      "questionText": "Early in the series, what comedic physical drawback immediately affected Luffy after using Gear Third's bone-inflation technique?",
+      "answerText": "He temporarily shrank into a tiny chibi-sized version of himself",
       "tidbits": "Gear Second supercharges Luffy's blood circulation to engine-like speed — originally shortening his lifespan. The post-timeskip versions of both techniques dropped their old drawbacks as Luffy's stronger physique absorbed them, reflecting Oda's deliberate design of earned, consequence-driven power-ups."
     },
     {
@@ -458,8 +458,8 @@
       "id": "orange-op-005",
       "category": "orange",
       "difficulty": "medium",
-      "questionText": "One Piece Odyssey (2023) is a turn-based RPG set in which type of world that recreates famous One Piece arcs from the crew's memories?",
-      "answerText": "A virtual memory world — the crew is transported to 'Memoria,' a reconstructed version of past adventures including Alabasta, Water 7, and Marineford",
+      "questionText": "In the 2023 turn-based RPG One Piece Odyssey, what is the name of the reconstructed memory world where the Straw Hats revisit arcs like Alabasta and Marineford?",
+      "answerText": "Memoria",
       "tidbits": "Brook's violin and music abilities are not just for entertainment — sound-based attacks are a core part of his combat style."
     },
     {
@@ -498,8 +498,8 @@
       "id": "orange-op-010",
       "category": "orange",
       "difficulty": "hard",
-      "questionText": "Whitebeard's famous declaration at Marineford — 'ONE PIECE IS REAL!' — came moments before his death. How many wounds did Whitebeard receive during the battle, according to the official count given by the narrator?",
-      "answerText": "267 sword wounds, 152 gunshot wounds, and 46 cannonball injuries — yet he never received a single wound on his back (he never retreated or turned his back on an enemy)",
+      "questionText": "At the end of the Marineford War, after enduring hundreds of sword, bullet, and cannonball wounds, what remarkable detail does the narrator emphasize about Whitebeard's back?",
+      "answerText": "He did not have a single scar or wound of retreat on his back",
       "tidbits": "The detail that Whitebeard never had a wound on his back is one of the most celebrated character-defining moments in One Piece — despite being terminally ill and outnumbered, Edward Newgate died standing upright, facing his enemies, and the narrator's wound count transforms his death into a statistical testament to his impossible will."
     }
   ],

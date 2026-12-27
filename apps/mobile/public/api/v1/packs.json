@@ -76,7 +76,7 @@
       "id": "26180b72-0e16-4850-8d8d-c021d1ed990c",
       "name": "Alpine Ski Slopes",
       "author": "Trivial World Team",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "totalQuestions": 120,
       "categoryCounts": {
         "blue": 20,
@@ -87,8 +87,8 @@
         "orange": 20
       },
       "downloadUrl": "https://trivial-world.netlify.app/packs/alpine-ski-slopes-26180b72.json",
-      "checksum": "ef5c14435412c29b5e33c4a03753d410bb2cf9ae4553534fd5535949b2a825bd",
-      "size": 37188
+      "checksum": "a5025088ee6b041d7f9952b11772a32ffed0321eee88760faf15eda6e356acb1",
+      "size": 39571
     },
     {
       "id": "4b4b6cea-8c58-4eab-b261-46bfb54e8fde",
@@ -130,7 +130,7 @@
       "id": "a67c891c-63b9-4e20-b04b-c651ea0c60c7",
       "name": "One Piece",
       "author": "Trivial World Team",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "totalQuestions": 60,
       "categoryCounts": {
         "blue": 10,
@@ -141,15 +141,15 @@
         "orange": 10
       },
       "downloadUrl": "https://trivial-world.netlify.app/packs/one-piece-c1c1p1ec.json",
-      "checksum": "73147989a085292b35866e9924fbc784f08a7c22e052710713b95927d9b5cd10",
-      "size": 36236
+      "checksum": "40c698e1b56b4253ebfd5c86820dcbcf3579d2176acc8ac3967cf71cc6f85259",
+      "size": 31966
     },
     {
       "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
       "name": "5th Grade School Curriculum",
-      "description": "Test your knowledge of what every 5th grader should know \u2014 from world geography and American history to science, art, and sports.",
+      "description": "Test your knowledge of what every 5th grader should know — from world geography and American history to science, art, and sports.",
       "author": "Trivial World Team",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "totalQuestions": 120,
       "categoryCounts": {
         "blue": 20,
@@ -160,15 +160,15 @@
         "orange": 20
       },
       "downloadUrl": "https://trivial-world.netlify.app/packs/5th-grade-grade-school-curriculum-a1b2c3d4.json",
-      "checksum": "d4d85b9dfa2f699bba3f80df8d6a25cf51b0a93cc799a51d3f84e5b9b0e66626",
-      "size": 29641
+      "checksum": "d72377948c00ee81fe5d88e44182264f7fbddd42c370b81438fe6ec18b74bfed",
+      "size": 31840
     },
     {
       "id": "b2c3d4e5-f6a7-8901-bcde-f12345678901",
       "name": "7th Grade School Curriculum",
       "description": "Middle school knowledge challenge covering world history, science, literature, health, and the arts for 7th graders.",
       "author": "Trivial World Team",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "totalQuestions": 120,
       "categoryCounts": {
         "blue": 20,
@@ -179,8 +179,8 @@
         "orange": 20
       },
       "downloadUrl": "https://trivial-world.netlify.app/packs/7th-grade-grade-school-curriculum-b2c3d4e5.json",
-      "checksum": "846c6f98c457679e2c5e00bf3f10754ae941c9d10c53e57cc9493702c8aa2574",
-      "size": 31271
+      "checksum": "7342b1603ccf9712bc5ffb3d6c528b67720d54feed697c1b0cde08a50fed26cf",
+      "size": 32966
     },
     {
       "id": "82f85560-669b-464c-b881-67eaba74af95",
@@ -204,7 +204,7 @@
     {
       "id": "da9bf323-fbc5-4fd3-b79b-11739e359af4",
       "name": "Fundamentals of Exercise, Nutrition, and Health",
-      "description": "From macronutrients and muscle anatomy to athletic performance and wellness culture \u2014 a deep dive into health science.",
+      "description": "From macronutrients and muscle anatomy to athletic performance and wellness culture — a deep dive into health science.",
       "author": "Trivial World Team",
       "version": "1.0.0",
       "totalQuestions": 60,
@@ -242,7 +242,7 @@
     {
       "id": "0c3ee36e-f0b0-4dd9-918a-b47d39529834",
       "name": "UND Football (96 - 00)",
-      "description": "Questions about the Notre Dame Fighting Irish football program from 1996 to 2000 \u2014 coaches, players, rivalries, season records, traditions, and bowl games.",
+      "description": "Questions about the Notre Dame Fighting Irish football program from 1996 to 2000 — coaches, players, rivalries, season records, traditions, and bowl games.",
       "author": "Trivial World Team",
       "version": "1.0.0",
       "totalQuestions": 60,
@@ -299,9 +299,9 @@
     {
       "id": "7ccccf32-8a20-4bc4-bab2-9dbe4d9c399e",
       "name": "Harry Potter",
-      "description": "Questions spanning all seven books and eight films \u2014 spells, characters, magical creatures, Hogwarts lore, Quidditch, and the wizarding world.",
+      "description": "Questions spanning all seven books and eight films — spells, characters, magical creatures, Hogwarts lore, Quidditch, and the wizarding world.",
       "author": "Trivial World Team",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "totalQuestions": 60,
       "categoryCounts": {
         "blue": 10,
@@ -312,13 +312,13 @@
         "orange": 10
       },
       "downloadUrl": "https://trivial-world.netlify.app/packs/harry-potter-7ccccf32.json",
-      "checksum": "26f79f2c72ca8c4fb6f6bfda7489fb1c903a334eef630acbd8ea42ef2c474062",
-      "size": 24475
+      "checksum": "e44cec098b1c52a42cb2d23232f14981967e11fb09de33b3b6141a61f38eb45d",
+      "size": 24743
     },
     {
       "id": "75e63a07-1901-40b7-937c-4fa19f63dcb3",
       "name": "American History (1800s)",
-      "description": "The century that defined the United States \u2014 westward expansion, the Civil War, Reconstruction, industrialization, and the era of robber barons and reform.",
+      "description": "The century that defined the United States — westward expansion, the Civil War, Reconstruction, industrialization, and the era of robber barons and reform.",
       "author": "Trivial World Team",
       "version": "1.0.0",
       "totalQuestions": 60,
@@ -337,7 +337,7 @@
     {
       "id": "8a547a65-eeb0-46e2-be73-c35e07983a82",
       "name": "NBA Basketball (2020s)",
-      "description": "The modern NBA from 2020 to today \u2014 championships, MVP awards, record-breakers, draft classes, and the biggest stars of the decade.",
+      "description": "The modern NBA from 2020 to today — championships, MVP awards, record-breakers, draft classes, and the biggest stars of the decade.",
       "author": "Trivial World Team",
       "version": "1.0.0",
       "totalQuestions": 60,
@@ -356,7 +356,7 @@
     {
       "id": "02e00d9b-ad50-49c6-bb14-5953efdcda9c",
       "name": "Food Cuisines",
-      "description": "120 questions about world food cuisines \u2014 covering geography, culture, history, cooking techniques, ingredients, and iconic dishes from around the globe.",
+      "description": "120 questions about world food cuisines — covering geography, culture, history, cooking techniques, ingredients, and iconic dishes from around the globe.",
       "author": "Trivial World Team",
       "version": "1.0.0",
       "totalQuestions": 120,
@@ -375,7 +375,7 @@
     {
       "id": "f9a33f02-30d6-4d0f-8d28-df63da6fa96c",
       "name": "Video Games (MKW, Minecraft, BSs)",
-      "description": "120 questions about Mario Kart World (Nintendo Switch 2), Minecraft, and Brawl Stars \u2014 covering characters, maps, mechanics, lore, history, and competitive play.",
+      "description": "120 questions about Mario Kart World (Nintendo Switch 2), Minecraft, and Brawl Stars — covering characters, maps, mechanics, lore, history, and competitive play.",
       "author": "Trivial World Team",
       "version": "1.0.0",
       "totalQuestions": 120,
@@ -394,7 +394,7 @@
     {
       "id": "3a2c7b19-e559-41ff-94e0-ee85aa8df5da",
       "name": "Mind Teasers",
-      "description": "120 short riddles and lateral thinking puzzles that test logic, wordplay, pattern recognition, and creative reasoning \u2014 from classic brain teasers to surprising gotchas.",
+      "description": "120 short riddles and lateral thinking puzzles that test logic, wordplay, pattern recognition, and creative reasoning — from classic brain teasers to surprising gotchas.",
       "author": "Trivial World Team",
       "version": "1.0.0",
       "totalQuestions": 120,
@@ -413,7 +413,7 @@
     {
       "id": "25837339-83dc-41b7-9749-bd32cc1d8683",
       "name": "Groaner Jokes",
-      "description": "120 puns and dad jokes \u2014 20 per category \u2014 where the conductor reads the setup and players must deliver the punchline without laughing.",
+      "description": "120 puns and dad jokes — 20 per category — where the conductor reads the setup and players must deliver the punchline without laughing.",
       "author": "Trivial World Team",
       "version": "1.0.0",
       "totalQuestions": 120,
@@ -431,8 +431,8 @@
     },
     {
       "id": "597a6b21-26c6-4622-a53f-3a566b708d7f",
-      "name": "Who Said It \u2014 Life Wisdom",
-      "description": "120 multiple-choice quotes from history's greatest minds \u2014 philosophers, scientists, artists, athletes, and leaders. Read the quote; name the source.",
+      "name": "Who Said It — Life Wisdom",
+      "description": "120 multiple-choice quotes from history's greatest minds — philosophers, scientists, artists, athletes, and leaders. Read the quote; name the source.",
       "author": "Trivial World Team",
       "version": "1.0.0",
       "totalQuestions": 120,
@@ -453,7 +453,7 @@
       "name": "Life Skills for Teen Guys",
       "description": "Practical know-how for teen guys, from navigation, safety, and money to online smarts, style, health, fitness, and sportsmanship.",
       "author": "Trivial World Team",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "totalQuestions": 90,
       "categoryCounts": {
         "blue": 15,
@@ -464,15 +464,15 @@
         "orange": 15
       },
       "downloadUrl": "https://trivial-world.netlify.app/packs/life-skills-for-teen-guys-0a79c5cf.json",
-      "checksum": "398d92206990d2f2f0cab73ce6ef00b2ca947a3ddf4eac234cef317e29a44a5c",
-      "size": 22919
+      "checksum": "cda6a83debdb85d8efa67a0138d06e441fd3153c7235081f947a5138a9657fa5",
+      "size": 23493
     },
     {
       "id": "01f67733-84bf-4778-8f8c-faa31285d87b",
       "name": "Mainstream Media Manipulation",
-      "description": "How headlines, framing, omissions, visuals, and algorithms shape public perception\u2014from selective edits and misleading stats to access journalism and viral narratives.",
+      "description": "How headlines, framing, omissions, visuals, and algorithms shape public perception—from selective edits and misleading stats to access journalism and viral narratives.",
       "author": "Trivial World Team",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "totalQuestions": 60,
       "categoryCounts": {
         "blue": 10,
@@ -483,15 +483,15 @@
         "orange": 10
       },
       "downloadUrl": "https://trivial-world.netlify.app/packs/mainstream-media-manipulation-01f67733.json",
-      "checksum": "7824cb16a0396664a61009a0545b66821e5d3e7aeb93a65ca888d430589f7c90",
-      "size": 27686
+      "checksum": "6d16527f3308e80b073df8e50abc715b4bedb5be55c0b21d35ce4fb90c0c8fc6",
+      "size": 27943
     },
     {
       "id": "482b5bb7-6dd0-4cb4-ba2d-135531e4946c",
       "name": "Bookmarked Playbook",
       "description": "36 quote questions drawn from your X bookmarks: fill in the missing word, name who said it, or answer what the quote referred to. Coaching, sports, mindset, business, and famous voices.",
       "author": "kbsimple",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "totalQuestions": 36,
       "categoryCounts": {
         "blue": 6,
@@ -502,15 +502,15 @@
         "orange": 6
       },
       "downloadUrl": "https://trivial-world.netlify.app/packs/bookmarked-playbook-482b5bb7.json",
-      "checksum": "da4eb424d63ca5b395b1267ca6a7bfb011042f65c7d112c927e91fe2f97e6b08",
-      "size": 18379
+      "checksum": "36420f161a22484ffaafd1dbf8df2333acc6af5c152b5b0a720f67a89750b964",
+      "size": 18569
     },
     {
       "id": "237e8d3d-1cfc-4571-bbee-03304e89360c",
       "name": "Percy Jackson Books",
       "description": "Camp Half-Blood, Olympian gods, epic quests, prophecies, monsters, and magical items from Rick Riordan's Percy Jackson & the Olympians series.",
       "author": "Trivial World Team",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "totalQuestions": 60,
       "categoryCounts": {
         "blue": 10,
@@ -521,15 +521,15 @@
         "orange": 10
       },
       "downloadUrl": "https://trivial-world.netlify.app/packs/percy-jackson-books-237e8d3d.json",
-      "checksum": "a5c88b95f583a90811109bd34b43efe74927acb097ef3f9e03ae7103e85399ad",
-      "size": 22799
+      "checksum": "6a881619bd07a8983e5213e70c4971dd65dd8057603a01589a0fbfd43035e7aa",
+      "size": 23047
     },
     {
       "id": "1abceef7-6b88-4c4c-961f-ab0bcf594b16",
       "name": "NBA Basketball (2010s)",
-      "description": "The 2010-2019 NBA decade \u2014 the Heatles, Spurs motion offense, Warriors dynasty, Cleveland's 3-1 comeback, iconic shots, MVPs, and unforgettable draft classes.",
+      "description": "The 2010-2019 NBA decade — the Heatles, Spurs motion offense, Warriors dynasty, Cleveland's 3-1 comeback, iconic shots, MVPs, and unforgettable draft classes.",
       "author": "Trivial World Team",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "totalQuestions": 60,
       "categoryCounts": {
         "blue": 10,
@@ -540,15 +540,15 @@
         "orange": 10
       },
       "downloadUrl": "https://trivial-world.netlify.app/packs/nba-basketball-2010s-1abceef7.json",
-      "checksum": "ea6d5c05a2f24d0893c10024ead9be3d2f77471593b6fe1168b1fe0f6f76d1c5",
-      "size": 23018
+      "checksum": "093760e59cfa12ee07d48eb8efd66a03b624f976963376774dcc2e1a6543fe85",
+      "size": 23501
     },
     {
       "id": "b0f01c12-11ed-4e2d-9b1b-4b6485fc7baf",
       "name": "Mountain Biking",
       "description": "Iconic singletrack destinations, suspension and drivetrain tech, riding skills, trail ratings, racing disciplines, maintenance, and MTB history.",
       "author": "Trivial World Team",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "totalQuestions": 60,
       "categoryCounts": {
         "blue": 10,
@@ -559,15 +559,15 @@
         "orange": 10
       },
       "downloadUrl": "https://trivial-world.netlify.app/packs/mountain-biking-b0f01c12.json",
-      "checksum": "0b7e4c8bb194e7826d7f58416b36a44168b38a54edd51880ed0ced1cfc642d67",
-      "size": 23085
+      "checksum": "0203c43e4f872694e7dfa391d7d8b84a30525ec55f8b3778a46fc7e60c9eee9f",
+      "size": 23443
     },
     {
       "id": "096e80e0-f4d1-4e9b-9c90-e8d00b784c43",
       "name": "The Fifty States",
       "description": "Capitals, nicknames, borders, national parks, statehood history, landmarks, culture, and records spanning all 50 United States.",
       "author": "Trivial World Team",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "totalQuestions": 60,
       "categoryCounts": {
         "blue": 10,
@@ -578,15 +578,15 @@
         "orange": 10
       },
       "downloadUrl": "https://trivial-world.netlify.app/packs/the-fifty-states-096e80e0.json",
-      "checksum": "0318e3e2af5303abc4ebadd2d0bdf9574cf47d809a38e7bdf785016dc51739b1",
-      "size": 20229
+      "checksum": "d33ccbceb2cdbaef24dcde02b75a7b777094958776c6d6d5e49b4919db664c9b",
+      "size": 20591
     },
     {
       "id": "4c68b8e5-2aca-4f94-a016-e46e0fb2c8c2",
       "name": "8th Grade Math Brain Teasers",
-      "description": "60 crisp 8th-grade math puzzles and brain teasers across algebra, geometry, number theory, probability, logic word problems, and patterns \u2014 every answer explained.",
+      "description": "60 crisp 8th-grade math puzzles and brain teasers across algebra, geometry, number theory, probability, logic word problems, and patterns — every answer explained.",
       "author": "Trivial World Team",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "totalQuestions": 60,
       "categoryCounts": {
         "blue": 10,
@@ -597,15 +597,15 @@
         "orange": 10
       },
       "downloadUrl": "https://trivial-world.netlify.app/packs/8th-grade-math-brain-teasers-4c68b8e5.json",
-      "checksum": "fd35e20c95c560b4cf08c61739c416e007b0275c33c06cb005578963ed341834",
-      "size": 21361
+      "checksum": "c9f36352129285d77a2dd19bbfb1a64ef6be64ca42033ee1a93e3755cd9bb3e4",
+      "size": 21346
     },
     {
       "id": "c6dcd673-0aac-47f8-8ec8-2d0bd8d0e5ed",
       "name": "Metabolism",
       "description": "Cellular respiration, ATP, macronutrient pathways, metabolic hormones, BMR and TDEE, exercise adaptations, and metabolism myths vs. science.",
       "author": "Trivial World Team",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "totalQuestions": 60,
       "categoryCounts": {
         "blue": 10,
@@ -616,15 +616,15 @@
         "orange": 10
       },
       "downloadUrl": "https://trivial-world.netlify.app/packs/metabolism-c6dcd673.json",
-      "checksum": "711cddd4154bbbb79721f8500bc9c7bb2a8e18824cbb4146a24609adcb5104e3",
-      "size": 24689
+      "checksum": "9c2115df829ae1fd9cbac030c9d6cbb178c44c8221e603dfe51ac03c5ec52bdd",
+      "size": 25480
     },
     {
       "id": "7fb7f918-d02f-4e16-af61-aafd88214453",
       "name": "Pirates of the Caribbean Movies",
-      "description": "All five Pirates of the Caribbean films \u2014 Jack Sparrow, Will, Elizabeth, Barbossa, Davy Jones, iconic ships, curses, quotes, battles, and behind-the-scenes trivia.",
+      "description": "All five Pirates of the Caribbean films — Jack Sparrow, Will, Elizabeth, Barbossa, Davy Jones, iconic ships, curses, quotes, battles, and behind-the-scenes trivia.",
       "author": "Trivial World Team",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "totalQuestions": 60,
       "categoryCounts": {
         "blue": 10,
@@ -635,8 +635,8 @@
         "orange": 10
       },
       "downloadUrl": "https://trivial-world.netlify.app/packs/pirates-of-the-caribbean-movies-7fb7f918.json",
-      "checksum": "37512c68b6c4a33d107bd5d651939033850249acec1037af7a7bcc4a2265cea1",
-      "size": 23840
+      "checksum": "d0c73461f13246498d85d719eceb65b3c0f9926539151357ce2fa0c6cb1b4b2d",
+      "size": 23848
     }
   ]
 }

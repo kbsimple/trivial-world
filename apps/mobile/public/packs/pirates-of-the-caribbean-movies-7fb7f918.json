@@ -2,8 +2,8 @@
   "metadata": {
     "id": "7fb7f918-d02f-4e16-af61-aafd88214453",
     "name": "Pirates of the Caribbean Movies",
-    "description": "All five Pirates of the Caribbean films \u2014 Jack Sparrow, Will, Elizabeth, Barbossa, Davy Jones, iconic ships, curses, quotes, battles, and behind-the-scenes trivia.",
-    "version": "1.0.0",
+    "description": "All five Pirates of the Caribbean films — Jack Sparrow, Will, Elizabeth, Barbossa, Davy Jones, iconic ships, curses, quotes, battles, and behind-the-scenes trivia.",
+    "version": "1.1.0",
     "author": "Trivial World Team",
     "createdAt": "2026-12-26T06:09:55.000Z",
     "updatedAt": "2026-12-26T06:09:55.000Z",
@@ -16,10 +16,10 @@
       "orange": 10
     },
     "totalQuestions": 60,
-    "checksum": "37512c68b6c4a33d107bd5d651939033850249acec1037af7a7bcc4a2265cea1",
+    "checksum": "d0c73461f13246498d85d719eceb65b3c0f9926539151357ce2fa0c6cb1b4b2d",
     "schemaVersion": "1.0.0",
     "contentEncoding": "identity",
-    "size": 23840
+    "size": 23848
   },
   "questions": [
     {
@@ -36,7 +36,7 @@
       "difficulty": "easy",
       "questionText": "Which lawless Caribbean island port is Captain Jack Sparrow's favorite place to recruit a crew and drink rum?",
       "answerText": "Tortuga",
-      "tidbits": "Jack tells Will Turner that Tortuga is the place where he can find a loyal \u2014 or at least willing \u2014 crew."
+      "tidbits": "Jack tells Will Turner that Tortuga is the place where he can find a loyal — or at least willing — crew."
     },
     {
       "id": "blue-003",
@@ -66,7 +66,7 @@
       "id": "blue-006",
       "category": "blue",
       "difficulty": "medium",
-      "questionText": "In Dead Man's Chest, on which island is the Dead Man's Chest containing Davy Jones's beating heart buried?",
+      "questionText": "In Dead Man's Chest, on which island is the Dead Man's Chest buried?",
       "answerText": "Isla Cruces",
       "tidbits": "Jack, Will, and James Norrington fight a chaotic three-way sword duel atop a rolling waterwheel on Isla Cruces."
     },
@@ -218,7 +218,7 @@
       "id": "yellow-005",
       "category": "yellow",
       "difficulty": "medium",
-      "questionText": "What dark mark appears on the palm of a pirate targeted by Davy Jones's Kraken?",
+      "questionText": "What dark mark appears on the palm of a pirate targeted by Davy Jones's colossal sea monster?",
       "answerText": "The Black Spot",
       "tidbits": "Bootstrap Bill Turner delivers the Black Spot to Jack Sparrow aboard the Black Pearl."
     },
@@ -250,16 +250,16 @@
       "id": "yellow-009",
       "category": "yellow",
       "difficulty": "hard",
-      "questionText": "How many pieces of cursed Aztec gold were in the chest of Cortes that Barbossa's crew stole?",
-      "answerText": "882",
+      "questionText": "How many pieces of cursed Aztec gold were in the chest of Cortes that Barbossa's crew stole? A) 412, B) 666, C) 882, D) 1,024",
+      "answerText": "882 (C)",
       "tidbits": "Barbossa's crew spent years tracking down all 882 identical medallions across the globe."
     },
     {
       "id": "yellow-010",
       "category": "yellow",
       "difficulty": "hard",
-      "questionText": "Whose blood was originally needed to lift the Aztec curse after Bootstrap Bill Turner was sent to the bottom of the sea?",
-      "answerText": "Will Turner's blood",
+      "questionText": "After Bootstrap Bill was cast into the sea, which young Port Royal blacksmith's blood was needed to lift the Aztec curse?",
+      "answerText": "Will Turner",
       "tidbits": "Barbossa mistakenly kidnapped Elizabeth Swann because she gave her name as Elizabeth Turner and wore Will's medallion."
     },
     {
@@ -282,8 +282,8 @@
       "id": "purple-003",
       "category": "purple",
       "difficulty": "easy",
-      "questionText": "What single-shot item does Jack Sparrow carry for ten years specifically intended for Barbossa?",
-      "answerText": "A pistol with one shot",
+      "questionText": "What weapon—holding just a single bullet—does Jack Sparrow carry for ten years specifically intended for Barbossa?",
+      "answerText": "A flintlock pistol",
       "tidbits": "When Barbossa marooned Jack on an island, he left him a pistol with a single shot."
     },
     {
@@ -314,7 +314,7 @@
       "id": "purple-007",
       "category": "purple",
       "difficulty": "medium",
-      "questionText": "What nine everyday objects \u2014 including a wooden eye and a silver coin \u2014 must the Pirate Lords present to convene the Brethren Court?",
+      "questionText": "What nine everyday objects — including a wooden eye and a silver coin — must the Pirate Lords present to convene the Brethren Court?",
       "answerText": "Pieces of Eight",
       "tidbits": "Because the First Brethren Court was broke, they threw whatever trinkets were in their pockets into the bowl."
     },
@@ -380,7 +380,7 @@
       "difficulty": "medium",
       "questionText": "What is the name of the Royal Navy warship that Jack Sparrow and Will Turner steal in Port Royal in the first film?",
       "answerText": "HMS Interceptor",
-      "tidbits": "The Interceptor was billed as the fastest ship in the Royal Navy \u2014 second only to the Black Pearl."
+      "tidbits": "The Interceptor was billed as the fastest ship in the Royal Navy — second only to the Black Pearl."
     },
     {
       "id": "green-006",
@@ -402,7 +402,7 @@
       "id": "green-008",
       "category": "green",
       "difficulty": "medium",
-      "questionText": "How does Blackbeard keep his trophy collection of captured ships \u2014 including the Black Pearl \u2014 aboard Queen Anne's Revenge?",
+      "questionText": "How does Blackbeard keep his trophy collection of captured ships—including the Black Pearl—aboard his flagship?",
       "answerText": "Shrunken inside glass bottles",
       "tidbits": "Barbossa later uses the Sword of Triton to restore the Black Pearl to full size in Dead Men Tell No Tales."
     },
@@ -418,7 +418,7 @@
       "id": "green-010",
       "category": "green",
       "difficulty": "hard",
-      "questionText": "In Dead Man's Chest, how does Davy Jones summon the Kraken aboard the Flying Dutchman?",
+      "questionText": "In Dead Man's Chest, how does Davy Jones summon his colossal sea monster aboard his ghostly ship?",
       "answerText": "By turning a massive wooden capstan (hammer) that thumps the hull",
       "tidbits": "The rhythmic underwater thumping calls the Kraken to strike the marked vessel."
     },
@@ -442,7 +442,7 @@
       "id": "orange-003",
       "category": "orange",
       "difficulty": "easy",
-      "questionText": "In At World's End, inside what massive oceanic hazard do the Black Pearl and the Flying Dutchman fight their final battle?",
+      "questionText": "In At World's End, inside what massive oceanic hazard do the rival pirate ships fight their final battle?",
       "answerText": "A giant maelstrom (whirlpool)",
       "tidbits": "Calypso unleashes the storm and maelstrom after being freed from her human form."
     },
@@ -474,7 +474,7 @@
       "id": "orange-007",
       "category": "orange",
       "difficulty": "medium",
-      "questionText": "In Dead Men Tell No Tales, what giant building do Jack Sparrow and his crew accidentally drag through the streets of Saint Martin during a bank heist?",
+      "questionText": "In Dead Men Tell No Tales, instead of just cracking the safe in Saint Martin, what do Jack Sparrow and his crew accidentally drag through the entire town behind a team of horses?",
       "answerText": "The entire bank building",
       "tidbits": "A team of horses pulls the whole wooden bank off its foundations while Jack tries to rob the safe."
     },
@@ -492,7 +492,7 @@
       "difficulty": "hard",
       "questionText": "Who is elected 'Pirate King' by the Fourth Brethren Court in At World's End?",
       "answerText": "Elizabeth Swann",
-      "tidbits": "Every Pirate Lord traditionally votes for themselves \u2014 except Jack Sparrow, who casts the deciding second vote for Elizabeth."
+      "tidbits": "Every Pirate Lord traditionally votes for themselves — except Jack Sparrow, who casts the deciding second vote for Elizabeth."
     },
     {
       "id": "orange-010",

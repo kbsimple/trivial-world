@@ -3,7 +3,7 @@
     "id": "482b5bb7-6dd0-4cb4-ba2d-135531e4946c",
     "name": "Bookmarked Playbook",
     "description": "36 quote questions drawn from your X bookmarks: fill in the missing word, name who said it, or answer what the quote referred to. Coaching, sports, mindset, business, and famous voices.",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "author": "kbsimple",
     "createdAt": "2026-12-26T05:17:45.000Z",
     "updatedAt": "2026-12-26T05:17:45.000Z",
@@ -16,10 +16,10 @@
       "orange": 6
     },
     "totalQuestions": 36,
-    "checksum": "da4eb424d63ca5b395b1267ca6a7bfb011042f65c7d112c927e91fe2f97e6b08",
+    "checksum": "36420f161a22484ffaafd1dbf8df2333acc6af5c152b5b0a720f67a89750b964",
     "schemaVersion": "1.0.0",
     "contentEncoding": "identity",
-    "size": 18379
+    "size": 18569
   },
   "questions": [
     {
@@ -112,8 +112,8 @@
       "id": "pink-003",
       "category": "pink",
       "difficulty": "medium",
-      "questionText": "Elon Musk: \"What's the difference between a 'right-wing conspiracy' and reality? About _____ months.\"",
-      "answerText": "6",
+      "questionText": "Elon Musk: \"What's the difference between a 'right-wing conspiracy' and reality? About _____ months.\" A) 2, B) 6, C) 12, D) 24",
+      "answerText": "6 (B)",
       "tidbits": "Musk posted this in December 2024.",
       "source": "https://x.com/elonmusk/status/1867361926793376138"
     },
@@ -148,8 +148,8 @@
       "id": "yellow-001",
       "category": "yellow",
       "difficulty": "easy",
-      "questionText": "Nick Saban: \"Mediocre people don't like high achievers and high achievers don't like _____ people.\"",
-      "answerText": "Mediocre",
+      "questionText": "\"Mediocre people don't like high achievers, and high achievers don't like mediocre people.\" Which legendary college football coach delivered this famous locker-room line?",
+      "answerText": "Nick Saban",
       "tidbits": "Shared by @GregBerge: 'Standards sort a locker room faster than any speech.'",
       "source": "https://x.com/GregBerge/status/2131728273076052166"
     },
@@ -218,7 +218,7 @@
       "id": "purple-002",
       "category": "purple",
       "difficulty": "easy",
-      "questionText": "A viral Little League World Series mound visit: \"If you walk the next 5 batters Jesus is still lord, if you strikeout the next 5 batters Jesus is still _____.\"",
+      "questionText": "In a viral Little League World Series mound visit, a coach calmed his pitcher by telling him that whether he walks the next 5 batters or strikes out the next 5 batters, \"Jesus is still _____.\"",
       "answerText": "Lord",
       "tidbits": "The bookmark calls it 'the greatest LL mound visit of all time.'",
       "source": "https://x.com/RyanF786/status/2087724860264874309"
@@ -254,8 +254,8 @@
       "id": "purple-006",
       "category": "purple",
       "difficulty": "hard",
-      "questionText": "In his 2024 Dartmouth commencement speech, Roger Federer said he won nearly 80% of his singles matches. About what percentage of the individual points he played did he win?",
-      "answerText": "54%",
+      "questionText": "In his 2024 Dartmouth commencement speech, Roger Federer said he won nearly 80% of his singles matches. About what percentage of the individual points he played did he win? A) 54%, B) 62%, C) 71%, D) 78%",
+      "answerText": "54% (A)",
       "tidbits": "Federer's lesson: even the best lose almost half their points, so don't dwell on the last one.",
       "source": "https://x.com/newstart_2024/status/2062638349408673959"
     },
@@ -308,8 +308,8 @@
       "id": "green-006",
       "category": "green",
       "difficulty": "hard",
-      "questionText": "Elon Musk's advice for young people begins: \"try to be useful.\" Which should be greater: what you contribute, or what you consume?",
-      "answerText": "Contribute",
+      "questionText": "Elon Musk's advice for young people begins with \"try to be useful,\" adding that you should always aim to make your _____ greater than what you consume.",
+      "answerText": "Contribution",
       "tidbits": "His list: (i) try to be useful; contribute > consume; (ii) learn as much as possible; (iii) find the overlap between talent and enjoyment; (iv) think positive-sum; (v) apply the mental tools of physics.",
       "source": "https://x.com/BUILD_OR_DIE/status/1721343132921462822"
     },
@@ -353,7 +353,7 @@
       "id": "orange-005",
       "category": "orange",
       "difficulty": "medium",
-      "questionText": "A former Patriots receiver said what made Tom Brady great wasn't his arm talent but his mind, praising Brady's ability to compartmentalize \u2014 even when Brady's mom was battling cancer, \"you couldn't tell when he was at work.\" Who said this?",
+      "questionText": "A former Patriots receiver said what made Tom Brady great wasn't his arm talent but his mind, praising Brady's ability to compartmentalize — even when Brady's mom was battling cancer, \"you couldn't tell when he was at work.\" Who said this?",
       "answerText": "Julian Edelman",
       "choices": [
         "Rob Gronkowski",

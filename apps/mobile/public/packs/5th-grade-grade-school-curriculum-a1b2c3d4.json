@@ -3,7 +3,7 @@
     "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
     "name": "5th Grade School Curriculum",
     "description": "Questions and concepts from the 5th grade curriculum — geography, American history, science, math, art, and sports.",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "author": "Trivial World Team",
     "createdAt": "2026-06-13T12:00:00.000Z",
     "updatedAt": "2026-06-14T12:00:00.000Z",
@@ -16,10 +16,10 @@
       "orange": 20
     },
     "totalQuestions": 120,
-    "checksum": "d4d85b9dfa2f699bba3f80df8d6a25cf51b0a93cc799a51d3f84e5b9b0e66626",
+    "checksum": "d72377948c00ee81fe5d88e44182264f7fbddd42c370b81438fe6ec18b74bfed",
     "schemaVersion": "1.0.0",
     "contentEncoding": "identity",
-    "size": 29641
+    "size": 31840
   },
   "questions": [
     {
@@ -105,8 +105,9 @@
       "id": "blue-012",
       "category": "blue",
       "difficulty": "easy",
-      "questionText": "On which continent is Australia located?",
-      "answerText": "Australia (Oceania)"
+      "questionText": "Which continent is home to the countries of Kenya, Egypt, and Nigeria?",
+      "answerText": "Africa",
+      "tidbits": "Africa is the world's second-largest continent by both land area and population, with 54 recognized countries."
     },
     {
       "id": "blue-013",
@@ -147,15 +148,17 @@
       "id": "blue-018",
       "category": "blue",
       "difficulty": "hard",
-      "questionText": "What imaginary line divides the Earth into the Northern and Southern Hemispheres?",
-      "answerText": "The Equator"
+      "questionText": "What is the capital city of Brazil?",
+      "answerText": "Brasília",
+      "tidbits": "Brasília was purpose-built in the 1950s and inaugurated in 1960 to move Brazil's capital from Rio de Janeiro to the country's interior."
     },
     {
       "id": "blue-019",
       "category": "blue",
       "difficulty": "hard",
-      "questionText": "What US state is made up of a chain of volcanic islands in the Pacific Ocean?",
-      "answerText": "Hawaii"
+      "questionText": "Which of the five Great Lakes is the largest by surface area?",
+      "answerText": "Lake Superior",
+      "tidbits": "Lake Superior is the largest freshwater lake in the world by surface area, holding enough water to cover North and South America in a foot of water."
     },
     {
       "id": "blue-020",
@@ -203,14 +206,15 @@
       "id": "pink-006",
       "category": "pink",
       "difficulty": "medium",
-      "questionText": "Who painted the ceiling of the Sistine Chapel?",
-      "answerText": "Michelangelo"
+      "questionText": "Which civil rights activist refused to give up her seat on a segregated Montgomery, Alabama bus in 1955?",
+      "answerText": "Rosa Parks",
+      "tidbits": "Her arrest sparked the 381-day Montgomery Bus Boycott, a pivotal moment in the American Civil Rights Movement."
     },
     {
       "id": "pink-007",
       "category": "pink",
       "difficulty": "medium",
-      "questionText": "What woman is famous for leading enslaved people to freedom through the Underground Railroad?",
+      "questionText": "What formerly enslaved woman risked her life on roughly 13 missions to guide enslaved people north to freedom?",
       "answerText": "Harriet Tubman"
     },
     {
@@ -238,8 +242,9 @@
       "id": "pink-011",
       "category": "pink",
       "difficulty": "easy",
-      "questionText": "Who is the main character in the \"Percy Jackson\" series?",
-      "answerText": "Percy Jackson"
+      "questionText": "Which author created the 'Percy Jackson & the Olympians' book series?",
+      "answerText": "Rick Riordan",
+      "tidbits": "Riordan first invented Percy Jackson as a bedtime story for his son Haley, who had ADHD and dyslexia and loved Greek mythology."
     },
     {
       "id": "pink-012",
@@ -280,8 +285,9 @@
       "id": "pink-017",
       "category": "pink",
       "difficulty": "hard",
-      "questionText": "What is the name of the spider in E.B. White's \"Charlotte's Web\" who saves Wilbur the pig?",
-      "answerText": "Charlotte"
+      "questionText": "Which American author wrote the beloved children's novels 'Charlotte's Web' and 'Stuart Little'?",
+      "answerText": "E.B. White",
+      "tidbits": "E.B. White wrote 'Charlotte's Web' on his farm in Maine after watching a real spider spin her web in his barn."
     },
     {
       "id": "pink-018",
@@ -301,14 +307,15 @@
       "id": "pink-020",
       "category": "pink",
       "difficulty": "medium",
-      "questionText": "What Indigenous leader and Shoshone woman helped Lewis and Clark navigate the western United States?",
-      "answerText": "Sacagawea"
+      "questionText": "Which American aviator became the first woman to fly solo nonstop across the Atlantic Ocean in 1932?",
+      "answerText": "Amelia Earhart",
+      "tidbits": "Earhart completed her solo Atlantic crossing in just under 15 hours, landing in a pasture in Northern Ireland."
     },
     {
       "id": "yellow-001",
       "category": "yellow",
       "difficulty": "easy",
-      "questionText": "What document, signed in 1776, declared that the American colonies were free from British rule?",
+      "questionText": "What founding document announced that the thirteen American colonies were free and independent from British rule?",
       "answerText": "The Declaration of Independence"
     },
     {
@@ -407,7 +414,7 @@
       "id": "yellow-015",
       "category": "yellow",
       "difficulty": "medium",
-      "questionText": "What famous tea protest in 1773 led colonists to dump British tea into Boston Harbor?",
+      "questionText": "What 1773 protest saw Sons of Liberty colonists dump 342 chests of British cargo into a Massachusetts harbor?",
       "answerText": "The Boston Tea Party"
     },
     {
@@ -421,8 +428,9 @@
       "id": "yellow-017",
       "category": "yellow",
       "difficulty": "hard",
-      "questionText": "Who was the commander of the Continental Army during the American Revolution?",
-      "answerText": "George Washington"
+      "questionText": "Which French nobleman and general volunteered to fight alongside the Continental Army and became one of George Washington's closest allies?",
+      "answerText": "Marquis de Lafayette",
+      "tidbits": "Only 19 years old when he arrived in America, Lafayette played a decisive role at the Siege of Yorktown."
     },
     {
       "id": "yellow-018",
@@ -435,14 +443,14 @@
       "id": "yellow-019",
       "category": "yellow",
       "difficulty": "hard",
-      "questionText": "What famous speech given by Abraham Lincoln in 1863 honored soldiers who died at the Battle of Gettysburg?",
+      "questionText": "What famous three-minute speech delivered by Abraham Lincoln in November 1863 begins with the words 'Four score and seven years ago'?",
       "answerText": "The Gettysburg Address"
     },
     {
       "id": "yellow-020",
       "category": "yellow",
       "difficulty": "medium",
-      "questionText": "What is the name of the trail followed by hundreds of thousands of settlers moving west from Missouri to Oregon in the 1800s?",
+      "questionText": "What 2,000-mile wagon route carried hundreds of thousands of pioneers west from Missouri to the Pacific Northwest in the 1800s?",
       "answerText": "The Oregon Trail"
     },
     {
@@ -506,8 +514,9 @@
       "id": "purple-009",
       "category": "purple",
       "difficulty": "hard",
-      "questionText": "What is the name of the traditional Japanese art of paper folding?",
-      "answerText": "Origami"
+      "questionText": "What painting technique, pioneered by Georges Seurat, builds an entire image out of thousands of tiny, distinct dots of color?",
+      "answerText": "Pointillism",
+      "tidbits": "Seurat's masterpiece 'A Sunday Afternoon on the Island of La Grande Jatte' took two years and millions of tiny paint dots to complete."
     },
     {
       "id": "purple-010",
@@ -597,7 +606,7 @@
       "id": "green-002",
       "category": "green",
       "difficulty": "easy",
-      "questionText": "What gas do plants produce during photosynthesis that animals need to breathe?",
+      "questionText": "What gas do plants release into the air while making their own food that animals need to breathe?",
       "answerText": "Oxygen"
     },
     {
@@ -640,8 +649,8 @@
       "id": "green-008",
       "category": "green",
       "difficulty": "hard",
-      "questionText": "What is the decimal equivalent of 3/8? A) 0.25, B) 0.30, C) 0.375, D) 0.5",
-      "answerText": "0.375 (C)"
+      "questionText": "What is the decimal equivalent of the fraction 3/8?",
+      "answerText": "0.375"
     },
     {
       "id": "green-009",
@@ -703,8 +712,9 @@
       "id": "green-017",
       "category": "green",
       "difficulty": "hard",
-      "questionText": "What is the largest planet in our solar system?",
-      "answerText": "Jupiter"
+      "questionText": "Which planet in our solar system rotates on its side at roughly a 98-degree tilt?",
+      "answerText": "Uranus",
+      "tidbits": "Because of its extreme tilt, each pole on Uranus experiences about 42 continuous Earth years of sunlight followed by 42 years of darkness."
     },
     {
       "id": "green-018",
@@ -766,7 +776,7 @@
       "id": "orange-006",
       "category": "orange",
       "difficulty": "medium",
-      "questionText": "In gymnastics, what piece of equipment is a long, narrow elevated beam that gymnasts balance and perform on?",
+      "questionText": "In women's gymnastics, what 4-inch-wide elevated apparatus tests a gymnast's poise during leaps, turns, and flips?",
       "answerText": "Balance beam"
     },
     {
@@ -794,8 +804,9 @@
       "id": "orange-010",
       "category": "orange",
       "difficulty": "hard",
-      "questionText": "What famous annual tennis tournament is played on grass courts in Wimbledon, England?",
-      "answerText": "Wimbledon (The Championships, Wimbledon)"
+      "questionText": "In bowling, what is the nickname for knocking down all ten pins on three consecutive frames?",
+      "answerText": "A turkey",
+      "tidbits": "The term dates back to the 19th century, when bowling alleys awarded an actual Thanksgiving turkey to any bowler who rolled three strikes in a row."
     },
     {
       "id": "orange-011",
@@ -808,14 +819,15 @@
       "id": "orange-012",
       "category": "orange",
       "difficulty": "easy",
-      "questionText": "In basketball, how many points is a shot worth if made from behind the three-point line?",
-      "answerText": "3 points"
+      "questionText": "In basketball, how many points is a successful free throw worth?",
+      "answerText": "1 point",
+      "tidbits": "Free throws are uncontested shots taken from the foul line, 15 feet from the backboard."
     },
     {
       "id": "orange-013",
       "category": "orange",
       "difficulty": "medium",
-      "questionText": "What is the term for the starting position in a race where runners crouch down behind the starting line?",
+      "questionText": "What adjustable foot-bracing device do sprinters press against at the start of a track race to launch forward?",
       "answerText": "Starting blocks"
     },
     {
@@ -829,7 +841,7 @@
       "id": "orange-015",
       "category": "orange",
       "difficulty": "medium",
-      "questionText": "What is the name of the swimming stroke where both arms are pulled back simultaneously like a butterfly?",
+      "questionText": "Which competitive swimming stroke requires pulling both arms forward over the water simultaneously while performing a dolphin kick?",
       "answerText": "Butterfly stroke"
     },
     {
@@ -843,8 +855,9 @@
       "id": "orange-017",
       "category": "orange",
       "difficulty": "hard",
-      "questionText": "What is the name of the track-and-field relay event where four runners each run 100 meters and pass a baton?",
-      "answerText": "The 4x100 relay"
+      "questionText": "In track and field, what is the designated area called where relay runners must legally hand off the baton?",
+      "answerText": "The exchange zone (or passing zone)",
+      "tidbits": "In a 4x100m relay, the exchange zone is 30 meters long—dropping the baton or passing it outside the zone results in disqualification."
     },
     {
       "id": "orange-018",
@@ -857,8 +870,8 @@
       "id": "orange-019",
       "category": "orange",
       "difficulty": "hard",
-      "questionText": "What is the official length of a marathon race?",
-      "answerText": "26.2 miles (42.195 kilometers)"
+      "questionText": "What is the official length of a marathon race? A) 13.1 miles, B) 20.0 miles, C) 26.2 miles, D) 31.0 miles",
+      "answerText": "26.2 miles (C)"
     },
     {
       "id": "orange-020",

@@ -3,7 +3,7 @@
     "id": "c6dcd673-0aac-47f8-8ec8-2d0bd8d0e5ed",
     "name": "Metabolism",
     "description": "Cellular respiration, ATP, macronutrient pathways, metabolic hormones, BMR and TDEE, exercise adaptations, and metabolism myths vs. science.",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "author": "Trivial World Team",
     "createdAt": "2026-12-26T06:09:55.000Z",
     "updatedAt": "2026-12-26T06:09:55.000Z",
@@ -16,10 +16,10 @@
       "orange": 10
     },
     "totalQuestions": 60,
-    "checksum": "711cddd4154bbbb79721f8500bc9c7bb2a8e18824cbb4146a24609adcb5104e3",
+    "checksum": "9c2115df829ae1fd9cbac030c9d6cbb178c44c8221e603dfe51ac03c5ec52bdd",
     "schemaVersion": "1.0.0",
     "contentEncoding": "identity",
-    "size": 24689
+    "size": 25480
   },
   "questions": [
     {
@@ -76,7 +76,7 @@
       "difficulty": "medium",
       "questionText": "Which organ consumes roughly 20% of the body's resting energy despite making up only about 2% of total body weight?",
       "answerText": "The brain",
-      "tidbits": "At rest, the brain relies heavily on glucose \u2014 and can adapt to use ketone bodies during prolonged fasting."
+      "tidbits": "At rest, the brain relies heavily on glucose — and can adapt to use ketone bodies during prolonged fasting."
     },
     {
       "id": "blue-008",
@@ -90,7 +90,7 @@
       "id": "blue-009",
       "category": "blue",
       "difficulty": "hard",
-      "questionText": "Across which specific mitochondrial membrane is the proton gradient established to drive ATP synthase?",
+      "questionText": "Across which specific mitochondrial membrane is the proton gradient established to drive oxidative phosphorylation?",
       "answerText": "The inner mitochondrial membrane",
       "tidbits": "The electron transport chain pumps protons into the intermembrane space, creating the electrochemical gradient across the inner membrane."
     },
@@ -122,9 +122,9 @@
       "id": "pink-003",
       "category": "pink",
       "difficulty": "easy",
-      "questionText": "True or false: Eating late at night automatically turns food directly into body fat regardless of total daily calories.",
-      "answerText": "False",
-      "tidbits": "Body fat gain is governed primarily by total energy balance over time, though late eating can affect sleep and circadian rhythms."
+      "questionText": "In weight management, what matters far more for body-fat gain or loss than whether you eat dinner at 6 p.m. or 9 p.m.?",
+      "answerText": "Total daily energy balance (calories in vs. calories out)",
+      "tidbits": "Late-night eating only causes fat gain when it pushes total calorie intake above daily expenditure."
     },
     {
       "id": "pink-004",
@@ -154,24 +154,24 @@
       "id": "pink-007",
       "category": "pink",
       "difficulty": "medium",
-      "questionText": "Which component makes up the largest single share (typically 60% to 70%) of a sedentary adult's daily calorie burn?",
-      "answerText": "Basal Metabolic Rate (BMR)",
+      "questionText": "Roughly what percentage of a sedentary adult's total daily energy expenditure comes from Basal Metabolic Rate (BMR)? A) 20% to 30%, B) 40% to 50%, C) 60% to 70%, D) 85% to 95%",
+      "answerText": "60% to 70% (C)",
       "tidbits": "Even if you sit still all day, your organs and cells burn the majority of your daily calories."
     },
     {
       "id": "pink-008",
       "category": "pink",
       "difficulty": "medium",
-      "questionText": "True or false: Eating six small meals a day significantly speeds up your metabolism compared to eating three larger meals with the same total calories.",
-      "answerText": "False",
-      "tidbits": "Controlled studies show total thermic effect of food depends on total calories and macronutrients consumed, not meal frequency."
+      "questionText": "Compared to eating three larger meals with the exact same total calories and macronutrients, how much does eating six small meals a day speed up total 24-hour metabolic rate?",
+      "answerText": "Not at all — total daily thermic effect depends on total calories and macros, not meal frequency",
+      "tidbits": "Controlled metabolic chamber studies consistently show that splitting the same daily calories into 3 vs. 6 meals produces the same 24-hour calorie burn."
     },
     {
       "id": "pink-009",
       "category": "pink",
       "difficulty": "hard",
-      "questionText": "According to large-scale doubly labeled water studies (Pontzer et al., 2021), around what age does adult fat-free-mass-adjusted metabolic rate actually begin to decline?",
-      "answerText": "Around age 60",
+      "questionText": "According to Herman Pontzer's landmark 2021 Science study of over 6,400 people, around what age does adult fat-free-mass-adjusted metabolic rate actually begin to decline? A) Age 30, B) Age 40, C) Age 50, D) Age 60",
+      "answerText": "Age 60 (D)",
       "tidbits": "Surprisingly, adjusted adult energy expenditure stays remarkably stable from age 20 through 60 before declining gradually."
     },
     {
@@ -202,7 +202,7 @@
       "id": "yellow-003",
       "category": "yellow",
       "difficulty": "easy",
-      "questionText": "What two broad branches make up metabolism \u2014 one that builds molecules up and one that breaks them down?",
+      "questionText": "What two broad branches make up metabolism — one that builds molecules up and one that breaks them down?",
       "answerText": "Anabolism and catabolism",
       "tidbits": "Catabolism breaks down fuel to release energy; anabolism uses that energy to build proteins, tissues, and stores."
     },
@@ -226,7 +226,7 @@
       "id": "yellow-006",
       "category": "yellow",
       "difficulty": "medium",
-      "questionText": "Which husband-and-wife Nobel laureates discovered the Cori cycle, showing how lactate from muscle is recycled into glucose in the liver?",
+      "questionText": "Which husband-and-wife Nobel laureates discovered the metabolic cycle showing how lactate from exercising muscle is recycled back into glucose in the liver?",
       "answerText": "Carl and Gerty Cori",
       "tidbits": "In 1947, Gerty Cori became the first woman to win the Nobel Prize in Physiology or Medicine."
     },
@@ -250,7 +250,7 @@
       "id": "yellow-009",
       "category": "yellow",
       "difficulty": "hard",
-      "questionText": "Which American chemist developed the classic 4-9-4 calorie-per-gram factors for carbohydrates, fats, and proteins still used on food labels?",
+      "questionText": "Which American chemist developed the classic calorie-per-gram factors for carbohydrates, fats, and proteins still used on food labels?",
       "answerText": "Wilbur Olin Atwater",
       "tidbits": "The Atwater system was established in the late 1890s using bomb calorimetry and human digestion studies."
     },
@@ -274,9 +274,9 @@
       "id": "purple-002",
       "category": "purple",
       "difficulty": "easy",
-      "questionText": "Which hormone secreted after eating lowers blood sugar by helping cells take up glucose?",
-      "answerText": "Insulin",
-      "tidbits": "Insulin promotes glucose uptake in muscle and fat cells and inhibits fat breakdown."
+      "questionText": "Which hormone, released by the adrenal glands in response to fear or excitement, rapidly mobilizes glucose and fatty acids for 'fight or flight'?",
+      "answerText": "Adrenaline (epinephrine)",
+      "tidbits": "Adrenaline triggers rapid glycogen breakdown in muscle and liver cells so your body has immediate fuel during intense stress or exertion."
     },
     {
       "id": "purple-003",
@@ -370,7 +370,7 @@
       "id": "green-004",
       "category": "green",
       "difficulty": "medium",
-      "questionText": "What two-carbon molecule enters the citric acid (Krebs) cycle after pyruvate is processed or fatty acids undergo beta-oxidation?",
+      "questionText": "What two-carbon molecule enters the citric acid cycle after pyruvate is processed or fatty acids are broken down?",
       "answerText": "Acetyl-CoA",
       "tidbits": "Acetyl-CoA is the central convergence point for carbohydrate, fat, and amino acid oxidation."
     },
@@ -386,8 +386,8 @@
       "id": "green-006",
       "category": "green",
       "difficulty": "medium",
-      "questionText": "Roughly how many net molecules of ATP are produced from the complete aerobic oxidation of one molecule of glucose?",
-      "answerText": "30 to 32 ATP",
+      "questionText": "Roughly how many net molecules of ATP are produced from the complete aerobic oxidation of one molecule of glucose? A) 2 to 4 ATP, B) 12 to 14 ATP, C) 30 to 32 ATP, D) 60 to 64 ATP",
+      "answerText": "30 to 32 ATP (C)",
       "tidbits": "Modern biochemistry estimates 30-32 ATP per glucose, far more than the 2 ATP from anaerobic glycolysis alone."
     },
     {
@@ -402,7 +402,7 @@
       "id": "green-008",
       "category": "green",
       "difficulty": "medium",
-      "questionText": "What is the name of the molecular rotary turbine embedded in the inner mitochondrial membrane that synthesizes ATP?",
+      "questionText": "What is the name of the molecular rotary turbine embedded inside mitochondria that uses proton flow to generate cellular energy currency?",
       "answerText": "ATP synthase",
       "tidbits": "Protons flowing back down their gradient spin ATP synthase like a hydroelectric turbine."
     },
@@ -410,8 +410,8 @@
       "id": "green-009",
       "category": "green",
       "difficulty": "hard",
-      "questionText": "In the Respiratory Exchange Ratio (RER = VCO2 / VO2), what RER value indicates pure carbohydrate oxidation versus pure fat oxidation?",
-      "answerText": "1.0 for carbohydrate and 0.7 for fat",
+      "questionText": "In the Respiratory Exchange Ratio (RER = VCO2 / VO2), what RER values indicate pure carbohydrate oxidation versus pure fat oxidation? A) 1.0 for carbs and 0.7 for fat, B) 0.5 for carbs and 1.0 for fat, C) 1.5 for carbs and 0.5 for fat, D) 2.0 for carbs and 1.0 for fat",
+      "answerText": "1.0 for carbohydrate and 0.7 for fat (A)",
       "tidbits": "Measuring oxygen consumed and carbon dioxide exhaled lets physiologists estimate the exact mix of fat and carbs being burned."
     },
     {
@@ -434,7 +434,7 @@
       "id": "orange-002",
       "category": "orange",
       "difficulty": "easy",
-      "questionText": "What type of exercise \u2014 aerobic or anaerobic \u2014 relies primarily on oxygen to sustain longer-duration activity like distance running?",
+      "questionText": "What category of exercise relies primarily on oxygen to sustain longer-duration activity like distance running or cycling?",
       "answerText": "Aerobic exercise",
       "tidbits": "Aerobic metabolism dominates any continuous effort lasting longer than about two minutes."
     },
@@ -466,15 +466,15 @@
       "id": "orange-006",
       "category": "orange",
       "difficulty": "medium",
-      "questionText": "True or false: Lactic acid directly causes delayed-onset muscle soreness (DOMS) 24 to 48 hours after a workout.",
-      "answerText": "False",
-      "tidbits": "Lactate is cleared within an hour after exercise and actually serves as a useful fuel; DOMS is caused by microscopic muscle fiber damage and inflammation."
+      "questionText": "Lactic acid is often blamed for delayed-onset muscle soreness (DOMS) 24 to 48 hours after exercise, even though lactate clears within about an hour. What actually triggers DOMS?",
+      "answerText": "Microscopic muscle fiber damage and the resulting inflammatory repair response",
+      "tidbits": "Eccentric (lowering) contractions cause the most micro-tears in muscle fibers, which is why downhill running or slow negatives leave you sorest."
     },
     {
       "id": "orange-007",
       "category": "orange",
       "difficulty": "medium",
-      "questionText": "What low-to-moderate intensity aerobic training zone is famous for maximizing mitochondrial biogenesis and fat oxidation?",
+      "questionText": "What low-to-moderate intensity aerobic training zone is famous for building aerobic base and fat-burning efficiency?",
       "answerText": "Zone 2",
       "tidbits": "Zone 2 is typically performed at a conversational pace just below the first lactate threshold."
     },
@@ -490,7 +490,7 @@
       "id": "orange-009",
       "category": "orange",
       "difficulty": "hard",
-      "questionText": "What physiological threshold marks the exercise intensity at which blood lactate begins to accumulate faster than the body can clear it?",
+      "questionText": "What physiological intensity marker—also known as the anaerobic threshold—is the point during exercise where a key glycolytic byproduct begins accumulating in the blood faster than the body can clear it?",
       "answerText": "The lactate threshold",
       "tidbits": "Improving lactate threshold allows endurance athletes to hold a faster pace without fatiguing."
     },

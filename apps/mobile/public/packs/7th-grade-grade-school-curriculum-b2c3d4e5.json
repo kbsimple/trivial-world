@@ -3,7 +3,7 @@
     "id": "b2c3d4e5-f6a7-8901-bcde-f12345678901",
     "name": "7th Grade School Curriculum",
     "description": "Questions and concepts from the 7th grade curriculum — world geography, world history, life science, algebra, art history, and health.",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "author": "Trivial World Team",
     "createdAt": "2026-06-13T12:00:00.000Z",
     "updatedAt": "2026-06-14T12:00:00.000Z",
@@ -16,10 +16,10 @@
       "orange": 20
     },
     "totalQuestions": 120,
-    "checksum": "846c6f98c457679e2c5e00bf3f10754ae941c9d10c53e57cc9493702c8aa2574",
+    "checksum": "7342b1603ccf9712bc5ffb3d6c528b67720d54feed697c1b0cde08a50fed26cf",
     "schemaVersion": "1.0.0",
     "contentEncoding": "identity",
-    "size": 31271
+    "size": 32966
   },
   "questions": [
     {
@@ -105,8 +105,9 @@
       "id": "blue-012",
       "category": "blue",
       "difficulty": "easy",
-      "questionText": "What is the largest country in South America by land area?",
-      "answerText": "Brazil"
+      "questionText": "Which South American country is home to the historic Incan citadel of Machu Picchu?",
+      "answerText": "Peru",
+      "tidbits": "Built in the 15th century high in the Andes Mountains, Machu Picchu sits nearly 8,000 feet above sea level."
     },
     {
       "id": "blue-013",
@@ -140,15 +141,16 @@
       "id": "blue-017",
       "category": "blue",
       "difficulty": "hard",
-      "questionText": "What is the name of the imaginary line at 0 degrees latitude that circles the middle of the Earth?",
-      "answerText": "The Equator"
+      "questionText": "What is the name of the imaginary line of latitude at roughly 23.5° north that marks the northernmost point where the Sun appears directly overhead?",
+      "answerText": "The Tropic of Cancer",
+      "tidbits": "The Sun sits directly over the Tropic of Cancer during the June solstice, marking the start of summer in the Northern Hemisphere."
     },
     {
       "id": "blue-018",
       "category": "blue",
       "difficulty": "hard",
-      "questionText": "What is the name of the world's largest desert, covering most of Antarctica?",
-      "answerText": "The Antarctic Desert"
+      "questionText": "Which polar region—receiving less than 8 inches of precipitation per year—is technically the largest desert on Earth?",
+      "answerText": "Antarctica (the Antarctic Desert)"
     },
     {
       "id": "blue-019",
@@ -161,7 +163,7 @@
       "id": "blue-020",
       "category": "blue",
       "difficulty": "medium",
-      "questionText": "What is the name of the large island that is the world's largest, located between the Arctic and Atlantic Oceans near Greenland?",
+      "questionText": "What is the world's largest island, located between the Arctic and Atlantic Oceans and politically an autonomous territory of Denmark?",
       "answerText": "Greenland"
     },
     {
@@ -196,7 +198,7 @@
       "id": "pink-005",
       "category": "pink",
       "difficulty": "medium",
-      "questionText": "What is the first name of the narrator of S.E. Hinton's novel \"The Outsiders\"?",
+      "questionText": "What is the first name of the 14-year-old narrator of the coming-of-age novel 'The Outsiders'?",
       "answerText": "Ponyboy (Ponyboy Curtis)"
     },
     {
@@ -217,8 +219,8 @@
       "id": "pink-008",
       "category": "pink",
       "difficulty": "hard",
-      "questionText": "The \"Silk Road\" was an ancient network of trade routes connecting Europe with which region?",
-      "answerText": "China (East Asia)",
+      "questionText": "What ancient overland trade network connected East Asia with the Mediterranean world for more than 1,500 years?",
+      "answerText": "The Silk Road",
       "tidbits": "The Silk Road also carried religion, disease, and culture — not just silk."
     },
     {
@@ -288,15 +290,15 @@
       "id": "pink-018",
       "category": "pink",
       "difficulty": "hard",
-      "questionText": "What Greek philosopher was the teacher of Alexander the Great?",
+      "questionText": "Which ancient Greek philosopher founded the Lyceum in Athens and tutored the young Macedonian prince who conquered Persia?",
       "answerText": "Aristotle"
     },
     {
       "id": "pink-019",
       "category": "pink",
       "difficulty": "hard",
-      "questionText": "What is the main conflict in S.E. Hinton's 'The Outsiders' about two rival social groups?",
-      "answerText": "The rivalry between the Greasers and the Socs"
+      "questionText": "In the novel 'The Outsiders,' what are the names of the two rival teenage social groups whose conflict drives the plot?",
+      "answerText": "The Greasers and the Socs"
     },
     {
       "id": "pink-020",
@@ -337,7 +339,7 @@
       "id": "yellow-005",
       "category": "yellow",
       "difficulty": "medium",
-      "questionText": "What did Johannes Gutenberg invent in the 1440s that transformed the spread of knowledge across Europe?",
+      "questionText": "What mechanical invention did Johannes Gutenberg introduce in Europe that revolutionized the spread of books and literacy?",
       "answerText": "The printing press"
     },
     {
@@ -380,7 +382,7 @@
       "id": "yellow-011",
       "category": "yellow",
       "difficulty": "easy",
-      "questionText": "What empire, ruled from Rome, controlled most of Europe and the Mediterranean for centuries before falling in 476 AD?",
+      "questionText": "What ancient Mediterranean empire, ruled by emperors from Julius Caesar's successors onward, fell in the West in 476 CE?",
       "answerText": "The Roman Empire"
     },
     {
@@ -415,15 +417,16 @@
       "id": "yellow-016",
       "category": "yellow",
       "difficulty": "medium",
-      "questionText": "What religious movement in the 16th century challenged the Catholic Church's authority and led to the creation of Protestant churches?",
+      "questionText": "What 16th-century religious upheaval, sparked by Martin Luther's 95 Theses, challenged Catholic Church authority and split Western Christianity?",
       "answerText": "The Protestant Reformation"
     },
     {
       "id": "yellow-017",
       "category": "yellow",
       "difficulty": "hard",
-      "questionText": "What ancient trade route connected China to the Mediterranean world, carrying silk, spices, and ideas?",
-      "answerText": "The Silk Road"
+      "questionText": "Which Venetian merchant's 13th-century travels to the court of Kublai Khan inspired centuries of European interest in Asia?",
+      "answerText": "Marco Polo",
+      "tidbits": "Marco Polo spent 24 years traveling through Asia; his dictated memoirs introduced Europeans to paper money, coal, and the vastness of China."
     },
     {
       "id": "yellow-018",
@@ -436,8 +439,9 @@
       "id": "yellow-019",
       "category": "yellow",
       "difficulty": "hard",
-      "questionText": "What document, issued by English King John in 1215, limited royal power and is considered a forerunner of constitutional government?",
-      "answerText": "Magna Carta"
+      "questionText": "What 1689 English constitutional document firmly established the supremacy of Parliament over the monarchy and inspired the U.S. Bill of Rights?",
+      "answerText": "The English Bill of Rights",
+      "tidbits": "Signed by William and Mary after the Glorious Revolution, it guaranteed free parliamentary elections and banned cruel and unusual punishment."
     },
     {
       "id": "yellow-020",
@@ -520,7 +524,7 @@
       "id": "purple-011",
       "category": "purple",
       "difficulty": "easy",
-      "questionText": "What is the name of the art technique where an artist carves into a block of wood or stone and presses it onto paper to make prints?",
+      "questionText": "What traditional printmaking technique involves carving a relief image into wood or linoleum, inking the raised surface, and pressing it onto paper?",
       "answerText": "Block printing"
     },
     {
@@ -562,8 +566,8 @@
       "id": "purple-017",
       "category": "purple",
       "difficulty": "hard",
-      "questionText": "What is the term for the technique of creating a mosaic image in digital art by arranging small colored dots or pixels?",
-      "answerText": "Pixel art (or pointillism in traditional art)"
+      "questionText": "What digital art style builds retro-inspired graphics one tiny colored square at a time, echoing the look of early video games?",
+      "answerText": "Pixel art"
     },
     {
       "id": "purple-018",
@@ -576,8 +580,9 @@
       "id": "purple-019",
       "category": "purple",
       "difficulty": "hard",
-      "questionText": "What is the name of the literary technique where a narrator tells a story from outside the events, referring to characters as 'he,' 'she,' or 'they'?",
-      "answerText": "Third-person narration"
+      "questionText": "What rhythmic meter—consisting of five pairs of unstressed and stressed syllables per line—did William Shakespeare use throughout most of his plays and sonnets?",
+      "answerText": "Iambic pentameter",
+      "tidbits": "It sounds like a heartbeat: da-DUM da-DUM da-DUM da-DUM da-DUM, as in 'Shall I com-PARE thee TO a SUM-mer's DAY?'"
     },
     {
       "id": "purple-020",
@@ -640,8 +645,9 @@
       "id": "green-008",
       "category": "green",
       "difficulty": "hard",
-      "questionText": "What branch of science studies the composition, structure, and properties of matter and how substances interact?",
-      "answerText": "Chemistry"
+      "questionText": "What subatomic particle has no electrical charge and sits alongside protons inside an atom's nucleus?",
+      "answerText": "Neutron",
+      "tidbits": "Discovered by James Chadwick in 1932, neutrons help stabilize the atomic nucleus against the repulsion between positively charged protons."
     },
     {
       "id": "green-009",
@@ -661,14 +667,14 @@
       "id": "green-011",
       "category": "green",
       "difficulty": "easy",
-      "questionText": "What is the value of x if x + 5 = 12?",
-      "answerText": "x = 7"
+      "questionText": "What is the value of x if x + 9 = 17?",
+      "answerText": "x = 8"
     },
     {
       "id": "green-012",
       "category": "green",
       "difficulty": "easy",
-      "questionText": "What organelle in a plant cell contains chlorophyll and performs photosynthesis?",
+      "questionText": "What green organelle inside a plant cell contains chlorophyll and captures sunlight to produce food?",
       "answerText": "Chloroplast"
     },
     {
@@ -682,7 +688,7 @@
       "id": "green-014",
       "category": "green",
       "difficulty": "medium",
-      "questionText": "What is the term for an organism that makes its own food through photosynthesis or chemosynthesis?",
+      "questionText": "What ecological term describes an organism that makes its own food from sunlight or chemical energy rather than eating other organisms?",
       "answerText": "Producer (or autotroph)"
     },
     {
@@ -710,8 +716,9 @@
       "id": "green-018",
       "category": "green",
       "difficulty": "hard",
-      "questionText": "What is the term for the sequence of energy transfers from producers to consumers in an ecosystem?",
-      "answerText": "Food chain"
+      "questionText": "What ecological term describes a close relationship between two different species in which both organisms benefit, such as bees and flowering plants?",
+      "answerText": "Mutualism",
+      "tidbits": "Bees get nectar and pollen for food while transferring pollen that helps flowers reproduce—a classic win-win symbiosis."
     },
     {
       "id": "green-019",
@@ -724,7 +731,7 @@
       "id": "green-020",
       "category": "green",
       "difficulty": "medium",
-      "questionText": "What is the term for the layer of cells that surrounds and protects a plant cell?",
+      "questionText": "What rigid outer layer, made primarily of cellulose, surrounds and supports a plant cell?",
       "answerText": "Cell wall"
     },
     {
@@ -829,7 +836,7 @@
       "id": "orange-015",
       "category": "orange",
       "difficulty": "medium",
-      "questionText": "What is the penalty in soccer when a defensive player commits a foul inside their own penalty area?",
+      "questionText": "In soccer, what 12-yard free shot at the goal is awarded when a defender commits a direct-free-kick foul inside their own 18-yard box?",
       "answerText": "Penalty kick"
     },
     {
@@ -843,8 +850,9 @@
       "id": "orange-017",
       "category": "orange",
       "difficulty": "hard",
-      "questionText": "What is the term for a goal in ice hockey scored when the puck passes the opposing team's goalie?",
-      "answerText": "A goal"
+      "questionText": "In ice hockey, what infraction occurs when a player shoots the puck from behind the center red line all the way across the opponent's goal line untouched?",
+      "answerText": "Icing",
+      "tidbits": "When icing is called, play stops and the offending team must take a faceoff in its own defensive zone without changing lines."
     },
     {
       "id": "orange-018",

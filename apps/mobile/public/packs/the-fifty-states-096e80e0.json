@@ -3,7 +3,7 @@
     "id": "096e80e0-f4d1-4e9b-9c90-e8d00b784c43",
     "name": "The Fifty States",
     "description": "Capitals, nicknames, borders, national parks, statehood history, landmarks, culture, and records spanning all 50 United States.",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "author": "Trivial World Team",
     "createdAt": "2026-12-26T06:09:55.000Z",
     "updatedAt": "2026-12-26T06:09:55.000Z",
@@ -16,10 +16,10 @@
       "orange": 10
     },
     "totalQuestions": 60,
-    "checksum": "0318e3e2af5303abc4ebadd2d0bdf9574cf47d809a38e7bdf785016dc51739b1",
+    "checksum": "d33ccbceb2cdbaef24dcde02b75a7b777094958776c6d6d5e49b4919db664c9b",
     "schemaVersion": "1.0.0",
     "contentEncoding": "identity",
-    "size": 20229
+    "size": 20591
   },
   "questions": [
     {
@@ -50,9 +50,9 @@
       "id": "blue-004",
       "category": "blue",
       "difficulty": "medium",
-      "questionText": "Which state has the longest ocean coastline of any U.S. state?",
-      "answerText": "Alaska",
-      "tidbits": "Alaska's coastline is longer than the coastlines of all other 49 states combined."
+      "questionText": "Which state's Upper and Lower Peninsulas are connected by the five-mile-long Mackinac Bridge?",
+      "answerText": "Michigan",
+      "tidbits": "Opened in 1957, the Mackinac Bridge spans the Straits of Mackinac between Lake Michigan and Lake Huron."
     },
     {
       "id": "blue-005",
@@ -218,7 +218,7 @@
       "id": "yellow-005",
       "category": "yellow",
       "difficulty": "medium",
-      "questionText": "Which state was admitted as the 14th state in 1791 \u2014 the first state added after the original thirteen colonies?",
+      "questionText": "Which state was admitted as the 14th state in 1791 — the first state added after the original thirteen colonies?",
       "answerText": "Vermont",
       "tidbits": "Vermont had operated as an independent republic for 14 years before joining the Union."
     },
@@ -226,7 +226,7 @@
       "id": "yellow-006",
       "category": "yellow",
       "difficulty": "medium",
-      "questionText": "Which state was carved out of Virginia and admitted to the Union in 1863 during the Civil War?",
+      "questionText": "Which Appalachian state broke away from its eastern neighbor and was admitted to the Union in 1863 during the Civil War?",
       "answerText": "West Virginia",
       "tidbits": "West Virginia is the only state formed by separating from a Confederate state during the Civil War."
     },
@@ -418,9 +418,9 @@
       "id": "green-010",
       "category": "green",
       "difficulty": "hard",
-      "questionText": "In which state is Denali, the highest mountain peak in North America, located?",
-      "answerText": "Alaska",
-      "tidbits": "Denali rises to 20,310 feet above sea level in the Alaska Range."
+      "questionText": "Which state is home to Congaree National Park, protecting the largest intact expanse of old-growth bottomland hardwood forest in the southeastern United States?",
+      "answerText": "South Carolina",
+      "tidbits": "Located near Columbia, Congaree is also famous for its synchronized firefly display each spring."
     },
     {
       "id": "orange-001",
@@ -434,7 +434,7 @@
       "id": "orange-002",
       "category": "orange",
       "difficulty": "easy",
-      "questionText": "In which state is the Kentucky Derby run every May at Churchill Downs?",
+      "questionText": "In which state is the famous Churchill Downs racetrack, home of the 'Run for the Roses' every May, located?",
       "answerText": "Kentucky",
       "tidbits": "The race is held in Louisville and is known as 'The Most Exciting Two Minutes in Sports.'"
     },
@@ -450,7 +450,7 @@
       "id": "orange-004",
       "category": "orange",
       "difficulty": "medium",
-      "questionText": "In which state is the Indianapolis 500 auto race held each Memorial Day weekend?",
+      "questionText": "In which Midwestern state is the famous 'Brickyard' motor speedway, home to a 500-mile Memorial Day weekend race, located?",
       "answerText": "Indiana",
       "tidbits": "First run in 1911, the Indy 500 takes place at the 2.5-mile Indianapolis Motor Speedway."
     },
@@ -466,7 +466,7 @@
       "id": "orange-006",
       "category": "orange",
       "difficulty": "medium",
-      "questionText": "Which state produces the most peaches in the United States \u2014 even more than 'The Peach State' of Georgia?",
+      "questionText": "Which state produces the most peaches in the United States — even more than 'The Peach State' of Georgia?",
       "answerText": "California",
       "tidbits": "California grows over half of the nation's peaches, while South Carolina also typically outproduces Georgia."
     },
@@ -490,17 +490,17 @@
       "id": "orange-009",
       "category": "orange",
       "difficulty": "hard",
-      "questionText": "Which state has the highest population of any U.S. state, with roughly 39 million residents?",
-      "answerText": "California",
-      "tidbits": "California has been the most populous U.S. state since passing New York in the early 1960s."
+      "questionText": "Which state is the only one in the United States whose official state sport is jousting?",
+      "answerText": "Maryland",
+      "tidbits": "Maryland adopted ring jousting—where riders on horseback spear suspended metal rings with a lance—as its official state sport in 1962."
     },
     {
       "id": "orange-010",
       "category": "orange",
       "difficulty": "hard",
-      "questionText": "Which U.S. state has the smallest population, with fewer than 600,000 residents?",
-      "answerText": "Wyoming",
-      "tidbits": "Despite being the 10th-largest state by area, Wyoming has the fewest residents."
+      "questionText": "Which state is the only U.S. state with a unicameral (single-chamber) legislature?",
+      "answerText": "Nebraska",
+      "tidbits": "Nebraska voters approved the switch to a nonpartisan, one-house legislature in 1934 to save money and simplify lawmaking."
     }
   ]
 }

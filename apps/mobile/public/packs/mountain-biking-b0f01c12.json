@@ -3,7 +3,7 @@
     "id": "b0f01c12-11ed-4e2d-9b1b-4b6485fc7baf",
     "name": "Mountain Biking",
     "description": "Iconic singletrack destinations, suspension and drivetrain tech, riding skills, trail ratings, racing disciplines, maintenance, and MTB history.",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "author": "Trivial World Team",
     "createdAt": "2026-12-26T06:09:55.000Z",
     "updatedAt": "2026-12-26T06:09:55.000Z",
@@ -16,10 +16,10 @@
       "orange": 10
     },
     "totalQuestions": 60,
-    "checksum": "0b7e4c8bb194e7826d7f58416b36a44168b38a54edd51880ed0ced1cfc642d67",
+    "checksum": "0203c43e4f872694e7dfa391d7d8b84a30525ec55f8b3778a46fc7e60c9eee9f",
     "schemaVersion": "1.0.0",
     "contentEncoding": "identity",
-    "size": 23085
+    "size": 23443
   },
   "questions": [
     {
@@ -34,7 +34,7 @@
       "id": "blue-002",
       "category": "blue",
       "difficulty": "easy",
-      "questionText": "Which Utah town is famous for red-rock mountain biking trails like Slickrock and The Whole Enchilada?",
+      "questionText": "Which Utah town is famous for red-rock mountain biking trails like Slickrock and Porcupine Rim?",
       "answerText": "Moab",
       "tidbits": "Moab's Navajo sandstone offers surprisingly grippy traction even on steep pitches."
     },
@@ -74,7 +74,7 @@
       "id": "blue-007",
       "category": "blue",
       "difficulty": "medium",
-      "questionText": "Which North Vancouver mountain region gave its name to elevated wooden skinnies, ladders, and steep technical stunts?",
+      "questionText": "Which legendary Vancouver-area riding zone gave its name to elevated wooden skinnies, ladders, and steep technical stunts?",
       "answerText": "The North Shore",
       "tidbits": "Mount Fromme, Mount Seymour, and Cypress Mountain make up Vancouver's famous North Shore."
     },
@@ -90,7 +90,7 @@
       "id": "blue-009",
       "category": "blue",
       "difficulty": "hard",
-      "questionText": "Which historic downhill race course on Mount Tamalpais got its name because riders had to repack their coaster brakes with grease after every run?",
+      "questionText": "Which historic downhill race course on Mount Tamalpais got its name because riders had to rebuild and re-grease their overheated coaster brakes after every run?",
       "answerText": "Repack",
       "tidbits": "Coaster brake hubs got so hot on the steep 2-mile descent that the grease literally burned off."
     },
@@ -106,7 +106,7 @@
       "id": "pink-001",
       "category": "pink",
       "difficulty": "easy",
-      "questionText": "What color and shape symbol marks the easiest beginner mountain bike trails on the standard IMBA rating system?",
+      "questionText": "What color and shape symbol marks the easiest beginner mountain bike trails on the standard North American trail rating system?",
       "answerText": "Green circle",
       "tidbits": "Trail ratings mirror ski slopes: green circle, blue square, black diamond, and double black diamond."
     },
@@ -162,8 +162,8 @@
       "id": "pink-008",
       "category": "pink",
       "difficulty": "medium",
-      "questionText": "What trail etiquette acronym stands for the International Mountain Bicycling Association?",
-      "answerText": "IMBA",
+      "questionText": "What does the trail-advocacy acronym IMBA stand for?",
+      "answerText": "International Mountain Bicycling Association",
       "tidbits": "IMBA promotes sustainable trail building and responsible riding etiquette worldwide."
     },
     {
@@ -202,8 +202,8 @@
       "id": "yellow-003",
       "category": "yellow",
       "difficulty": "easy",
-      "questionText": "In what year did cross-country mountain biking make its debut as an Olympic sport in Atlanta?",
-      "answerText": "1996",
+      "questionText": "In what year did cross-country mountain biking make its debut as an Olympic sport in Atlanta? A) 1988, B) 1992, C) 1996, D) 2000",
+      "answerText": "1996 (C)",
       "tidbits": "Bart Brentjens and Paola Pezzo won the first Olympic mountain biking gold medals."
     },
     {
@@ -218,7 +218,7 @@
       "id": "yellow-005",
       "category": "yellow",
       "difficulty": "medium",
-      "questionText": "Which legendary framebuilder built the first custom-welded mountain bike frame in 1977 and founded Breezer Bikes?",
+      "questionText": "Which legendary Marin County framebuilder hand-brazed the first custom-welded mountain bike frame in 1977?",
       "answerText": "Joe Breeze",
       "tidbits": "Breezer #1 is displayed in the Smithsonian Institution."
     },
@@ -258,15 +258,15 @@
       "id": "yellow-010",
       "category": "yellow",
       "difficulty": "hard",
-      "questionText": "Which iconic 1990s mountain bike brand did Tom Ritchey, Gary Fisher, and Charlie Kelly co-found?",
+      "questionText": "In 1979, Tom Ritchey, Gary Fisher, and Charlie Kelly co-founded the first dedicated off-road bicycle company, giving the sport its enduring name. What was that company called?",
       "answerText": "MountainBikes",
-      "tidbits": "Founded in 1979, the company literally gave the entire sport its name."
+      "tidbits": "They trademarked the name in 1979, though it quickly became the generic term for the entire sport worldwide."
     },
     {
       "id": "purple-001",
       "category": "purple",
       "difficulty": "easy",
-      "questionText": "What is the name of the neutral, balanced standing stance riders use when descending \u2014 pedals level, knees and elbows bent?",
+      "questionText": "What is the name of the neutral, balanced standing stance riders use when descending — pedals level, knees and elbows bent?",
       "answerText": "The attack position (ready position)",
       "tidbits": "Staying centered with 'heavy feet, light hands' lets the bike move beneath you over bumps."
     },
@@ -274,7 +274,7 @@
       "id": "purple-002",
       "category": "purple",
       "difficulty": "easy",
-      "questionText": "Which brake \u2014 front or rear \u2014 provides the majority of a mountain bike's stopping power?",
+      "questionText": "Which brake — front or rear — provides the majority of a mountain bike's stopping power?",
       "answerText": "The front brake",
       "tidbits": "Weight shifts forward under braking, giving the front tire roughly 70% of total stopping power."
     },
@@ -308,7 +308,7 @@
       "difficulty": "medium",
       "questionText": "Where should a rider look when navigating a technical section with rocks or tight trees?",
       "answerText": "Down the trail where you want to go",
-      "tidbits": "Target fixation \u2014 staring at a rock or tree \u2014 subconsciously steers your bike straight into it."
+      "tidbits": "Target fixation — staring at a rock or tree — subconsciously steers your bike straight into it."
     },
     {
       "id": "purple-007",
@@ -362,7 +362,7 @@
       "id": "green-003",
       "category": "green",
       "difficulty": "easy",
-      "questionText": "What liquid is poured inside tubeless mountain bike tires to automatically plug small punctures?",
+      "questionText": "What latex-based liquid is poured inside tire casings that run without inner tubes to automatically plug small punctures?",
       "answerText": "Tubeless sealant",
       "tidbits": "Latex-based sealant seals thorn holes and allows riders to run lower tire pressures without pinch flats."
     },
@@ -394,8 +394,8 @@
       "id": "green-007",
       "category": "green",
       "difficulty": "medium",
-      "questionText": "What type of flat tire occurs when an inner tube gets pinched between the rim and a rock upon hard impact?",
-      "answerText": "A pinch flat (snakebite)",
+      "questionText": "What type of inner-tube puncture—nicknamed a 'snakebite' for its twin holes—happens when a tire bottoms out hard against a rock or root?",
+      "answerText": "A pinch flat",
       "tidbits": "Named for the twin puncture holes it leaves, pinch flats are virtually eliminated by running tubeless."
     },
     {
@@ -442,23 +442,23 @@
       "id": "orange-003",
       "category": "orange",
       "difficulty": "easy",
-      "questionText": "What is the famous freeride competition in Utah where athletes build their own lines down sheer desert cliffs?",
-      "answerText": "Red Bull Rampage",
-      "tidbits": "Riders and their two-person dig crews spend days sculpting jumps and drops before judged finals."
+      "questionText": "What is the mountain bike racing discipline abbreviated 'DH,' where riders race individually against the clock down steep, technical courses?",
+      "answerText": "Downhill",
+      "tidbits": "World Cup Downhill courses feature huge jumps, rock gardens, and speeds exceeding 45 mph, with races often decided by tenths of a second."
     },
     {
       "id": "orange-004",
       "category": "orange",
       "difficulty": "medium",
-      "questionText": "How much suspension travel do modern World Cup Downhill (DH) race bikes typically have?",
-      "answerText": "Around 200 millimeters",
+      "questionText": "How much suspension travel do modern World Cup Downhill (DH) race bikes typically have? A) 100 millimeters, B) 140 millimeters, C) 200 millimeters, D) 300 millimeters",
+      "answerText": "200 millimeters (C)",
       "tidbits": "Downhill bikes use dual-crown forks and rugged frames built strictly for descending."
     },
     {
       "id": "orange-005",
       "category": "orange",
       "difficulty": "medium",
-      "questionText": "What global festival series features slopestyle, dual slalom, whip-offs, and downhill events in places like Whistler and Rotorua?",
+      "questionText": "What global festival series features slopestyle, whip-offs, speed-and-style, and downhill events in places like Whistler and Rotorua?",
       "answerText": "Crankworx",
       "tidbits": "Founded in Whistler in 2004, Crankworx is the premier celebration of gravity mountain biking."
     },
@@ -474,8 +474,8 @@
       "id": "orange-007",
       "category": "orange",
       "difficulty": "medium",
-      "questionText": "What short, explosive 20-minute cross-country race format determines starting grid positions for Sunday's main XCO World Cup race?",
-      "answerText": "Short Track (XCC)",
+      "questionText": "What explosive 20-minute cross-country race format (abbreviated XCC) determines starting grid positions for Sunday's main World Cup race?",
+      "answerText": "Short Track",
       "tidbits": "XCC features fast, tactical pack racing on a brief loop."
     },
     {

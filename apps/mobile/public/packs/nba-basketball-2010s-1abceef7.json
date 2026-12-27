@@ -2,8 +2,8 @@
   "metadata": {
     "id": "1abceef7-6b88-4c4c-961f-ab0bcf594b16",
     "name": "NBA Basketball (2010s)",
-    "description": "The 2010-2019 NBA decade \u2014 the Heatles, Spurs motion offense, Warriors dynasty, Cleveland's 3-1 comeback, iconic shots, MVPs, and unforgettable draft classes.",
-    "version": "1.0.0",
+    "description": "The 2010-2019 NBA decade — the Heatles, Spurs motion offense, Warriors dynasty, Cleveland's 3-1 comeback, iconic shots, MVPs, and unforgettable draft classes.",
+    "version": "1.1.0",
     "author": "Trivial World Team",
     "createdAt": "2026-12-26T06:09:55.000Z",
     "updatedAt": "2026-12-26T06:09:55.000Z",
@@ -16,10 +16,10 @@
       "orange": 10
     },
     "totalQuestions": 60,
-    "checksum": "ea6d5c05a2f24d0893c10024ead9be3d2f77471593b6fe1168b1fe0f6f76d1c5",
+    "checksum": "093760e59cfa12ee07d48eb8efd66a03b624f976963376774dcc2e1a6543fe85",
     "schemaVersion": "1.0.0",
     "contentEncoding": "identity",
-    "size": 23018
+    "size": 23501
   },
   "questions": [
     {
@@ -170,7 +170,7 @@
       "id": "pink-009",
       "category": "pink",
       "difficulty": "hard",
-      "questionText": "Which Warriors lineup featuring Draymond Green at center was nicknamed the 'Death Lineup'?",
+      "questionText": "Name the five Golden State Warriors players who comprised the original 2014-16 'Death Lineup' with Draymond Green at center.",
       "answerText": "Curry, Thompson, Iguodala, Barnes, and Green",
       "tidbits": "When Kevin Durant replaced Harrison Barnes in 2016, the upgraded unit was nicknamed the 'Hamptons Five.'"
     },
@@ -226,17 +226,17 @@
       "id": "yellow-006",
       "category": "yellow",
       "difficulty": "medium",
-      "questionText": "Which player did the San Antonio Spurs trade to the Toronto Raptors in July 2018 for DeMar DeRozan?",
-      "answerText": "Kawhi Leonard",
-      "tidbits": "Leonard delivered Toronto's first championship in his lone season there before signing with the Clippers."
+      "questionText": "Which head coach led the Dallas Mavericks to their 2011 NBA Championship upset over the Miami Heat?",
+      "answerText": "Rick Carlisle",
+      "tidbits": "Carlisle's zone-defense adjustments and spacing around Dirk Nowitzki dismantled Miami's Big Three in six games."
     },
     {
       "id": "yellow-007",
       "category": "yellow",
       "difficulty": "medium",
-      "questionText": "Which NBA Finals MVP won the award in 2015 after moving into the starting lineup in Game 4 to guard LeBron James?",
-      "answerText": "Andre Iguodala",
-      "tidbits": "Iguodala became the first Finals MVP in NBA history who did not start a single regular-season game that year."
+      "questionText": "Which NBA commissioner succeeded David Stern in February 2014?",
+      "answerText": "Adam Silver",
+      "tidbits": "Less than three months into his tenure, Silver earned widespread praise for swiftly issuing a lifetime ban to Clippers owner Donald Sterling."
     },
     {
       "id": "yellow-008",
@@ -250,9 +250,9 @@
       "id": "yellow-009",
       "category": "yellow",
       "difficulty": "hard",
-      "questionText": "Which veteran coach guided the Golden State Warriors to three titles in the 2010s after being hired in 2014?",
-      "answerText": "Steve Kerr",
-      "tidbits": "Kerr won 67 games in his rookie coaching season in 2014-15 and 73 games the next year."
+      "questionText": "Which former NBA player and executive took over as general manager of the Toronto Raptors in 2013 and engineered their 2019 championship roster?",
+      "answerText": "Masai Ujiri",
+      "tidbits": "Ujiri's bold 2018 gamble to trade franchise favorite DeMar DeRozan for Kawhi Leonard and Danny Green delivered Toronto its first NBA title."
     },
     {
       "id": "yellow-010",
@@ -330,16 +330,16 @@
       "id": "purple-009",
       "category": "purple",
       "difficulty": "hard",
-      "questionText": "Who was the first unanimous NBA MVP in league history, winning all 131 first-place votes in 2016?",
-      "answerText": "Stephen Curry",
-      "tidbits": "Curry led the NBA in both scoring (30.1 PPG) and steals (2.1 SPG) while making 402 three-pointers."
+      "questionText": "Which Dallas Mavericks guard famously got a Larry O'Brien Trophy tattoo before the 2010-11 season and then scored 27 points in Game 6 of the 2011 Finals to help clinch it?",
+      "answerText": "Jason Terry",
+      "tidbits": "Known as 'The Jet,' Terry outscored LeBron James in the 2011 Finals fourth quarters and immediately validated his preseason tattoo."
     },
     {
       "id": "purple-010",
       "category": "purple",
       "difficulty": "hard",
-      "questionText": "Which 2016 NBA Slam Dunk Contest duel between Aaron Gordon and Zach LaVine ended with LaVine winning in how many overtime dunk-offs?",
-      "answerText": "Two",
+      "questionText": "How many overtime dunk-off rounds did Zach LaVine need to edge out Aaron Gordon in the iconic 2016 NBA Slam Dunk Contest? A) One, B) Two, C) Three, D) Four",
+      "answerText": "Two (B)",
       "tidbits": "Gordon's sit-down dunk over Stuff the Magic Dragon became one of the most iconic dunks in contest history."
     },
     {
@@ -362,16 +362,16 @@
       "id": "green-003",
       "category": "green",
       "difficulty": "easy",
-      "questionText": "How many three-pointers did Stephen Curry make during his 2015-16 regular season, becoming the first player to surpass 400?",
-      "answerText": "402",
+      "questionText": "How many three-pointers did Stephen Curry make during his 2015-16 regular season, becoming the first player to surpass 400? A) 402, B) 418, C) 435, D) 451",
+      "answerText": "402 (A)",
       "tidbits": "Curry shattered his own previous single-season record of 286 set just one year earlier."
     },
     {
       "id": "green-004",
       "category": "green",
       "difficulty": "medium",
-      "questionText": "How many points did Klay Thompson score in an NBA-record single quarter against the Sacramento Kings in January 2015?",
-      "answerText": "37",
+      "questionText": "How many points did Klay Thompson score in an NBA-record single quarter against the Sacramento Kings in January 2015? A) 33, B) 37, C) 41, D) 45",
+      "answerText": "37 (B)",
       "tidbits": "Thompson went 13-for-13 from the field and 9-for-9 from three in the third quarter."
     },
     {
@@ -386,8 +386,8 @@
       "id": "green-006",
       "category": "green",
       "difficulty": "medium",
-      "questionText": "How many consecutive games did the 2012-13 Miami Heat win during the second-longest winning streak in NBA history?",
-      "answerText": "27",
+      "questionText": "How many consecutive games did the 2012-13 Miami Heat win during the second-longest winning streak in NBA history? A) 22, B) 27, C) 31, D) 33",
+      "answerText": "27 (B)",
       "tidbits": "Only the 1971-72 Los Angeles Lakers (33 straight) have ever had a longer single-season streak."
     },
     {
@@ -402,8 +402,8 @@
       "id": "green-008",
       "category": "green",
       "difficulty": "medium",
-      "questionText": "How many consecutive missed three-pointers did the Houston Rockets shoot in Game 7 of the 2018 Western Conference Finals?",
-      "answerText": "27",
+      "questionText": "How many consecutive missed three-pointers did the Houston Rockets shoot in Game 7 of the 2018 Western Conference Finals? A) 19, B) 23, C) 27, D) 32",
+      "answerText": "27 (C)",
       "tidbits": "Houston went 7-for-44 from deep overall in a 101-92 loss to Golden State."
     },
     {
@@ -434,9 +434,9 @@
       "id": "orange-002",
       "category": "orange",
       "difficulty": "easy",
-      "questionText": "Who was selected first overall in the 2011 NBA Draft by the Cleveland Cavaliers?",
-      "answerText": "Kyrie Irving",
-      "tidbits": "Irving won Rookie of the Year in 2012 after playing just 11 college games at Duke."
+      "questionText": "Who was selected first overall in the 2015 NBA Draft by the Minnesota Timberwolves?",
+      "answerText": "Karl-Anthony Towns",
+      "tidbits": "Towns went on to win 2016 NBA Rookie of the Year unanimously after averaging 18.3 points and 10.5 rebounds per game."
     },
     {
       "id": "orange-003",
@@ -458,17 +458,17 @@
       "id": "orange-005",
       "category": "orange",
       "difficulty": "medium",
-      "questionText": "How many consecutive NBA Finals did LeBron James reach during the 2010s (from 2011 to 2018)?",
-      "answerText": "Eight",
+      "questionText": "How many consecutive NBA Finals did LeBron James reach during his 2010s streak with Miami and Cleveland? A) Six, B) Seven, C) Eight, D) Nine",
+      "answerText": "Eight (C)",
       "tidbits": "He reached four straight with Miami (2011-2014) and four straight with Cleveland (2015-2018)."
     },
     {
       "id": "orange-006",
       "category": "orange",
       "difficulty": "medium",
-      "questionText": "Who won NBA Defensive Player of the Year in both 2015 and 2016?",
-      "answerText": "Kawhi Leonard",
-      "tidbits": "Leonard became the first non-center to win back-to-back Defensive Player of the Year awards since Dennis Rodman."
+      "questionText": "Which Golden State Warriors forward won NBA Defensive Player of the Year in 2017?",
+      "answerText": "Draymond Green",
+      "tidbits": "Green also led the NBA in steals per game (2.0) that season while anchoring the Warriors' switch-everything defense."
     },
     {
       "id": "orange-007",

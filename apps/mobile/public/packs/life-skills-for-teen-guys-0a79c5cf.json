@@ -3,7 +3,7 @@
     "id": "0a79c5cf-37c1-418d-be0b-4c75ba2ba16e",
     "name": "Life Skills for Teen Guys",
     "description": "Practical know-how for teen guys, from navigation, safety, and money to online smarts, style, health, fitness, and sportsmanship.",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "author": "Trivial World Team",
     "createdAt": "2026-12-25T11:08:50.132Z",
     "updatedAt": "2026-12-25T11:08:50.132Z",
@@ -16,10 +16,10 @@
       "orange": 15
     },
     "totalQuestions": 90,
-    "checksum": "398d92206990d2f2f0cab73ce6ef00b2ca947a3ddf4eac234cef317e29a44a5c",
+    "checksum": "cda6a83debdb85d8efa67a0138d06e441fd3153c7235081f947a5138a9657fa5",
     "schemaVersion": "1.0.0",
     "contentEncoding": "identity",
-    "size": 22919
+    "size": 23493
   },
   "questions": [
     {
@@ -131,7 +131,7 @@
       "id": "pink-006",
       "category": "pink",
       "difficulty": "medium",
-      "questionText": "What is it called when you send your reply to everyone on an email thread instead of just the sender?",
+      "questionText": "What email button sends your response to every person on the thread instead of just the original sender?",
       "answerText": "Reply all"
     },
     {
@@ -306,8 +306,8 @@
       "id": "green-001",
       "category": "green",
       "difficulty": "easy",
-      "questionText": "About how many hours of sleep a night do most teenagers need?",
-      "answerText": "8 to 10 hours"
+      "questionText": "According to the CDC and American Academy of Sleep Medicine, how many hours of sleep per night do teenagers aged 13-18 need? A) 5 to 6 hours, B) 6 to 7 hours, C) 8 to 10 hours, D) 11 to 13 hours",
+      "answerText": "8 to 10 hours (C)"
     },
     {
       "id": "green-002",
@@ -320,8 +320,8 @@
       "id": "green-003",
       "category": "green",
       "difficulty": "easy",
-      "questionText": "For about how many seconds does the CDC recommend scrubbing your hands with soap?",
-      "answerText": "20 seconds"
+      "questionText": "For how many seconds does the CDC recommend scrubbing your hands with soap? A) 5 seconds, B) 10 seconds, C) 20 seconds, D) 60 seconds",
+      "answerText": "20 seconds (C)"
     },
     {
       "id": "green-004",
@@ -411,8 +411,8 @@
       "id": "orange-006",
       "category": "orange",
       "difficulty": "medium",
-      "questionText": "About how many minutes at a time is it typical to apply ice to a minor sprain?",
-      "answerText": "15 to 20 minutes"
+      "questionText": "For a minor sprain, how many minutes at a time do standard first-aid guidelines recommend applying ice? A) 3 to 5 minutes, B) 15 to 20 minutes, C) 45 to 60 minutes, D) 2 hours",
+      "answerText": "15 to 20 minutes (B)"
     },
     {
       "id": "orange-007",
@@ -425,7 +425,7 @@
       "id": "orange-008",
       "category": "orange",
       "difficulty": "medium",
-      "questionText": "What eye-break guideline says: every 20 minutes, look at something 20 feet away for 20 seconds?",
+      "questionText": "What is the name of the optometrists' screen-break guideline that advises looking into the distance at regular intervals to ease digital eye strain?",
       "answerText": "20-20-20 rule"
     },
     {
@@ -446,7 +446,7 @@
       "id": "blue-011",
       "category": "blue",
       "difficulty": "hard",
-      "questionText": "What is the name of the 0\u00b0 line of longitude that runs through Greenwich, England?",
+      "questionText": "What is the name of the 0° line of longitude that runs through Greenwich, England?",
       "answerText": "Prime meridian"
     },
     {
@@ -467,7 +467,7 @@
       "id": "blue-014",
       "category": "blue",
       "difficulty": "hard",
-      "questionText": "What is the term for the ratio between a distance on a map and the matching distance on the ground?",
+      "questionText": "What cartographic feature expresses the ratio between a measured distance on a chart and the corresponding real-world distance on the ground?",
       "answerText": "Map scale"
     },
     {
@@ -509,7 +509,7 @@
       "id": "pink-015",
       "category": "pink",
       "difficulty": "hard",
-      "questionText": "What kind of encryption ensures that only the sender and the intended recipient can read a message, not even the service carrying it?",
+      "questionText": "What messaging security method scrambles data on the sender's device so that only the intended recipient—not even the service provider—can decode it?",
       "answerText": "End-to-end encryption"
     },
     {
@@ -593,28 +593,28 @@
       "id": "green-012",
       "category": "green",
       "difficulty": "hard",
-      "questionText": "What software stores your logins in an encrypted vault so you can use a different strong password for every account?",
+      "questionText": "What software stores all of your login credentials in an encrypted vault so you can use a unique, complex login for every site?",
       "answerText": "Password manager"
     },
     {
       "id": "green-013",
       "category": "green",
       "difficulty": "hard",
-      "questionText": "What stage of sleep, marked by rapid eye movement, is when most vivid dreaming happens?",
+      "questionText": "During which stage of the sleep cycle does most vivid dreaming occur while your eyes dart quickly beneath closed eyelids?",
       "answerText": "REM sleep"
     },
     {
       "id": "green-014",
       "category": "green",
       "difficulty": "hard",
-      "questionText": "What thinking bias is the tendency to seek out and favor information that confirms what you already believe?",
+      "questionText": "What cognitive bias describes the tendency to search for and favor evidence that supports your existing beliefs while dismissing contradictory facts?",
       "answerText": "Confirmation bias"
     },
     {
       "id": "green-015",
       "category": "green",
       "difficulty": "hard",
-      "questionText": "What safety device in a home's electrical panel trips and cuts power when a circuit is overloaded?",
+      "questionText": "What automatic safety switch in a home's electrical panel trips to cut power when too much electrical current flows through a line?",
       "answerText": "Circuit breaker"
     },
     {
@@ -628,14 +628,14 @@
       "id": "orange-012",
       "category": "orange",
       "difficulty": "hard",
-      "questionText": "A common estimate of maximum heart rate is found by subtracting your age from what number?",
-      "answerText": "220"
+      "questionText": "A common estimate of maximum heart rate is found by subtracting your age from what number? A) 180, B) 200, C) 220, D) 250",
+      "answerText": "220 (C)"
     },
     {
       "id": "orange-013",
       "category": "orange",
       "difficulty": "hard",
-      "questionText": "What is the term for muscle soreness that shows up a day or two after unfamiliar or intense exercise, often abbreviated DOMS?",
+      "questionText": "What does the fitness acronym DOMS—used for the stiffness and aching that peaks 24 to 48 hours after an unfamiliar workout—stand for?",
       "answerText": "Delayed onset muscle soreness"
     },
     {

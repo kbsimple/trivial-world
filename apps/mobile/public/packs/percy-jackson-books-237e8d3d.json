@@ -3,7 +3,7 @@
     "id": "237e8d3d-1cfc-4571-bbee-03304e89360c",
     "name": "Percy Jackson Books",
     "description": "Camp Half-Blood, Olympian gods, epic quests, prophecies, monsters, and magical items from Rick Riordan's Percy Jackson & the Olympians series.",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "author": "Trivial World Team",
     "createdAt": "2026-12-26T06:09:55.000Z",
     "updatedAt": "2026-12-26T06:09:55.000Z",
@@ -16,10 +16,10 @@
       "orange": 10
     },
     "totalQuestions": 60,
-    "checksum": "a5c88b95f583a90811109bd34b43efe74927acb097ef3f9e03ae7103e85399ad",
+    "checksum": "6a881619bd07a8983e5213e70c4971dd65dd8057603a01589a0fbfd43035e7aa",
     "schemaVersion": "1.0.0",
     "contentEncoding": "identity",
-    "size": 22799
+    "size": 23047
   },
   "questions": [
     {
@@ -74,7 +74,7 @@
       "id": "blue-007",
       "category": "blue",
       "difficulty": "medium",
-      "questionText": "What is the name of the vast underground maze created by Daedalus that is central to the fourth book?",
+      "questionText": "What is the name of the vast, ever-shifting underground maze central to the fourth book?",
       "answerText": "The Labyrinth",
       "tidbits": "The Labyrinth stretches beneath the entire United States and shifts constantly unless navigated with a clear-sighted mortal or Ariadne's string."
     },
@@ -146,7 +146,7 @@
       "id": "pink-006",
       "category": "pink",
       "difficulty": "medium",
-      "questionText": "Who is the daughter of Zeus who was turned into a pine tree on Half-Blood Hill before being revived by the Golden Fleece?",
+      "questionText": "Who is the daughter of Zeus who was turned into a pine tree on Half-Blood Hill before being revived by a magical healing relic?",
       "answerText": "Thalia Grace",
       "tidbits": "Thalia later joins the Hunters of Artemis to avoid turning sixteen and triggering the Great Prophecy."
     },
@@ -170,7 +170,7 @@
       "id": "pink-009",
       "category": "pink",
       "difficulty": "hard",
-      "questionText": "Which daughter of Ares leads the quest for the Golden Fleece before Percy and Annabeth catch up to her?",
+      "questionText": "Which daughter of Ares leads the quest into the Sea of Monsters before Percy and Annabeth catch up to her?",
       "answerText": "Clarisse La Rue",
       "tidbits": "Clarisse also defeats the Lydian drakon in The Last Olympian after Silena Beauregard falls in battle."
     },
@@ -218,9 +218,9 @@
       "id": "yellow-005",
       "category": "yellow",
       "difficulty": "medium",
-      "questionText": "Who actually makes the final choice foretold in the Great Prophecy to defeat Kronos?",
-      "answerText": "Luke Castellan",
-      "tidbits": "Percy hands Annabeth's knife to Luke, who strikes his own Achilles heel to destroy Kronos's vessel."
+      "questionText": "Which bull-headed mythological monster does Percy defeat on Half-Blood Hill in The Lightning Thief using its own broken horn?",
+      "answerText": "The Minotaur",
+      "tidbits": "Percy keeps the snapped Minotaur horn as a trophy in his cabin, marking his very first monster victory before he even knows he is a demigod."
     },
     {
       "id": "yellow-006",
@@ -266,7 +266,7 @@
       "id": "purple-001",
       "category": "purple",
       "difficulty": "easy",
-      "questionText": "What is the name of Percy's celestial bronze sword that disguises itself as a ballpoint pen?",
+      "questionText": "What is the name of Percy's magical sword that disguises itself as a ballpoint pen?",
       "answerText": "Riptide",
       "tidbits": "Its ancient Greek name is Anaklusmos, and it always reappears in Percy's pocket if lost."
     },
@@ -274,17 +274,17 @@
       "id": "purple-002",
       "category": "purple",
       "difficulty": "easy",
-      "questionText": "What magical Yankees baseball cap does Annabeth wear to become invisible?",
-      "answerText": "A cap of invisibility",
+      "questionText": "Which Olympian goddess gifted Annabeth Chase her magical New York Yankees baseball cap that renders its wearer unseen?",
+      "answerText": "Athena",
       "tidbits": "Annabeth's mother, Athena, gifted her the New York Yankees cap."
     },
     {
       "id": "purple-003",
       "category": "purple",
       "difficulty": "easy",
-      "questionText": "What is the title of the fifth and final book in the original Percy Jackson & the Olympians series?",
-      "answerText": "The Last Olympian",
-      "tidbits": "Published in 2009, The Last Olympian culminates in the Battle of Manhattan."
+      "questionText": "Who is the author of the Percy Jackson & the Olympians book series?",
+      "answerText": "Rick Riordan",
+      "tidbits": "A former middle-school history and English teacher, Riordan created Percy Jackson as a bedtime story for his son Haley."
     },
     {
       "id": "purple-004",
@@ -300,7 +300,7 @@
       "difficulty": "medium",
       "questionText": "What food and drink heal demigods in small doses but will burn them to ashes if they consume too much?",
       "answerText": "Ambrosia and nectar",
-      "tidbits": "To each demigod, ambrosia and nectar taste like their favorite comfort food \u2014 for Percy, his mom's blue chocolate chip cookies."
+      "tidbits": "To each demigod, ambrosia and nectar taste like their favorite comfort food — for Percy, his mom's blue chocolate chip cookies."
     },
     {
       "id": "purple-006",
@@ -322,9 +322,9 @@
       "id": "purple-008",
       "category": "purple",
       "difficulty": "medium",
-      "questionText": "What is the name of the third book in the Percy Jackson & the Olympians series?",
-      "answerText": "The Titan's Curse",
-      "tidbits": "Published in 2007, it introduces Nico and Bianca di Angelo, Zoe Nightshade, and the Hunters of Artemis."
+      "questionText": "What is the Ancient Greek name inscribed on Percy's sword Riptide?",
+      "answerText": "Anaklusmos",
+      "tidbits": "Anaklusmos translates to 'Riptide' in Ancient Greek, and the enchanted blade always returns to Percy's pocket as a pen if he loses it."
     },
     {
       "id": "purple-009",
@@ -378,7 +378,7 @@
       "id": "green-005",
       "category": "green",
       "difficulty": "medium",
-      "questionText": "What kind of mythological creature is Mrs. O'Leary, the giant friendly pet Percy inherits from Daedalus?",
+      "questionText": "What kind of mythological creature is Mrs. O'Leary, the giant friendly pet Percy adopts in the fourth book?",
       "answerText": "A hellhound",
       "tidbits": "Mrs. O'Leary is the only friendly hellhound in the world and can shadow-travel across great distances."
     },
@@ -410,7 +410,7 @@
       "id": "green-009",
       "category": "green",
       "difficulty": "hard",
-      "questionText": "What is the name of the sea creature \u2014 half cow, half serpent \u2014 whose sacrifice could destroy Olympus in The Titan's Curse?",
+      "questionText": "What is the name of the sea creature — half cow, half serpent — whose sacrifice could destroy Olympus in The Titan's Curse?",
       "answerText": "The Ophiotaurus",
       "tidbits": "Percy nicknames the Ophiotaurus 'Bessie' before learning its true mythological power."
     },
@@ -418,7 +418,7 @@
       "id": "green-010",
       "category": "green",
       "difficulty": "hard",
-      "questionText": "Which Cyclops guards the Golden Fleece and tricks satyrs into his cave using its power?",
+      "questionText": "Which Cyclops guards the magical healing relic on his island and tricks satyrs into his cave using its power?",
       "answerText": "Polyphemus",
       "tidbits": "Just like Odysseus in the Odyssey, Annabeth uses the alias 'Nobody' to outwit Polyphemus."
     },
@@ -434,8 +434,8 @@
       "id": "orange-002",
       "category": "orange",
       "difficulty": "easy",
-      "questionText": "What cabin number at Camp Half-Blood belongs to Poseidon?",
-      "answerText": "Cabin 3",
+      "questionText": "What cabin number at Camp Half-Blood belongs to Poseidon? A) Cabin 1, B) Cabin 3, C) Cabin 7, D) Cabin 11",
+      "answerText": "Cabin 3 (B)",
       "tidbits": "Cabins 1, 2, and 3 belong to Zeus, Hera, and Poseidon, respectively."
     },
     {
@@ -466,8 +466,8 @@
       "id": "orange-006",
       "category": "orange",
       "difficulty": "medium",
-      "questionText": "Which cabin at Camp Half-Blood houses all unclaimed demigods before Percy's wish at the end of the series?",
-      "answerText": "Cabin 11 (Hermes)",
+      "questionText": "Which Olympian god's cabin at Camp Half-Blood houses all unclaimed demigods before Percy's wish at the end of the series?",
+      "answerText": "Hermes (Cabin 11)",
       "tidbits": "Because Hermes is the god of travelers, Cabin 11 welcomes all visitors and unclaimed campers."
     },
     {
@@ -498,7 +498,7 @@
       "id": "orange-010",
       "category": "orange",
       "difficulty": "hard",
-      "questionText": "What magical bronze automatons are activated by Annabeth's Daedalus plan to help defend Manhattan?",
+      "questionText": "Under Annabeth's emergency defense plan in The Last Olympian, what unexpected defenders across Manhattan spring to life to help fight Kronos's army?",
       "answerText": "The city's statues",
       "tidbits": "Statues across New York City, including figures from parks and plazas, march into battle for Olympus."
     }

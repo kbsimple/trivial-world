@@ -2,8 +2,8 @@
   "metadata": {
     "id": "01f67733-84bf-4778-8f8c-faa31285d87b",
     "name": "Mainstream Media Manipulation",
-    "description": "How headlines, framing, omissions, visuals, and algorithms shape public perception\u2014from selective edits and misleading stats to access journalism and viral narratives.",
-    "version": "1.0.0",
+    "description": "How headlines, framing, omissions, visuals, and algorithms shape public perception—from selective edits and misleading stats to access journalism and viral narratives.",
+    "version": "1.1.0",
     "author": "Trivial World Team",
     "createdAt": "2026-12-25T12:04:50.627Z",
     "updatedAt": "2026-12-25T12:04:50.627Z",
@@ -16,10 +16,10 @@
       "orange": 10
     },
     "totalQuestions": 60,
-    "checksum": "7824cb16a0396664a61009a0545b66821e5d3e7aeb93a65ca888d430589f7c90",
+    "checksum": "6d16527f3308e80b073df8e50abc715b4bedb5be55c0b21d35ce4fb90c0c8fc6",
     "schemaVersion": "1.0.0",
     "contentEncoding": "identity",
-    "size": 27686
+    "size": 27943
   },
   "questions": [
     {
@@ -33,7 +33,7 @@
       "id": "blue-002",
       "category": "blue",
       "difficulty": "easy",
-      "questionText": "In an August 2024 report, Pew Research Center noted that Americans were more likely to get local news about crime than about any other local topic except the weather, and cited an old journalism clich\u00e9 that begins \"If it bleeds...\" What two words finish that saying?",
+      "questionText": "In an August 2024 report, Pew Research Center noted that Americans were more likely to get local news about crime than about any other local topic except the weather, and cited an old journalism cliché that begins \"If it bleeds...\" What two words finish that saying?",
       "answerText": "It leads"
     },
     {
@@ -61,8 +61,8 @@
       "id": "blue-006",
       "category": "blue",
       "difficulty": "medium",
-      "questionText": "When the U.S. froze foreign aid in early 2025, Reporters Without Borders cited a USAID fact sheet, since taken offline, showing the agency had funded training and support for how many journalists worldwide in 2023?",
-      "answerText": "6,200"
+      "questionText": "When the U.S. froze foreign aid in early 2025, Reporters Without Borders cited a USAID fact sheet, since taken offline, showing the agency had funded training and support for how many journalists worldwide in 2023? A) 1,200, B) 3,500, C) 6,200, D) 12,400",
+      "answerText": "6,200 (C)"
     },
     {
       "id": "blue-007",
@@ -82,8 +82,8 @@
       "id": "blue-009",
       "category": "blue",
       "difficulty": "hard",
-      "questionText": "A BBC Panorama documentary aired before the 2024 U.S. election joined two parts of Donald Trump's January 6, 2021, speech so they appeared continuous, making it seem he urged supporters to march and \"fight like hell.\" According to The Guardian, how many minutes apart were the two sentences actually spoken?",
-      "answerText": "54 minutes"
+      "questionText": "A BBC Panorama documentary aired before the 2024 U.S. election joined two parts of Donald Trump's January 6, 2021, speech so they appeared continuous, making it seem he urged supporters to march and \"fight like hell.\" According to The Guardian, how many minutes apart were the two sentences actually spoken? A) 12 minutes, B) 28 minutes, C) 54 minutes, D) 90 minutes",
+      "answerText": "54 minutes (C)"
     },
     {
       "id": "blue-010",
@@ -152,7 +152,7 @@
       "id": "pink-009",
       "category": "pink",
       "difficulty": "hard",
-      "questionText": "In their 2025 book \"Original Sin,\" CNN's Jake Tapper and Axios's Alex Thompson argued that President Joe Biden's decline had been covered up. Critics of Biden-era coverage said some reporters avoided tough scrutiny of his fitness to keep access to sources. What is this kind of reporting called?",
+      "questionText": "In their 2025 book \"Original Sin,\" CNN's Jake Tapper and Axios's Alex Thompson argued that President Joe Biden's decline had been covered up. Critics of Biden-era coverage said some reporters avoided tough scrutiny of his fitness to preserve cozy relationships and exclusive interviews with White House insiders. What is this kind of reporting called?",
       "answerText": "Access journalism"
     },
     {
@@ -194,7 +194,7 @@
       "id": "yellow-005",
       "category": "yellow",
       "difficulty": "medium",
-      "questionText": "The Mackinac Center, which promotes a model named for its late vice president Joseph Overton, uses Prohibition as an example of how the range of acceptable policies can change: banning alcohol was once law, and later unthinkable. What is that range of currently acceptable policies called?",
+      "questionText": "The Mackinac Center uses Prohibition as an example of how the range of politically acceptable policies can shift: banning alcohol was once law, and later unthinkable. What is this shifting range of currently acceptable policies called?",
       "answerText": "Overton window"
     },
     {
@@ -208,14 +208,14 @@
       "id": "yellow-007",
       "category": "yellow",
       "difficulty": "medium",
-      "questionText": "In August 2024, the Bureau of Labor Statistics said U.S. employers had added how many fewer jobs than first reported over the year through March 2024, a revision that drew far less attention than the monthly jobs headlines?",
-      "answerText": "818,000"
+      "questionText": "In August 2024, the Bureau of Labor Statistics said U.S. employers had added how many fewer jobs than first reported over the year through March 2024, a revision that drew far less attention than the monthly jobs headlines? A) 215,000, B) 490,000, C) 818,000, D) 1,450,000",
+      "answerText": "818,000 (C)"
     },
     {
       "id": "yellow-008",
       "category": "yellow",
       "difficulty": "medium",
-      "questionText": "In a 2002 speech, novelist Michael Crichton described reading a newspaper story about a subject you know well, such as physics or show business, finding it badly wrong, then turning the page and trusting its coverage of distant affairs. What effect did he name after physicist Murray Gell-Mann?",
+      "questionText": "In a 2002 speech, novelist Michael Crichton described reading a newspaper story about a subject you know well, such as physics or show business, finding it badly wrong, then turning the page and trusting its coverage of distant affairs. What \"amnesia effect,\" named after a Nobel Prize-winning physicist, did he coin for this?",
       "answerText": "Gell-Mann amnesia effect"
     },
     {
@@ -278,7 +278,7 @@
       "id": "purple-007",
       "category": "purple",
       "difficulty": "medium",
-      "questionText": "In a 2018 Stanford study of more than one million front-page website images from around the 2016 election, economist Levi Boxell found that websites portrayed politicians aligned with their users' partisan preferences with more positive facial expressions. What is the term for choosing an unflattering still, such as a mid-blink or grimace, to shape how a public figure looks?",
+      "questionText": "In a 2018 Stanford study of more than one million front-page website images from around the 2016 election, economist Levi Boxell found that websites portrayed ideologically aligned politicians with more positive facial expressions. What is the tactic of selecting an awkward mid-blink or grimace still to shape how a public figure looks?",
       "answerText": "Unflattering freeze-frame"
     },
     {
@@ -334,8 +334,8 @@
       "id": "green-005",
       "category": "green",
       "difficulty": "medium",
-      "questionText": "Health stories often present promising results from mice or rats as a coming cure for people. A 2024 PLOS Biology review found that only about what percentage of animal-tested treatments went on to receive regulatory approval for human use?",
-      "answerText": "5 percent"
+      "questionText": "Health stories often present promising results from mice or rats as a coming cure for people. A 2024 PLOS Biology review found that only about what percentage of animal-tested treatments went on to receive regulatory approval for human use? A) 5 percent, B) 20 percent, C) 40 percent, D) 65 percent",
+      "answerText": "5 percent (A)"
     },
     {
       "id": "green-006",
@@ -348,7 +348,7 @@
       "id": "green-007",
       "category": "green",
       "difficulty": "medium",
-      "questionText": "In November 2024, PolitiFact rated Sen. Bernie Sanders's claim on CNN that inflation-adjusted weekly wages were lower than 50 years earlier as relying on \"cherry-picked\" data, noting his office's comparison started in February 1973, an unusual wage high point under Nixon-era price controls. What is this choice of starting point called?",
+      "questionText": "In November 2024, PolitiFact criticized a claim by Sen. Bernie Sanders on CNN that inflation-adjusted weekly wages were lower than 50 years earlier, noting his office's comparison started in February 1973, an unusual wage peak under Nixon-era price controls. What is this tactic of selecting an atypical starting date to skew a trend called?",
       "answerText": "Cherry-picked baseline"
     },
     {
@@ -369,7 +369,7 @@
       "id": "green-010",
       "category": "green",
       "difficulty": "hard",
-      "questionText": "A sensational 2024 Nature paper projected climate change would cost about $38 trillion a year by 2049 and drew wide coverage. When its authors retracted it in December 2025, the follow-up drew far less attention. What kind of notice did the journal publish to withdraw the paper?",
+      "questionText": "A sensational 2024 Nature paper projected climate change would cost about $38 trillion a year by 2049 and drew wide coverage. When the journal formally withdrew the paper in December 2025, the follow-up drew far less attention. What kind of official notice does a scientific journal publish to withdraw a flawed paper?",
       "answerText": "A retraction notice"
     },
     {
@@ -390,7 +390,7 @@
       "id": "orange-003",
       "category": "orange",
       "difficulty": "easy",
-      "questionText": "In a 2022 eye-tracking experiment published in the Journal of Broadcasting & Electronic Media, Texas Tech's R. Glenn Cummins and TCU's Dustin Hahn found that viewers watching sports highlights shown alongside players' statistics paid more overall attention to the highlight clips than to the numbers. What is this bias toward memorable moments, which can make a player look better than the stats show, called?",
+      "questionText": "In a 2022 eye-tracking experiment published in the Journal of Broadcasting & Electronic Media, Texas Tech's R. Glenn Cummins and TCU's Dustin Hahn found that viewers watching exciting game clips shown alongside players' statistics paid more overall attention to the flashy plays than to the numbers. What bias toward memorable moments, which can make a player look better than the stats show, does this illustrate?",
       "answerText": "Highlight-reel bias"
     },
     {

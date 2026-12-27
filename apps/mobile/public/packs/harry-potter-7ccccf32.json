@@ -3,16 +3,23 @@
     "id": "7ccccf32-8a20-4bc4-bab2-9dbe4d9c399e",
     "name": "Harry Potter",
     "description": "Questions spanning all seven books and eight films — spells, characters, magical creatures, Hogwarts lore, Quidditch, and the wizarding world.",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "author": "Trivial World Team",
     "createdAt": "2026-06-14T12:00:00.000Z",
     "updatedAt": "2026-06-14T12:00:00.000Z",
-    "categoryCounts": { "blue": 10, "pink": 10, "yellow": 10, "purple": 10, "green": 10, "orange": 10 },
+    "categoryCounts": {
+      "blue": 10,
+      "pink": 10,
+      "yellow": 10,
+      "purple": 10,
+      "green": 10,
+      "orange": 10
+    },
     "totalQuestions": 60,
-    "checksum": "26f79f2c72ca8c4fb6f6bfda7489fb1c903a334eef630acbd8ea42ef2c474062",
+    "checksum": "e44cec098b1c52a42cb2d23232f14981967e11fb09de33b3b6141a61f38eb45d",
     "schemaVersion": "1.0.0",
     "contentEncoding": "identity",
-    "size": 24475
+    "size": 24743
   },
   "questions": [
     {
@@ -75,25 +82,25 @@
       "id": "blue-008",
       "category": "blue",
       "difficulty": "hard",
-      "questionText": "What is the name of the forest bordering Hogwarts that is strictly off-limits to students?",
-      "answerText": "The Forbidden Forest",
-      "tidbits": "The Forbidden Forest is home to centaurs, unicorns, Acromantulas, and many other magical creatures."
+      "questionText": "What is the full street address of the Black family townhouse in London that serves as the headquarters of the Order of the Phoenix?",
+      "answerText": "12 Grimmauld Place",
+      "tidbits": "Hidden by the Fidelius Charm, the house literally squeezes into view between numbers 11 and 13 only for those who have been told the address by the Secret-Keeper."
     },
     {
       "id": "blue-009",
       "category": "blue",
       "difficulty": "hard",
-      "questionText": "On which floor of the Ministry of Magic is the Department of Mysteries located?",
-      "answerText": "Level nine",
+      "questionText": "On which floor of the Ministry of Magic is the Department of Mysteries located? A) Level five, B) Level seven, C) Level nine, D) Level eleven",
+      "answerText": "Level nine (C)",
       "tidbits": "The Department of Mysteries houses rooms studying time, space, thought, death, love, and prophecy."
     },
     {
       "id": "blue-010",
       "category": "blue",
       "difficulty": "hard",
-      "questionText": "What is the name of the Weasley family's home, famous for its disheveled, magical appearance?",
-      "answerText": "The Burrow",
-      "tidbits": "The Burrow appears to defy the laws of physics, held together largely by magic."
+      "questionText": "What is the name of the wizarding hospital in London hidden behind the Purge & Dowse Ltd. department store?",
+      "answerText": "St Mungo's Hospital for Magical Maladies and Injuries",
+      "tidbits": "Visitors enter St Mungo's by stepping through a shop window after speaking to a shabby mannequin inside."
     },
     {
       "id": "pink-001",
@@ -139,9 +146,9 @@
       "id": "pink-006",
       "category": "pink",
       "difficulty": "medium",
-      "questionText": "Which character is known as 'The Boy Who Lived' for surviving Voldemort's killing curse as an infant?",
-      "answerText": "Harry Potter",
-      "tidbits": "The love sacrifice of Harry's mother Lily created ancient magic that protected Harry from Voldemort's curse."
+      "questionText": "Which half-giant Hogwarts Keeper of Keys and Grounds first delivers Harry's acceptance letter and tells him he is a wizard?",
+      "answerText": "Rubeus Hagrid",
+      "tidbits": "Expelled from Hogwarts in his third year after Tom Riddle framed his pet Acromantula Aragog, Hagrid keeps the broken pieces of his wand inside his pink umbrella."
     },
     {
       "id": "pink-007",
@@ -171,8 +178,8 @@
       "id": "pink-010",
       "category": "pink",
       "difficulty": "hard",
-      "questionText": "What is Luna Lovegood's father's name, and what magazine does he publish?",
-      "answerText": "Xenophilius Lovegood; The Quibbler",
+      "questionText": "What is the name of the quirky wizarding magazine edited and published by Luna Lovegood's father, Xenophilius?",
+      "answerText": "The Quibbler",
       "tidbits": "The Quibbler publishes outlandish conspiracy theories but ironically breaks the true story of Voldemort's return."
     },
     {
@@ -187,9 +194,9 @@
       "id": "yellow-002",
       "category": "yellow",
       "difficulty": "easy",
-      "questionText": "What is the name of the climactic battle that takes place at Hogwarts in the final book?",
-      "answerText": "The Battle of Hogwarts",
-      "tidbits": "The Battle of Hogwarts takes place on May 2, 1998 — now celebrated as Harry Potter Day."
+      "questionText": "Which enchanted object does Harry stab with a basilisk fang to destroy his first Horcrux in the Chamber of Secrets?",
+      "answerText": "Tom Riddle's diary",
+      "tidbits": "Harry didn't even know the diary was a Horcrux at the time—Dumbledore didn't confirm what it truly was until Harry's sixth year."
     },
     {
       "id": "yellow-003",
@@ -203,8 +210,8 @@
       "id": "yellow-004",
       "category": "yellow",
       "difficulty": "medium",
-      "questionText": "In which year does Dumbledore destroy one of Voldemort's Horcruxes — the Gaunt family ring — but is cursed in the process?",
-      "answerText": "Between books 5 and 6 (the summer before Harry's sixth year)",
+      "questionText": "Which cursed Horcrux did Dumbledore destroy during the summer before Harry's sixth year, leaving his right hand blackened and withered?",
+      "answerText": "Marvolo Gaunt's ring",
       "tidbits": "Dumbledore knew destroying the ring's curse would eventually kill him, making his pact with Snape all the more poignant."
     },
     {
@@ -235,25 +242,25 @@
       "id": "yellow-008",
       "category": "yellow",
       "difficulty": "hard",
-      "questionText": "Which four Horcruxes are destroyed before Harry, Ron, and Hermione begin their hunt in book seven?",
-      "answerText": "Tom Riddle's diary, Marvolo Gaunt's ring, Salazar Slytherin's locket, Helga Hufflepuff's cup",
-      "tidbits": "The locket is destroyed by Ron using the Sword of Gryffindor, overcoming the Horcrux's psychological attack."
+      "questionText": "Which two of Voldemort's Horcruxes were already destroyed before Harry, Ron, and Hermione began their hunt in Deathly Hallows?",
+      "answerText": "Tom Riddle's diary and Marvolo Gaunt's ring",
+      "tidbits": "Harry destroyed the diary in his second year, and Dumbledore destroyed the ring with Gryffindor's sword before Harry's sixth year; the remaining Horcruxes were all destroyed during book seven."
     },
     {
       "id": "yellow-009",
       "category": "yellow",
       "difficulty": "hard",
-      "questionText": "What is the name of the prophecy that links Harry Potter and Voldemort, and who first heard it?",
-      "answerText": "The Prophecy of the Chosen One; Professor Trelawney (overheard by Snape)",
+      "questionText": "Which Hogwarts professor delivered the prophecy linking Harry Potter and Voldemort in the Hog's Head inn?",
+      "answerText": "Sybill Trelawney",
       "tidbits": "Because Snape only heard part of the prophecy before being caught, Voldemort chose Harry — not Neville Longbottom — as his target."
     },
     {
       "id": "yellow-010",
       "category": "yellow",
       "difficulty": "hard",
-      "questionText": "In what order were the Deathly Hallows originally owned, according to 'The Tale of the Three Brothers'?",
-      "answerText": "Elder Wand (first brother), Resurrection Stone (second brother), Cloak of Invisibility (third brother)",
-      "tidbits": "Death himself is said to have gifted the Hallows to three brothers who outwitted him at a dangerous bridge."
+      "questionText": "What are the first names of the three Peverell brothers from 'The Tale of the Three Brothers'?",
+      "answerText": "Antioch, Cadmus, and Ignotus",
+      "tidbits": "Harry Potter is a direct descendant of the youngest brother, Ignotus Peverell, which is how the Cloak of Invisibility was passed down to him."
     },
     {
       "id": "purple-001",
@@ -267,7 +274,7 @@
       "id": "purple-002",
       "category": "purple",
       "difficulty": "easy",
-      "questionText": "What spell conjures a Patronus to repel Dementors?",
+      "questionText": "What incantation conjures a silvery animal guardian to drive away Dementors?",
       "answerText": "Expecto Patronum",
       "tidbits": "A Patronus takes the form of an animal that reflects the caster's innermost character."
     },
@@ -291,7 +298,7 @@
       "id": "purple-005",
       "category": "purple",
       "difficulty": "medium",
-      "questionText": "What magical document, created by the four Marauders, shows every person's location within Hogwarts at any moment?",
+      "questionText": "What enchanted piece of parchment, created by Moony, Wormtail, Padfoot, and Prongs, reveals every person's live location inside Hogwarts?",
       "answerText": "The Marauder's Map",
       "tidbits": "The map must be activated by saying 'I solemnly swear that I am up to no good' and cleared with 'Mischief managed.'"
     },
@@ -323,15 +330,15 @@
       "id": "purple-009",
       "category": "purple",
       "difficulty": "hard",
-      "questionText": "What spell is used to transform an object into something else entirely, one of the most complex spells taught at Hogwarts?",
-      "answerText": "Transfiguration (not a single incantation — it is a discipline, e.g. Vera Verto)",
-      "tidbits": "Transfiguration is considered one of the most difficult and dangerous branches of magic taught at Hogwarts."
+      "questionText": "What incantation turns an animal into a water goblet in Professor McGonagall's Transfiguration class?",
+      "answerText": "Vera Verto",
+      "tidbits": "Ron Weasley famously bungled the spell with his taped-up wand in the second film, turning Scabbers into a furry goblet with a rat tail."
     },
     {
       "id": "purple-010",
       "category": "purple",
       "difficulty": "hard",
-      "questionText": "What charm, used on the trio's tent and the Order's headquarters, makes a space undetectable and untraceable?",
+      "questionText": "What immensely complex charm hides a secret—such as the location of the Order of the Phoenix headquarters—inside a single living soul known as the Secret-Keeper?",
       "answerText": "The Fidelius Charm",
       "tidbits": "Once the Fidelius Charm is cast, only the Secret-Keeper can reveal the location — even the inhabitants cannot betray it."
     },
@@ -403,16 +410,16 @@
       "id": "green-009",
       "category": "green",
       "difficulty": "hard",
-      "questionText": "What branch of magic governs the behavior of magical creatures, including dragons, hippogriffs, and merpeople, in wizarding law?",
-      "answerText": "The Department for the Regulation and Control of Magical Creatures",
+      "questionText": "Which Ministry of Magic department oversees the classification and welfare of dragons, hippogriffs, centaurs, and merpeople?",
+      "answerText": "Department for the Regulation and Control of Magical Creatures",
       "tidbits": "Hagrid's Care of Magical Creatures classes often feature creatures that the Ministry classifies as 'dangerous' or 'XXXXX.'"
     },
     {
       "id": "green-010",
       "category": "green",
       "difficulty": "hard",
-      "questionText": "What is the incantation for the Killing Curse, and what is the only known counter — not a spell, but a force?",
-      "answerText": "Avada Kedavra; love (sacrificial protection)",
+      "questionText": "What ancient magical force—invoked by Lily Potter's sacrifice—served as the only known counter to Voldemort's Killing Curse?",
+      "answerText": "Love (sacrificial protection)",
       "tidbits": "No spell can block Avada Kedavra directly — only the protective enchantment born of a loving sacrifice can deflect it."
     },
     {
@@ -427,9 +434,9 @@
       "id": "orange-002",
       "category": "orange",
       "difficulty": "easy",
-      "questionText": "What international tournament involving the three largest European wizarding schools does Harry compete in during his fourth year?",
-      "answerText": "The Triwizard Tournament",
-      "tidbits": "The Triwizard Tournament was discontinued after several deaths, then revived for the events of Goblet of Fire."
+      "questionText": "What wizarding board game plays just like its Muggle counterpart, except the pieces smash each other to bits?",
+      "answerText": "Wizard's Chess",
+      "tidbits": "Ron Weasley's tactical mastery of Wizard's Chess proves crucial in the first book when the trio faces Professor McGonagall's giant enchanted board."
     },
     {
       "id": "orange-003",
@@ -459,40 +466,40 @@
       "id": "orange-006",
       "category": "orange",
       "difficulty": "medium",
-      "questionText": "In which Quidditch World Cup final do Ireland beat Bulgaria, and who is Bulgaria's star Seeker?",
-      "answerText": "Bulgaria's Seeker is Viktor Krum",
+      "questionText": "Who is the star Bulgarian Seeker who catches the Golden Snitch in the 1994 Quidditch World Cup final even though Ireland wins the match?",
+      "answerText": "Viktor Krum",
       "tidbits": "Viktor Krum catches the Golden Snitch but Bulgaria still loses because Ireland led by too many points."
     },
     {
       "id": "orange-007",
       "category": "orange",
       "difficulty": "medium",
-      "questionText": "What award does Harry win in his first year after breaking school rules — flying on his broomstick without permission?",
-      "answerText": "A spot on the Gryffindor Quidditch team as Seeker",
-      "tidbits": "Professor McGonagall bends the rules forbidding first-years from having their own broomsticks to put Harry on the team."
+      "questionText": "What model of racing broomstick does Professor McGonagall secretly gift Harry in his first year?",
+      "answerText": "Nimbus 2000",
+      "tidbits": "Harry's Nimbus 2000 was the fastest broom on the market until Draco Malfoy's father bought the entire Slytherin team Nimbus 2001s the following year."
     },
     {
       "id": "orange-008",
       "category": "orange",
       "difficulty": "hard",
-      "questionText": "What are the four Hogwarts house points totals typically displayed in the hourglasses in the entrance hall, and what house wins the House Cup most often during Harry's time?",
-      "answerText": "Gryffindor wins the House Cup in Harry's first, third, and later years; Slytherin had a long winning streak before that",
-      "tidbits": "Slytherin had won the House Cup seven years in a row before Dumbledore awarded last-minute points to Gryffindor in Harry's first year."
+      "questionText": "What four types of gemstones fill the giant House Cup hourglasses in Hogwarts' Entrance Hall?",
+      "answerText": "Rubies (Gryffindor), diamonds (Hufflepuff), sapphires (Ravenclaw), and emeralds (Slytherin)",
+      "tidbits": "Every time a teacher awards or deducts house points, gemstones magically drop into or rise out of the corresponding hourglass."
     },
     {
       "id": "orange-009",
       "category": "orange",
       "difficulty": "hard",
       "questionText": "What Quidditch foul involves a player grabbing another player's broomstick tail to slow them down?",
-      "answerText": "Stooging (or Blagging)",
-      "tidbits": "There are 700 known Quidditch fouls, all of which reportedly occurred in the 1473 World Cup."
+      "answerText": "Blagging",
+      "tidbits": "According to 'Quidditch Through the Ages,' there are 700 recorded Quidditch fouls—and every single one was allegedly committed during the 1473 World Cup final."
     },
     {
       "id": "orange-010",
       "category": "orange",
       "difficulty": "hard",
-      "questionText": "In the Triwizard Tournament's second task, what do champions use to breathe underwater, and what does Harry use?",
-      "answerText": "Cedric used a bubble-head charm, Fleur used a bubble-head charm, Krum partially transfigured himself — Harry used gillyweed",
+      "questionText": "What slimy magical plant does Harry eat before the Triwizard Tournament's second task so he can grow gills and webbed hands to breathe underwater?",
+      "answerText": "Gillyweed",
       "tidbits": "Dobby steals the gillyweed from Snape's personal stores to help Harry after Neville accidentally provides the idea."
     }
   ],

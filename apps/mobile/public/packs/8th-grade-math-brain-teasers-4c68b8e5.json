@@ -2,8 +2,8 @@
   "metadata": {
     "id": "4c68b8e5-2aca-4f94-a016-e46e0fb2c8c2",
     "name": "8th Grade Math Brain Teasers",
-    "description": "60 crisp 8th-grade math puzzles and brain teasers across algebra, geometry, number theory, probability, logic word problems, and patterns \u2014 every answer explained.",
-    "version": "1.0.0",
+    "description": "60 crisp 8th-grade math puzzles and brain teasers across algebra, geometry, number theory, probability, logic word problems, and patterns — every answer explained.",
+    "version": "1.1.0",
     "author": "Trivial World Team",
     "createdAt": "2026-12-26T06:09:55.000Z",
     "updatedAt": "2026-12-26T06:09:55.000Z",
@@ -16,10 +16,10 @@
       "orange": 10
     },
     "totalQuestions": 60,
-    "checksum": "fd35e20c95c560b4cf08c61739c416e007b0275c33c06cb005578963ed341834",
+    "checksum": "c9f36352129285d77a2dd19bbfb1a64ef6be64ca42033ee1a93e3755cd9bb3e4",
     "schemaVersion": "1.0.0",
     "contentEncoding": "identity",
-    "size": 21361
+    "size": 21346
   },
   "questions": [
     {
@@ -122,9 +122,9 @@
       "id": "pink-003",
       "category": "pink",
       "difficulty": "easy",
-      "questionText": "What is the sum of the first 10 positive whole numbers (1 + 2 + 3 + ... + 10)?",
-      "answerText": "55",
-      "tidbits": "Pair them up as (1+10) + (2+9) + ... + (5+6) = 5 pairs of 11 = 55, or use n(n+1)/2."
+      "questionText": "What is the next number in the geometric sequence: 3, 6, 12, 24, 48, ___?",
+      "answerText": "96",
+      "tidbits": "Each term doubles the previous one (3 * 2^n), so 48 * 2 = 96."
     },
     {
       "id": "pink-004",
@@ -234,9 +234,9 @@
       "id": "yellow-007",
       "category": "yellow",
       "difficulty": "medium",
-      "questionText": "A shirt's price is raised by 20% and then reduced by 20%. Compared to the original price, is the final price higher, lower, or the same \u2014 and by what percent?",
-      "answerText": "4% lower",
-      "tidbits": "Starting at $100: +20% gives $120, and -20% of $120 subtracts $24, leaving $96 \u2014 4% lower than $100."
+      "questionText": "A shirt costs $100. Its price is raised by 20% and then reduced by 20%. What is the final price?",
+      "answerText": "$96",
+      "tidbits": "Raising $100 by 20% gives $120; taking 20% off $120 subtracts $24, leaving $96—4% lower than the original price."
     },
     {
       "id": "yellow-008",
@@ -250,9 +250,9 @@
       "id": "yellow-009",
       "category": "yellow",
       "difficulty": "hard",
-      "questionText": "In a drawer with 10 black socks and 10 white socks in complete darkness, what is the minimum number of socks you must pull out to guarantee a matching pair?",
-      "answerText": "3 socks",
-      "tidbits": "By the Pigeonhole Principle, with only 2 colors, pulling 3 socks guarantees at least two of the same color."
+      "questionText": "A drawer contains 10 black socks, 10 white socks, and 10 gray socks in complete darkness. What is the minimum number of socks you must pull out to guarantee a matching pair of black socks?",
+      "answerText": "22 socks",
+      "tidbits": "In the worst case, you could pull out all 10 white socks and all 10 gray socks first (20 socks); the next 2 socks are guaranteed to be black, giving 20 + 2 = 22."
     },
     {
       "id": "yellow-010",
@@ -420,7 +420,7 @@
       "difficulty": "hard",
       "questionText": "What is the remainder when 2^10 is divided by 7?",
       "answerText": "2",
-      "tidbits": "2^10 = 1,024. Since 7 * 146 = 1,022, the remainder is 2 (or use 2^3 = 8 \u2261 1 mod 7, so 2^10 = (2^3)^3 * 2 \u2261 2)."
+      "tidbits": "2^10 = 1,024. Since 7 * 146 = 1,022, the remainder is 2 (or use 2^3 = 8 ≡ 1 mod 7, so 2^10 = (2^3)^3 * 2 ≡ 2)."
     },
     {
       "id": "orange-001",
@@ -500,7 +500,7 @@
       "difficulty": "hard",
       "questionText": "In a 16-team single-elimination basketball tournament, how many total games must be played to crown a champion?",
       "answerText": "15",
-      "tidbits": "Every game eliminates exactly 1 team. To leave 1 champion out of 16 teams, 15 teams must be eliminated \u2014 so 15 games."
+      "tidbits": "Every game eliminates exactly 1 team. To leave 1 champion out of 16 teams, 15 teams must be eliminated — so 15 games."
     }
   ]
 }
