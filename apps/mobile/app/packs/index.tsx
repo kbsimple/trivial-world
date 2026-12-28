@@ -283,26 +283,9 @@ export default function PackSelectionScreen() {
   return (
     <View style={[styles.container, { backgroundColor: theme.background?.val as string }]}>
       {/* Header */}
-      <View style={styles.headerRow}>
-        <View style={styles.headerSpacer} />
-        <Text style={[styles.title, styles.headerTitle, { color: theme.color?.val as string }]}>
-          {targetPlayer ? `Select Pack for ${targetPlayer.name}` : 'Select Question Pack'}
-        </Text>
-        {/* Always-available global refresh */}
-        <Pressable
-          style={styles.headerRefresh}
-          onPress={handleReloadPacks}
-          disabled={isReloadingPacks}
-          accessibilityRole="button"
-          accessibilityLabel="Reload packs"
-        >
-          {isReloadingPacks ? (
-            <ActivityIndicator size="small" color={theme.color?.val as string} />
-          ) : (
-            <Text style={[styles.headerRefreshText, { color: theme.color?.val as string }]}>↻ Refresh</Text>
-          )}
-        </Pressable>
-      </View>
+      <Text style={[styles.title, { color: theme.color?.val as string }]}>
+        {targetPlayer ? `Select Pack for ${targetPlayer.name}` : 'Select Question Pack'}
+      </Text>
 
       {/* Global update banner */}
       {hasPackUpdates && (
@@ -515,27 +498,6 @@ export default function PackSelectionScreen() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-  },
-  headerRow: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    paddingHorizontal: 12,
-  },
-  headerSpacer: {
-    width: 84,
-  },
-  headerTitle: {
-    flex: 1,
-    paddingHorizontal: 4,
-  },
-  headerRefresh: {
-    width: 84,
-    alignItems: 'flex-end',
-    paddingVertical: 8,
-  },
-  headerRefreshText: {
-    fontSize: 13,
-    opacity: 0.7,
   },
   updateBanner: {
     flexDirection: 'row',
