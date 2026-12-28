@@ -637,6 +637,25 @@
       "downloadUrl": "https://trivial-world.netlify.app/packs/pirates-of-the-caribbean-movies-7fb7f918.json",
       "checksum": "d0c73461f13246498d85d719eceb65b3c0f9926539151357ce2fa0c6cb1b4b2d",
       "size": 23848
+    },
+    {
+      "id": "36819d1b-029a-417a-a40e-69bfba11a596",
+      "name": "Useless Social Media",
+      "description": "60 questions about 2025 and 2026 teen social media trends — covering viral memes, Gen Z & Gen Alpha slang, AI slop, creators, platform drama, Roblox hits, and absurd fads.",
+      "author": "Trivial World Team",
+      "version": "1.0.0",
+      "totalQuestions": 60,
+      "categoryCounts": {
+        "blue": 10,
+        "pink": 10,
+        "yellow": 10,
+        "purple": 10,
+        "green": 10,
+        "orange": 10
+      },
+      "downloadUrl": "https://trivial-world.netlify.app/packs/useless-social-media-36819d1b.json",
+      "checksum": "3ec8d317e172617d75b5c3c2c8f885889d7716ff3bcf78dd81ff29430945266d",
+      "size": 30300
     }
   ]
 }

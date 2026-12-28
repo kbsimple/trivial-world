@@ -1,0 +1,506 @@
+{
+  "metadata": {
+    "id": "36819d1b-029a-417a-a40e-69bfba11a596",
+    "name": "Useless Social Media",
+    "description": "60 questions about 2025 and 2026 teen social media trends — covering viral memes, Gen Z & Gen Alpha slang, AI slop, creators, platform drama, Roblox hits, and absurd fads.",
+    "version": "1.0.0",
+    "author": "Trivial World Team",
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z",
+    "categoryCounts": {
+      "blue": 10,
+      "pink": 10,
+      "yellow": 10,
+      "purple": 10,
+      "green": 10,
+      "orange": 10
+    },
+    "totalQuestions": 60,
+    "checksum": "3ec8d317e172617d75b5c3c2c8f885889d7716ff3bcf78dd81ff29430945266d",
+    "schemaVersion": "1.0.0",
+    "contentEncoding": "identity",
+    "size": 30300
+  },
+  "questions": [
+    {
+      "id": "blue-001",
+      "category": "blue",
+      "difficulty": "easy",
+      "questionText": "When TikTok briefly went dark in the United States in January 2025, self-proclaimed 'TikTok refugees' flooded which Chinese lifestyle app, whose name translates to 'Little Red Book'?",
+      "answerText": "RedNote (Xiaohongshu)",
+      "tidbits": "American teens and Chinese users spent a surreal week trading 'cat tax' photos and Mandarin slang lessons before TikTok flickered back online."
+    },
+    {
+      "id": "blue-002",
+      "category": "blue",
+      "difficulty": "easy",
+      "questionText": "In December 2025, which country became the first in the world to enforce a nationwide social media ban for anyone under age 16?",
+      "answerText": "Australia",
+      "tidbits": "More than 200,000 TikTok accounts were deactivated in the first wave, with platforms facing penalties of up to $50 million for failing to take reasonable enforcement steps."
+    },
+    {
+      "id": "blue-003",
+      "category": "blue",
+      "difficulty": "easy",
+      "questionText": "In June 2026, which global sporting tournament—co-hosted by the United States, Canada, and Mexico—caused soccer clips and player memes to flood For You pages?",
+      "answerText": "The 2026 FIFA World Cup",
+      "tidbits": "Between May and June 2026, World Cup clips jumped more than sixfold in sampled TikTok feeds, turning stadium celebrations into overnight dance trends."
+    },
+    {
+      "id": "blue-004",
+      "category": "blue",
+      "difficulty": "medium",
+      "questionText": "In April 2025, Meta launched a standalone mobile app for creators—complete with green-screen and cutout tools—to rival ByteDance's CapCut. What is this Instagram companion app called?",
+      "answerText": "Edits",
+      "tidbits": "Meta teased the app during the January 2025 TikTok blackout, when CapCut briefly vanished from U.S. app stores alongside its sister app."
+    },
+    {
+      "id": "blue-005",
+      "category": "blue",
+      "difficulty": "medium",
+      "questionText": "In July 2025, a viral Jumbotron kiss-cam moment at a Coldplay concert in Foxborough, Massachusetts sparked a week of corporate memes. At which stadium did the concert take place?",
+      "answerText": "Gillette Stadium",
+      "tidbits": "The awkward duck-and-hide reaction on the big screen turned an ordinary summer tour stop into one of 2025's fastest-spreading reaction templates."
+    },
+    {
+      "id": "blue-006",
+      "category": "blue",
+      "difficulty": "medium",
+      "questionText": "In January 2026, ByteDance finalized a U.S. joint venture deal to keep TikTok operating in America. Roughly what percentage stake did ByteDance retain? A) 5.0%, B) 19.9%, C) 35.0%, D) 49.0%",
+      "answerText": "19.9% (B)",
+      "tidbits": "Under the deal, ByteDance kept just under the 20% threshold while licensing its recommendation algorithm to the new American-led entity."
+    },
+    {
+      "id": "blue-007",
+      "category": "blue",
+      "difficulty": "medium",
+      "questionText": "On January 1, 2026, a tongue-in-cheek 'Great Meme Reset' kicked off a massive throwback wave on TikTok and Instagram Reels celebrating the music, filters, and fashion of which earlier year? A) 2012, B) 2016, C) 2019, D) 2021",
+      "answerText": "2016 (B)",
+      "tidbits": "Teens who were in elementary school in 2016 suddenly revived dog-ear filters, vintage Vine humor, and decade-old pop playlists."
+    },
+    {
+      "id": "blue-008",
+      "category": "blue",
+      "difficulty": "medium",
+      "questionText": "Roughly how many hours did TikTok's U.S. blackout last between Saturday night, January 18, and Sunday afternoon, January 19, 2025? A) 4 hours, B) 14 hours, C) 48 hours, D) 72 hours",
+      "answerText": "14 hours (B)",
+      "tidbits": "Users opened the app to a solemn farewell pop-up at 10:30 p.m. Eastern—only to be back scrolling by lunchtime the very next day."
+    },
+    {
+      "id": "blue-009",
+      "category": "blue",
+      "difficulty": "hard",
+      "questionText": "Under the January 2026 TikTok USDS joint venture deal, three major investors—Oracle, Silver Lake, and Abu Dhabi's MGX—each took what equal ownership share? A) 5% each, B) 10% each, C) 15% each, D) 25% each",
+      "answerText": "15% each (C)",
+      "tidbits": "Combined, the three anchor investors held 45% of the new U.S. venture, with Oracle tasked with auditing data security and algorithm retraining."
+    },
+    {
+      "id": "blue-010",
+      "category": "blue",
+      "difficulty": "hard",
+      "questionText": "In July 2026, which U.S. city became the unlikely backdrop for viral wildlife videos starring Jimothy, a famously short-bodied raccoon?",
+      "answerText": "Seattle",
+      "tidbits": "Jimothy's waddling backyard cameos won Know Your Meme's July 2026 poll and landed him at #2 on its overall Meme of the Year list."
+    },
+    {
+      "id": "pink-001",
+      "category": "pink",
+      "difficulty": "easy",
+      "questionText": "In September 2025, which Twitch streamer shattered the platform's all-time subscriber record—passing one million active subs—during his 30-day 'Mafiathon 3' broadcast?",
+      "answerText": "Kai Cenat",
+      "tidbits": "Guinness World Records logged his peak at 1,095,265 subscribers on September 30, 2025, turning a month-long livestream into a celebrity-packed variety show."
+    },
+    {
+      "id": "pink-002",
+      "category": "pink",
+      "difficulty": "easy",
+      "questionText": "In February 2026, an orphaned baby macaque at a zoo outside Tokyo stole hearts across TikTok by hugging a stuffed orangutan plush. What is this viral monkey's name?",
+      "answerText": "Punch",
+      "tidbits": "Fans around the world made edits, celebrated his birthday online, and bought out the matching IKEA plush orangutan so fast that resellers listed it for huge markups."
+    },
+    {
+      "id": "pink-003",
+      "category": "pink",
+      "difficulty": "easy",
+      "questionText": "In April 2025, which actor's deadpan delivery of 'Chicken Jockey!' in A Minecraft Movie sparked chaotic popcorn-tossing TikTok videos in theaters?",
+      "answerText": "Jack Black",
+      "tidbits": "Several cinemas had to post special warnings before screenings, comparing the rowdy teen sing-and-shout trend to midnight showings of The Rocky Horror Picture Show."
+    },
+    {
+      "id": "pink-004",
+      "category": "pink",
+      "difficulty": "medium",
+      "questionText": "In March 2025, fitness influencer Ashton Hall's absurd 3:52 a.m. morning-routine video became a massive parody template, thanks in part to his repeated pours of which blue-bottled spring water?",
+      "answerText": "Saratoga Water",
+      "tidbits": "Between dunking his face in ice bowls and rubbing a banana peel on his cheeks, Hall's hyper-serious vlog inspired thousands of satirical 4 a.m. parodies."
+    },
+    {
+      "id": "pink-005",
+      "category": "pink",
+      "difficulty": "medium",
+      "questionText": "Livestreamer Darren Jason Watkins Jr.—whose 2025 America Tour drew millions of live viewers and new followers across YouTube—is better known by what online handle?",
+      "answerText": "IShowSpeed",
+      "tidbits": "Known for backflips, chaotic travel streams, and endless energy, Speed's 2025 tour even beat Mafiathon 3 in total new followers gained during the same stretch."
+    },
+    {
+      "id": "pink-006",
+      "category": "pink",
+      "difficulty": "medium",
+      "questionText": "In October 2025, singer Sophia James accidentally hacked TikTok's algorithm by posting a rapid-fire series of numbered experimental clips, turning viewers of her final post into what playfully elitist internet club?",
+      "answerText": "Group 7",
+      "tidbits": "James only wanted to promote her music, but millions of strangers instantly adopted 'Group 7' as an imaginary VIP society with its own inside jokes."
+    },
+    {
+      "id": "pink-007",
+      "category": "pink",
+      "difficulty": "medium",
+      "questionText": "In 2026, French soccer superstar Kylian Mbappé helped push which quirky TikTok celebration onto stadium pitches around the world?",
+      "answerText": "The Scuba Dance",
+      "tidbits": "Premier League youngsters like Rio Ngumoha and Morgan Rogers joined in too, turning a short-form meme into a worldwide goal celebration."
+    },
+    {
+      "id": "pink-008",
+      "category": "pink",
+      "difficulty": "medium",
+      "questionText": "According to Know Your Meme, what viral nickname was given to the gender-swapped 2026 fan-art trend that reimagined Hogwarts rival Draco as a female character?",
+      "answerText": "Malfoid",
+      "tidbits": "Artists across X, TikTok, and Instagram spent months trying to outdo each other's redesigns, pushing the meme to #1 on Know Your Meme's 2026 rankings."
+    },
+    {
+      "id": "pink-009",
+      "category": "pink",
+      "difficulty": "hard",
+      "questionText": "In July 2025, which 11-year-old from Riau, Indonesia became the global face of 'aura farming' after dancing coolly at the front of a traditional Pacu Jalur racing boat?",
+      "answerText": "Rayyan Arkan Dikha",
+      "tidbits": "Perched effortlessly on the narrow bow while dozens of rowers paddled behind him, Dikha inspired pro athletes and celebrities worldwide to mimic his sunglasses-on routine."
+    },
+    {
+      "id": "pink-010",
+      "category": "pink",
+      "difficulty": "hard",
+      "questionText": "Which British actress recorded the relentlessly upbeat voiceover for the Jet2holidays commercial that exploded into a global TikTok disaster-travel sound in 2025?",
+      "answerText": "Zoë Lister",
+      "tidbits": "Best known in the UK for Hollyoaks, Lister said she was stunned when strangers worldwide started messaging her to recite 'fifty pounds per person.'"
+    },
+    {
+      "id": "yellow-001",
+      "category": "yellow",
+      "difficulty": "easy",
+      "questionText": "In April 2025, TikTok, X, and Reddit spent a solid week arguing over which absurd hypothetical animal-versus-human showdown?",
+      "answerText": "100 men vs. 1 gorilla",
+      "tidbits": "Creators ran physics simulations, polled zoologists, and drew battlefield diagrams—with most experts concluding that sheer numbers would overwhelm the poor gorilla."
+    },
+    {
+      "id": "yellow-002",
+      "category": "yellow",
+      "difficulty": "easy",
+      "questionText": "The viral 2025 'Nothing beats a Jet2 holiday' TikTok audio pairs an upbeat British travel-ad voiceover with which 2015 Jess Glynne pop song?",
+      "answerText": "\"Hold My Hand\"",
+      "tidbits": "Users loved slapping the cheerful jingle over clips of torrential rainstorms, missed flights, and runaway beach umbrellas."
+    },
+    {
+      "id": "yellow-003",
+      "category": "yellow",
+      "difficulty": "easy",
+      "questionText": "Released on November 19, 2026, which long-awaited Rockstar video game immediately flooded TikTok and Reels with in-game reaction memes like 'Jason's two apples'?",
+      "answerText": "Grand Theft Auto VI (GTA 6)",
+      "tidbits": "After more than a decade of 'we got X before GTA 6' jokes, the internet instantly pivoted to turning every tiny in-game animation into a meme."
+    },
+    {
+      "id": "yellow-004",
+      "category": "yellow",
+      "difficulty": "medium",
+      "questionText": "The ubiquitous 2025 '6-7' meme first gained traction through TikTok basketball edits centered on which Charlotte Hornets point guard—whose listed height happens to be 6 feet 7 inches?",
+      "answerText": "LaMelo Ball",
+      "tidbits": "Teens soon detached the phrase from basketball entirely, shouting it whenever any teacher, scoreboard, or receipt happened to show a six next to a seven."
+    },
+    {
+      "id": "yellow-005",
+      "category": "yellow",
+      "difficulty": "medium",
+      "questionText": "In January 2026, an old Werner Herzog documentary clip of a lone Antarctic bird marching inland away from its colony became a viral reaction format under what philosophical nickname?",
+      "answerText": "Nihilist Penguin",
+      "tidbits": "Pulled from Herzog's 2007 film Encounters at the End of the World, the determined waddle became Gen Z's favorite way to caption walking away from drama."
+    },
+    {
+      "id": "yellow-006",
+      "category": "yellow",
+      "difficulty": "medium",
+      "questionText": "In 2026, Instagram Reels commenters were baffled by a recurring fake-fact copypasta claiming which country was 'turning footsteps into electricity'?",
+      "answerText": "Japan",
+      "tidbits": "Users pasted the exact same dramatic caption onto totally unrelated videos—from skate fails to cat clips—just to confuse anyone reading the comments."
+    },
+    {
+      "id": "yellow-007",
+      "category": "yellow",
+      "difficulty": "medium",
+      "questionText": "In 2026, a fictional conspiracy meme called the 'Jupiter Incident' convinced gullible TikTok and Reels commenters that today's biggest streamers had taken a secret space trip in what year? A) 2005, B) 2011, C) 2017, D) 2022",
+      "answerText": "2011 (B)",
+      "tidbits": "Half the fun of the gag was watching confused viewers in the replies earnestly ask 'Wait, is this real?' about a completely fabricated voyage to a gas giant."
+    },
+    {
+      "id": "yellow-008",
+      "category": "yellow",
+      "difficulty": "medium",
+      "questionText": "In January 2026, a TikTok remix turned a clip of a skeleton rhythmically banging its shield—pulled from which classic 2011 Bethesda RPG—into the month's top meme?",
+      "answerText": "The Elder Scrolls V: Skyrim",
+      "tidbits": "Fifteen years after launch, Skyrim's gloriously janky NPC animations still had enough comedic energy to dominate short-form video feeds."
+    },
+    {
+      "id": "yellow-009",
+      "category": "yellow",
+      "difficulty": "hard",
+      "questionText": "Before 'Tralalero Tralala' became the anthem of 2025's Italian Brainrot shark, the nonsense phrase originally appeared in 2023 Italian parody memes starring which Hollywood actor and former wrestler?",
+      "answerText": "Dwayne \"The Rock\" Johnson",
+      "tidbits": "Those early 2023 clips dubbed absurdist Italian rhymes over Johnson's promos, laying the groundwork for a whole zoo of AI-generated creatures two years later."
+    },
+    {
+      "id": "yellow-010",
+      "category": "yellow",
+      "difficulty": "hard",
+      "questionText": "The 2025 '6-7' craze traces back to the repeating lyric of 'Doot Doot,' a track released by which Philadelphia rapper?",
+      "answerText": "Skrilla",
+      "tidbits": "Skrilla originally dropped the audio as a loose leftover from his studio sessions—never expecting it to become a nationwide middle-school hallway chant."
+    },
+    {
+      "id": "purple-001",
+      "category": "purple",
+      "difficulty": "easy",
+      "questionText": "In October 2025, Dictionary.com made headlines by naming what two-digit, largely nonsensical Gen Alpha catchphrase its Word of the Year?",
+      "answerText": "67 (Six-Seven)",
+      "tidbits": "Searches for the phrase jumped sixfold over the summer of 2025, making it the first set of numerals ever crowned Dictionary.com's Word of the Year."
+    },
+    {
+      "id": "purple-002",
+      "category": "purple",
+      "difficulty": "easy",
+      "questionText": "In 2025, Oxford University Press chose what two-word internet term—describing posts deliberately designed to make viewers angry for engagement—as its Word of the Year?",
+      "answerText": "Rage bait",
+      "tidbits": "It beat out fellow 2025 shortlist finalists 'aura farming' and 'biohack' after three days of public voting and lexicographer review."
+    },
+    {
+      "id": "purple-003",
+      "category": "purple",
+      "difficulty": "easy",
+      "questionText": "In October 2026, Dictionary.com crowned which self-optimization suffix—tacked onto words like 'looks,' 'sleep,' or 'study' across TikTok—its Word of the Year?",
+      "answerText": "Maxxing",
+      "tidbits": "Borrowed from video-game stat optimization, teens turned it into a playful catch-all for obsessively upgrading any tiny habit."
+    },
+    {
+      "id": "purple-004",
+      "category": "purple",
+      "difficulty": "medium",
+      "questionText": "Popularized on TikTok in 2025–2026 as a mocking Gen Z insult for AI chatbots and robots, the slang word 'clanker' originally came from a 2005 video game in which sci-fi franchise?",
+      "answerText": "Star Wars",
+      "tidbits": "Clone troopers first shouted 'clanker' at battle droids in Star Wars: Republic Commando before TikTok repurposed it for glitchy customer-service bots."
+    },
+    {
+      "id": "purple-005",
+      "category": "purple",
+      "difficulty": "medium",
+      "questionText": "In 2026, English-speaking TikTokers turned KITSCHKRIEG's German track 'Du Bist Gut Genug' into a viral misheard-lyrics singalong known by what silly three-word phrase?",
+      "answerText": "\"Doobie Scoot Canoe\"",
+      "tidbits": "Everyone from BTS's Jung Kook to Lizzo jumped on the trend, and grime pioneer Skepta even hopped onto a new version of the track."
+    },
+    {
+      "id": "purple-006",
+      "category": "purple",
+      "difficulty": "medium",
+      "questionText": "In November 2026, a Roblox basketball clip captioned 'In this town everybody goes out partying except me' turned what four-letter word—imitating sharp sprinting breaths—into the slang of the month?",
+      "answerText": "Huss",
+      "tidbits": "The dramatic solo-grind edit became an instant template for anyone jokingly bragging about staying home to do homework or hit the gym."
+    },
+    {
+      "id": "purple-007",
+      "category": "purple",
+      "difficulty": "medium",
+      "questionText": "In 2026, Gen Z and Gen Alpha popularized the slang verb 'mogging'—originally from niche fitness forums—to describe what social move?",
+      "answerText": "Outshining, upstaging, or looking noticeably better than someone else",
+      "tidbits": "Originally derived from the old internet acronym 'AMOG,' teens broadened it so even a photogenic golden retriever can 'mog' everyone else in a family picture."
+    },
+    {
+      "id": "purple-008",
+      "category": "purple",
+      "difficulty": "medium",
+      "questionText": "In 2025, Cambridge Dictionary named which word—describing a one-sided emotional attachment to a celebrity, streamer, or online persona—its Word of the Year?",
+      "answerText": "Parasocial",
+      "tidbits": "Sociologists coined the term in 1956 for TV viewers, nearly 70 years before 24/7 livestreams made it everyday teen vocabulary."
+    },
+    {
+      "id": "purple-009",
+      "category": "purple",
+      "difficulty": "hard",
+      "questionText": "In 2026, internet critics popularized what six-letter slang term for split-screen videos that stack two unrelated clips—like a podcast over Subway Surfers gameplay—to hold short attention spans?",
+      "answerText": "Sludge",
+      "tidbits": "Linguists note that while it overlaps with AI-generated junk, 'sludge' specifically describes sensory-overload mashups built to keep thumbs from scrolling away."
+    },
+    {
+      "id": "purple-010",
+      "category": "purple",
+      "difficulty": "hard",
+      "questionText": "In December 2026, Oxford named what portmanteau—defined as low-quality persuasive or political content mass-produced by generative AI—its Word of the Year?",
+      "answerText": "Slopaganda",
+      "tidbits": "Oxford's pick effectively served as the 2026 sequel to Merriam-Webster's 2025 Word of the Year, reflecting how fast synthetic media flooded social feeds."
+    },
+    {
+      "id": "green-001",
+      "category": "green",
+      "difficulty": "easy",
+      "questionText": "In late March 2025, a new ChatGPT image-generation update sparked a massive viral wave of users transforming selfies and classic memes into the hand-drawn style of which famed Japanese animation studio?",
+      "answerText": "Studio Ghibli",
+      "tidbits": "For a solid week, almost every profile picture on X and Instagram looked like a soft-lit still from Spirited Away or My Neighbor Totoro."
+    },
+    {
+      "id": "green-002",
+      "category": "green",
+      "difficulty": "easy",
+      "questionText": "In December 2025, Merriam-Webster crowned what four-letter word—referring to low-quality, mass-produced AI images, text, and videos flooding social feeds—its Word of the Year?",
+      "answerText": "Slop",
+      "tidbits": "Once mostly used for pig feed, the word became the internet's favorite shorthand for uncanny six-fingered thumbnails and bizarre synthetic reels."
+    },
+    {
+      "id": "green-003",
+      "category": "green",
+      "difficulty": "easy",
+      "questionText": "In 2026, an addictive interactive TikTok AR filter had millions of users furiously slapping the air on camera trying to squash what tiny digital pest?",
+      "answerText": "A mosquito",
+      "tidbits": "The simple reaction-time game turned living rooms into flailing comedy stages as friends recorded each other whiffing at thin air."
+    },
+    {
+      "id": "green-004",
+      "category": "green",
+      "difficulty": "medium",
+      "questionText": "Released by Google in May 2025, which AI video model shocked social media by generating lifelike video and synchronized audio—spawning viral fake street interviews and ASMR clips?",
+      "answerText": "Veo 3",
+      "tidbits": "Unlike earlier silent AI clip generators, Veo 3 added realistic voices and sound effects in one pass, kicking off a boom in absurd synthetic vlogs."
+    },
+    {
+      "id": "green-005",
+      "category": "green",
+      "difficulty": "medium",
+      "questionText": "Launching in March 2026, which bizarre AI-generated reality-TV parody cast animated produce as romantic contestants and racked up over 39 million views on its biggest episode?",
+      "answerText": "Fruit Love Island",
+      "tidbits": "Viewers got hilariously invested in dramatic villa betrayals between talking strawberries, peaches, and melons."
+    },
+    {
+      "id": "green-006",
+      "category": "green",
+      "difficulty": "medium",
+      "questionText": "In late 2025, OpenAI rolled out a social-feed app built around which next-generation AI video model, letting users generate and remix short clips straight into a vertical scroll?",
+      "answerText": "Sora 2",
+      "tidbits": "The vertical-feed design blurred the line between a creative tool and a TikTok-style entertainment app populated entirely by synthetic clips."
+    },
+    {
+      "id": "green-007",
+      "category": "green",
+      "difficulty": "medium",
+      "questionText": "In October 2026, what simple AI-generated animal clip became TikTok's go-to green-screen reaction for sarcastically applauding petty drama?",
+      "answerText": "A clapping black cat",
+      "tidbits": "Users dropped the unbothered, slow-clapping feline over everything from celebrity feuds to minor sibling arguments."
+    },
+    {
+      "id": "green-008",
+      "category": "green",
+      "difficulty": "medium",
+      "questionText": "In February 2026, stressed-out TikTokers began overlaying clips of minor daily inconveniences with a maxed-out gauge named after which real-world stress hormone?",
+      "answerText": "Cortisol",
+      "tidbits": "The 'cortisol meter' graphic turned relatable everyday panic—like dropping your phone or hearing 'we need to talk'—into an instant punchline."
+    },
+    {
+      "id": "green-009",
+      "category": "green",
+      "difficulty": "hard",
+      "questionText": "In December 2026, Merriam-Webster chose what six-letter word—reflecting the rise of autonomous AI assistants that can book flights or act on a user's behalf—as its Word of the Year?",
+      "answerText": "Agency",
+      "tidbits": "As chatbots evolved from simple answer boxes into tools that take real-world actions, 'agency' jumped from philosophy textbooks into everyday tech talk."
+    },
+    {
+      "id": "green-010",
+      "category": "green",
+      "difficulty": "hard",
+      "questionText": "In the summer of 2025, AI-generated ASMR videos of glowing, translucent versions of which everyday food—sliced cleanly on cutting boards with crisp crunching sounds—dominated TikTok and Reels?",
+      "answerText": "Glass fruit",
+      "tidbits": "Viewers confessed to zoning out for hours watching impossible, jewel-like strawberries and watermelons shatter cleanly under a virtual chef's knife."
+    },
+    {
+      "id": "orange-001",
+      "category": "orange",
+      "difficulty": "easy",
+      "questionText": "Sold in blind boxes by Pop Mart, which pointy-eared, toothy plush monster became 2025's must-have backpack charm across TikTok?",
+      "answerText": "Labubu",
+      "tidbits": "Lines wrapped around mall kiosks as collectors hunted for rare 'secret' editions, turning tiny fuzzy gremlins into high-status bag accessories."
+    },
+    {
+      "id": "orange-002",
+      "category": "orange",
+      "difficulty": "easy",
+      "questionText": "Stuffed with crunchy kataifi pastry and pistachio cream, which luxury confectionery trend—named after a Middle Eastern metropolis—sparked copycat bars in grocery stores worldwide in 2025?",
+      "answerText": "Dubai chocolate",
+      "tidbits": "The crisp snap-and-ooze cross-section was practically engineered for ASMR microphones, driving pistachio prices up across multiple countries."
+    },
+    {
+      "id": "orange-003",
+      "category": "orange",
+      "difficulty": "easy",
+      "questionText": "Released in March 2025, which cozy Roblox farming simulator shattered gaming records by topping 21 million concurrent players in June 2025?",
+      "answerText": "Grow a Garden",
+      "tidbits": "Originally built in just a few days by a 16-year-old developer named BMWLux, the low-stress seed-and-harvest hit racked up over 30 billion lifetime visits."
+    },
+    {
+      "id": "orange-004",
+      "category": "orange",
+      "difficulty": "medium",
+      "questionText": "In October 2025, which chaotic Roblox game—built around collecting and swiping meme characters—hit a staggering 25.4 million concurrent users?",
+      "answerText": "Steal a Brainrot",
+      "tidbits": "Its live 'admin abuse' weekend events turned Roblox servers into virtual block parties, topping even Grow a Garden's single-moment player record."
+    },
+    {
+      "id": "orange-005",
+      "category": "orange",
+      "difficulty": "medium",
+      "questionText": "According to Circana data in late 2026, U.S. sales of mystery blind-pack toys surged 70% to reach roughly what dollar total for the year? A) $1.5 billion, B) $3.5 billion, C) $7 billion, D) $15 billion",
+      "answerText": "$7 billion (C)",
+      "tidbits": "Mystery packs accounted for 28% of all U.S. toy dollars in 2026, proving that unboxing suspense is just as addictive as the toy inside."
+    },
+    {
+      "id": "orange-006",
+      "category": "orange",
+      "difficulty": "medium",
+      "questionText": "In March 2026, TikTok's viral '10 game' challenged pairs of friends to count aloud to ten while doing what twist until someone cracked?",
+      "answerText": "Replacing numbers with random words",
+      "tidbits": "Because each round swaps out another digit for a bizarre noun, most players dissolved into giggles before ever reaching a clean ten."
+    },
+    {
+      "id": "orange-007",
+      "category": "orange",
+      "difficulty": "medium",
+      "questionText": "In September 2026, TikTok's 'ancestor photo prank' had teens text a picture of whom to their parents while pretending it was a long-lost family relative?",
+      "answerText": "A celebrity",
+      "tidbits": "Old black-and-white or heavily filtered snaps of actors and pop stars tricked surprisingly many parents into asking which side of the family they came from."
+    },
+    {
+      "id": "orange-008",
+      "category": "orange",
+      "difficulty": "medium",
+      "questionText": "In May 2026, beauty creators put waterproof foundations and mascaras to the ultimate viral test by dunking their faces in water for a trend jokingly named after what dating-advice trope?",
+      "answerText": "\"Take her swimming on the first date\"",
+      "tidbits": "Creators turned the old cliché into a comedy durability challenge, emerging dripping wet from bowls and pools to inspect their eyeliner."
+    },
+    {
+      "id": "orange-009",
+      "category": "orange",
+      "difficulty": "hard",
+      "questionText": "Before Pop Mart turned his mischievous 'The Monsters' character into a global plush sensation, which Hong Kong-born illustrator originally created the series in 2015?",
+      "answerText": "Kasing Lung",
+      "tidbits": "Lung drew inspiration from Nordic fairy tales and folklore, designing mischievous forest elves long before they dangled from every teen's backpack."
+    },
+    {
+      "id": "orange-010",
+      "category": "orange",
+      "difficulty": "hard",
+      "questionText": "In 2021, entrepreneur Sarah Hamouda founded which boutique confectioner—credited with inventing the viral pistachio-and-kataifi bar that sparked a global 2025 snack frenzy?",
+      "answerText": "Fix Dessert Chocolatier",
+      "tidbits": "Hamouda started the business after pregnancy cravings left her wanting a crunchier, gooier bar than anything on supermarket shelves."
+    }
+  ]
+}
