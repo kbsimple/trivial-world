@@ -30,6 +30,7 @@ vi.mock('../services/packCache', () => ({
   setCachedPackChecksum: vi.fn(),
   setCachedPackIndex: vi.fn(),
   getOfflinePackIds: vi.fn(),
+  deleteCachedPack: vi.fn(),
   requestPersistentStorage: vi.fn(),
 }));
 
@@ -40,6 +41,7 @@ import {
   setCachedPackChecksum,
   setCachedPackIndex,
   getOfflinePackIds,
+  deleteCachedPack,
   requestPersistentStorage,
 } from '../services/packCache';
 
@@ -724,6 +726,188 @@ describe('usePackStore', () => {
       expect(parsed.state.isLoading).toBeUndefined();
       expect(parsed.state.isDownloading).toBeUndefined();
       expect(parsed.state.downloadProgress).toBeUndefined();
+    });
+  });
+});
+describe('global pack update detection and reload', () => {
+  const packA = createMockPackEntry({ id: 'pack-a', checksum: 'aaa' , downloadUrl: 'https://example.com/packs/a.json' });
+  const packB = createMockPackEntry({ id: 'pack-b', checksum: 'bbb', downloadUrl: 'https://example.com/packs/b.json' });
+
+  const validPack = {
+    metadata: {
+      id: '123e4567-e89b-12d3-a456-426614174000',
+      name: 'A',
+      description: 'A test pack',
+      version: '1.1.0',
+      author: 'Test Author',
+      createdAt: '2026-01-01T00:00:00.000Z',
+      updatedAt: '2026-01-01T00:00:00.000Z',
+      totalQuestions: 20,
+      categoryCounts: { blue: 20, pink: 0, yellow: 0, purple: 0, green: 0, orange: 0 },
+      checksum: 'a'.repeat(64),
+      schemaVersion: '1.0.0',
+      contentEncoding: 'identity',
+      size: 5000,
+    },
+    questions: Array.from({ length: 20 }, (_, i) => ({
+      id: `question-${String(i + 1).padStart(3, '0')}`,
+      questionText: `This is question number ${i + 1} — what is the correct answer?`,
+      answerText: `Answer ${i + 1}`,
+      category: 'blue',
+      difficulty: 'easy',
+    })),
+  };
+
+  beforeEach(() => {
+    vi.clearAllMocks();
+    vi.mocked(setCachedPackIndex).mockResolvedValue(undefined);
+    vi.mocked(getOfflinePackIds).mockResolvedValue([]);
+    vi.mocked(getCachedPackChecksum).mockResolvedValue(null);
+    vi.mocked(setCachedPackQuestions).mockResolvedValue(undefined);
+    vi.mocked(setCachedPackChecksum).mockResolvedValue(undefined);
+    vi.mocked(deleteCachedPack).mockResolvedValue(undefined);
+    usePackStore.setState({
+      availablePacks: [packA, packB],
+      hasPackUpdates: false,
+      packUpdateSummary: null,
+      isReloadingPacks: false,
+      offlinePackIds: [],
+    });
+  });
+
+  describe('checkForPackUpdates', () => {
+    it('fetches the remote index without persisting it', async () => {
+      vi.mocked(fetchPackIndex).mockResolvedValue([packA, packB]);
+      await usePackStore.getState().checkForPackUpdates();
+      expect(fetchPackIndex).toHaveBeenCalledWith({ forceReload: true, persist: false });
+    });
+
+    it('sets hasPackUpdates when new packs are on the server, without changing availablePacks', async () => {
+      const packC = createMockPackEntry({ id: 'pack-c', checksum: 'ccc' });
+      vi.mocked(fetchPackIndex).mockResolvedValue([packA, packB, packC]);
+      await usePackStore.getState().checkForPackUpdates();
+      const s = usePackStore.getState();
+      expect(s.hasPackUpdates).toBe(true);
+      expect(s.packUpdateSummary).toBe('1 new pack available');
+      expect(s.availablePacks).toEqual([packA, packB]);
+    });
+
+    it('sets hasPackUpdates when a checksum changed', async () => {
+      vi.mocked(fetchPackIndex).mockResolvedValue([packA, { ...packB, checksum: 'bbb2' }]);
+      await usePackStore.getState().checkForPackUpdates();
+      expect(usePackStore.getState().hasPackUpdates).toBe(true);
+    });
+
+    it('sets hasPackUpdates when a pack was removed', async () => {
+      vi.mocked(fetchPackIndex).mockResolvedValue([packA]);
+      await usePackStore.getState().checkForPackUpdates();
+      expect(usePackStore.getState().hasPackUpdates).toBe(true);
+    });
+
+    it('sets hasPackUpdates when an offline-cached pack has a stale checksum', async () => {
+      vi.mocked(fetchPackIndex).mockResolvedValue([packA, packB]);
+      vi.mocked(getOfflinePackIds).mockResolvedValue(['pack-b']);
+      vi.mocked(getCachedPackChecksum).mockResolvedValue('old-bbb');
+      await usePackStore.getState().checkForPackUpdates();
+      const s = usePackStore.getState();
+      expect(s.hasPackUpdates).toBe(true);
+      expect(s.packUpdateSummary).toBe('Updates available for downloaded packs');
+    });
+
+    it('stays false when the catalog and offline packs are identical', async () => {
+      usePackStore.setState({ hasPackUpdates: true });
+      vi.mocked(fetchPackIndex).mockResolvedValue([packB, packA]);
+      vi.mocked(getOfflinePackIds).mockResolvedValue(['pack-a']);
+      vi.mocked(getCachedPackChecksum).mockResolvedValue('aaa');
+      await usePackStore.getState().checkForPackUpdates();
+      expect(usePackStore.getState().hasPackUpdates).toBe(false);
+    });
+
+    it('silently ignores network errors (offline)', async () => {
+      usePackStore.setState({ hasPackUpdates: false });
+      vi.mocked(fetchPackIndex).mockRejectedValue(new Error('offline'));
+      await expect(usePackStore.getState().checkForPackUpdates()).resolves.toBeUndefined();
+      expect(usePackStore.getState().hasPackUpdates).toBe(false);
+    });
+  });
+
+  describe('forceReloadPacks', () => {
+    it('updates availablePacks from a forced fetch and clears hasPackUpdates', async () => {
+      const packC = createMockPackEntry({ id: 'pack-c', checksum: 'ccc' });
+      usePackStore.setState({ hasPackUpdates: true, packUpdateSummary: '1 new pack available' });
+      vi.mocked(fetchPackIndex).mockResolvedValue([packA, packB, packC]);
+
+      await usePackStore.getState().forceReloadPacks();
+
+      expect(fetchPackIndex).toHaveBeenCalledWith({ forceReload: true });
+      const s = usePackStore.getState();
+      expect(s.availablePacks).toEqual([packA, packB, packC]);
+      expect(s.hasPackUpdates).toBe(false);
+      expect(s.packUpdateSummary).toBeNull();
+      expect(s.isReloadingPacks).toBe(false);
+      expect(setCachedPackIndex).toHaveBeenCalledWith([packA, packB, packC]);
+    });
+
+    it('re-downloads stale offline packs with cache bypass and stores the new checksum', async () => {
+      const updatedA = { ...packA, checksum: 'aaa2' };
+      vi.mocked(fetchPackIndex).mockResolvedValue([updatedA, packB]);
+      vi.mocked(getOfflinePackIds).mockResolvedValue(['pack-a']);
+      vi.mocked(getCachedPackChecksum).mockResolvedValue('aaa');
+      const fetchMock = vi.fn().mockResolvedValue({ ok: true, json: async () => validPack });
+      vi.stubGlobal('fetch', fetchMock);
+
+      await usePackStore.getState().forceReloadPacks();
+
+      expect(fetchMock).toHaveBeenCalledTimes(1);
+      const [url, init] = fetchMock.mock.calls[0];
+      expect(url).toMatch(/^https:\/\/example\.com\/packs\/a\.json\?t=\d+$/);
+      expect(init).toEqual({ cache: 'no-store' });
+      expect(setCachedPackQuestions).toHaveBeenCalledWith('pack-a', validPack.questions);
+      expect(setCachedPackChecksum).toHaveBeenCalledWith('pack-a', 'aaa2');
+      expect(deleteCachedPack).not.toHaveBeenCalled();
+      expect(usePackStore.getState().offlinePackIds).toEqual(['pack-a']);
+      vi.unstubAllGlobals();
+    });
+
+    it('leaves up-to-date offline packs alone', async () => {
+      vi.mocked(fetchPackIndex).mockResolvedValue([packA, packB]);
+      vi.mocked(getOfflinePackIds).mockResolvedValue(['pack-a']);
+      vi.mocked(getCachedPackChecksum).mockResolvedValue('aaa');
+      const fetchMock = vi.fn();
+      vi.stubGlobal('fetch', fetchMock);
+
+      await usePackStore.getState().forceReloadPacks();
+
+      expect(fetchMock).not.toHaveBeenCalled();
+      expect(deleteCachedPack).not.toHaveBeenCalled();
+      vi.unstubAllGlobals();
+    });
+
+    it('keeps stale offline packs that fail to re-download (banner stays), and drops removed packs', async () => {
+      vi.mocked(fetchPackIndex).mockResolvedValue([{ ...packA, checksum: 'aaa2' }]);
+      vi.mocked(getOfflinePackIds).mockResolvedValue(['pack-a', 'pack-b']);
+      vi.mocked(getCachedPackChecksum).mockResolvedValue('aaa');
+      vi.stubGlobal('fetch', vi.fn().mockRejectedValue(new Error('offline')));
+
+      await usePackStore.getState().forceReloadPacks();
+
+      expect(deleteCachedPack).not.toHaveBeenCalledWith('pack-a');
+      expect(deleteCachedPack).toHaveBeenCalledWith('pack-b');
+      expect(usePackStore.getState().hasPackUpdates).toBe(true);
+      vi.unstubAllGlobals();
+    });
+
+    it('keeps the current list and banner when the forced index fetch fails', async () => {
+      usePackStore.setState({ hasPackUpdates: true });
+      vi.mocked(fetchPackIndex).mockRejectedValue(new Error('offline'));
+      vi.spyOn(console, 'warn').mockImplementation(() => {});
+
+      await usePackStore.getState().forceReloadPacks();
+
+      const s = usePackStore.getState();
+      expect(s.availablePacks).toEqual([packA, packB]);
+      expect(s.hasPackUpdates).toBe(true);
+      expect(s.isReloadingPacks).toBe(false);
     });
   });
 });

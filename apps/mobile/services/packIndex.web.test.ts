@@ -134,4 +134,69 @@ describe('fetchPackIndex (IDB write-through and offline fallback)', () => {
       await expect(fetchPackIndex()).rejects.toThrow('Network error');
     });
   });
+  describe('forceReload', () => {
+    it('fetches with a cache-busting query and cache: no-store', async () => {
+      const fetchMock = vi.fn().mockResolvedValue({
+        ok: true,
+        json: vi.fn().mockResolvedValue({ packs: [mockPackEntry] }),
+      });
+      vi.stubGlobal('fetch', fetchMock);
+
+      const result = await fetchPackIndex({ forceReload: true });
+
+      expect(result).toEqual([mockPackEntry]);
+      const [url, init] = fetchMock.mock.calls[0];
+      expect(url).toMatch(/^https:\/\/example\.com\/api\/v1\/packs\.json\?t=\d+$/);
+      expect(init.cache).toBe('no-store');
+      expect(mockSetCachedPackIndex).toHaveBeenCalledWith([mockPackEntry]);
+    });
+
+    it('clears the service worker pack-index cache (including Workbox prefix)', async () => {
+      const del = vi.fn().mockResolvedValue(true);
+      vi.stubGlobal('caches', {
+        keys: vi.fn().mockResolvedValue(['tw-v3-pack-index-cache', 'tw-v3-precache']),
+        delete: del,
+      });
+      vi.stubGlobal('fetch', vi.fn().mockResolvedValue({
+        ok: true,
+        json: vi.fn().mockResolvedValue({ packs: [mockPackEntry] }),
+      }));
+
+      await fetchPackIndex({ forceReload: true });
+
+      expect(del).toHaveBeenCalledWith('tw-v3-pack-index-cache');
+      expect(del).not.toHaveBeenCalledWith('tw-v3-precache');
+    });
+
+    it('throws instead of falling back to the IDB cache when a forced fetch fails', async () => {
+      vi.stubGlobal('fetch', vi.fn().mockRejectedValue(new Error('Network error')));
+      mockGetCachedPackIndex.mockResolvedValue([mockPackEntry]);
+
+      await expect(fetchPackIndex({ forceReload: true })).rejects.toThrow('Network error');
+    });
+
+    it('does not write the IDB index or fall back when persist is false', async () => {
+      vi.stubGlobal('fetch', vi.fn().mockResolvedValue({
+        ok: true,
+        json: vi.fn().mockResolvedValue({ packs: [mockPackEntry] }),
+      }));
+      await fetchPackIndex({ forceReload: true, persist: false });
+      expect(mockSetCachedPackIndex).not.toHaveBeenCalled();
+
+      vi.stubGlobal('fetch', vi.fn().mockRejectedValue(new Error('offline')));
+      mockGetCachedPackIndex.mockResolvedValue([mockPackEntry]);
+      await expect(fetchPackIndex({ forceReload: true, persist: false })).rejects.toThrow('offline');
+    });
+
+    it('uses the plain URL without no-store on a normal fetch', async () => {
+      const fetchMock = vi.fn().mockResolvedValue({
+        ok: true,
+        json: vi.fn().mockResolvedValue({ packs: [mockPackEntry] }),
+      });
+      vi.stubGlobal('fetch', fetchMock);
+      await fetchPackIndex();
+      expect(fetchMock.mock.calls[0][0]).toBe('https://example.com/api/v1/packs.json');
+      expect(fetchMock.mock.calls[0][1].cache).toBeUndefined();
+    });
+  });
 });

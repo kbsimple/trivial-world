@@ -42,9 +42,13 @@ const { count, size, warnings } = await generateSW({
   clientsClaim: true,
   runtimeCaching: [
     {
+      // Bare URL only: online users get the fresh index on first load, offline
+      // users fall back to the cached copy after 4s. Force-reload / update-check
+      // requests add "?t=<timestamp>", which does not match and goes straight
+      // to the network.
       urlPattern: /\/api\/v1\/packs\.json$/,
-      handler: 'StaleWhileRevalidate',
-      options: { cacheName: 'pack-index-cache' },
+      handler: 'NetworkFirst',
+      options: { cacheName: 'pack-index-cache', networkTimeoutSeconds: 4 },
     },
   ],
 });

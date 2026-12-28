@@ -46,6 +46,11 @@ export default function PackSelectionScreen() {
     offlinePackIds,
     downloadPackForOffline,
     refreshOfflinePackIds,
+    hasPackUpdates,
+    packUpdateSummary,
+    isReloadingPacks,
+    checkForPackUpdates,
+    forceReloadPacks,
   } = usePackStore();
 
   // Local state
@@ -74,13 +79,40 @@ export default function PackSelectionScreen() {
     setFiltersExpanded(prev => !prev);
   };
 
-  // Fetch available packs on mount
+  // Fetch available packs on mount, then check (globally) whether any
+  // offline-cached pack is stale relative to the fresh index.
   useEffect(() => {
-    fetchAvailablePacks().catch((error) => {
-      console.error('Failed to fetch pack index:', error);
-      Alert.alert('Error', 'Failed to load available packs. Please try again.');
-    });
+    fetchAvailablePacks()
+      .then(() => checkForPackUpdates())
+      .catch((error) => {
+        console.error('Failed to fetch pack index:', error);
+        Alert.alert('Error', 'Failed to load available packs. Please try again.');
+      });
   }, []);
+
+  // When the user returns to an open tab / installed PWA, check for catalog
+  // changes deployed in the meantime (30s cooldown to avoid spamming).
+  useEffect(() => {
+    if (typeof document === 'undefined' || typeof window === 'undefined') return;
+    let lastCheck = Date.now();
+    const maybeCheck = () => {
+      if (document.visibilityState && document.visibilityState !== 'visible') return;
+      const now = Date.now();
+      if (now - lastCheck < 30000) return;
+      lastCheck = now;
+      checkForPackUpdates();
+    };
+    document.addEventListener('visibilitychange', maybeCheck);
+    window.addEventListener('focus', maybeCheck);
+    return () => {
+      document.removeEventListener('visibilitychange', maybeCheck);
+      window.removeEventListener('focus', maybeCheck);
+    };
+  }, []);
+
+  const handleReloadPacks = () => {
+    forceReloadPacks();
+  };
 
   // Hydrate offlinePackIds from IndexedDB on mount (web/PWA-only after 24-02 collapse)
   useEffect(() => {
@@ -251,9 +283,47 @@ export default function PackSelectionScreen() {
   return (
     <View style={[styles.container, { backgroundColor: theme.background?.val as string }]}>
       {/* Header */}
-      <Text style={[styles.title, { color: theme.color?.val as string }]}>
-        {targetPlayer ? `Select Pack for ${targetPlayer.name}` : 'Select Question Pack'}
-      </Text>
+      <View style={styles.headerRow}>
+        <View style={styles.headerSpacer} />
+        <Text style={[styles.title, styles.headerTitle, { color: theme.color?.val as string }]}>
+          {targetPlayer ? `Select Pack for ${targetPlayer.name}` : 'Select Question Pack'}
+        </Text>
+        {/* Always-available global refresh */}
+        <Pressable
+          style={styles.headerRefresh}
+          onPress={handleReloadPacks}
+          disabled={isReloadingPacks}
+          accessibilityRole="button"
+          accessibilityLabel="Reload packs"
+        >
+          {isReloadingPacks ? (
+            <ActivityIndicator size="small" color={theme.color?.val as string} />
+          ) : (
+            <Text style={[styles.headerRefreshText, { color: theme.color?.val as string }]}>↻ Refresh</Text>
+          )}
+        </Pressable>
+      </View>
+
+      {/* Global update banner */}
+      {hasPackUpdates && (
+        <View style={styles.updateBanner} accessibilityRole="alert">
+          <Text style={[styles.updateBannerText, { color: theme.color?.val as string }]}>
+            {packUpdateSummary ?? 'New pack updates available'}
+          </Text>
+          <Pressable
+            style={styles.updateBannerButton}
+            onPress={handleReloadPacks}
+            disabled={isReloadingPacks}
+            accessibilityRole="button"
+          >
+            {isReloadingPacks ? (
+              <ActivityIndicator size="small" color="#fff" />
+            ) : (
+              <Text style={styles.updateBannerButtonText}>Reload</Text>
+            )}
+          </Pressable>
+        </View>
+      )}
 
       {/* Download progress (D-10) */}
       {isDownloading && (
@@ -445,6 +515,59 @@ export default function PackSelectionScreen() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
+  },
+  headerRow: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    paddingHorizontal: 12,
+  },
+  headerSpacer: {
+    width: 84,
+  },
+  headerTitle: {
+    flex: 1,
+    paddingHorizontal: 4,
+  },
+  headerRefresh: {
+    width: 84,
+    alignItems: 'flex-end',
+    paddingVertical: 8,
+  },
+  headerRefreshText: {
+    fontSize: 13,
+    opacity: 0.7,
+  },
+  updateBanner: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'space-between',
+    marginHorizontal: 16,
+    marginBottom: 8,
+    paddingVertical: 10,
+    paddingHorizontal: 14,
+    borderRadius: 10,
+    backgroundColor: 'rgba(255, 165, 0, 0.18)',
+    borderWidth: 1,
+    borderColor: 'rgba(255, 165, 0, 0.6)',
+    gap: 12,
+  },
+  updateBannerText: {
+    flex: 1,
+    fontSize: 14,
+    fontWeight: '600',
+  },
+  updateBannerButton: {
+    backgroundColor: '#ffa500',
+    paddingHorizontal: 14,
+    paddingVertical: 7,
+    borderRadius: 8,
+    minWidth: 72,
+    alignItems: 'center',
+  },
+  updateBannerButtonText: {
+    color: '#fff',
+    fontSize: 14,
+    fontWeight: '700',
   },
   loadingContainer: {
     flex: 1,

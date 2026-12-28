@@ -9,8 +9,10 @@ import {
   setCachedPackChecksum,
   setCachedPackIndex,
   getOfflinePackIds,
+  deleteCachedPack,
   requestPersistentStorage,
 } from '../services/packCache';
+import { detectPackUpdates } from '../services/packCatalog';
 import { usePlayerStore } from './playerStore';
 
 /**
@@ -44,8 +46,15 @@ interface PackState {
   // Web-only: IDs of packs cached in IndexedDB (separate from native downloadedPackIds)
   offlinePackIds: string[];
 
+  // Global pack-update signal (no per-pack update actions)
+  hasPackUpdates: boolean;
+  packUpdateSummary: string | null;
+  isReloadingPacks: boolean;
+
   // Actions
   fetchAvailablePacks: () => Promise<void>;
+  checkForPackUpdates: () => Promise<void>;
+  forceReloadPacks: () => Promise<void>;
   downloadPack: (entry: PackIndexEntry) => Promise<void>;
   downloadPackForOffline: (entry: PackIndexEntry) => Promise<void>;
   refreshDownloadedPacks: () => Promise<void>;
@@ -78,6 +87,9 @@ export const usePackStore = create<PackState>()(
       downloadBytesWritten: 0,
       downloadError: null,
       offlinePackIds: [],
+      hasPackUpdates: false,
+      packUpdateSummary: null,
+      isReloadingPacks: false,
 
       fetchAvailablePacks: async () => {
         set({ isLoading: true });
@@ -92,6 +104,114 @@ export const usePackStore = create<PackState>()(
           console.error('Failed to fetch pack index:', error);
           set({ isLoading: false });
           throw error;
+        }
+      },
+
+      /**
+       * Background check for a newer pack catalog or stale offline packs.
+       * Sets the single global hasPackUpdates flag; never replaces
+       * availablePacks or the cached index (that happens on Reload).
+       * Network failures (offline) are ignored silently.
+       */
+      checkForPackUpdates: async () => {
+        if (get().isReloadingPacks) return;
+        let remote: PackIndexEntry[];
+        try {
+          remote = await fetchPackIndex({ forceReload: true, persist: false });
+        } catch {
+          return; // offline or unreachable — stay quiet
+        }
+        try {
+          const offlineIds = await getOfflinePackIds();
+          const offlineChecksums: Record<string, string | null> = {};
+          for (const id of offlineIds) {
+            offlineChecksums[id] = await getCachedPackChecksum(id);
+          }
+          const status = detectPackUpdates(get().availablePacks, remote, offlineChecksums);
+          set({ hasPackUpdates: status.hasUpdates, packUpdateSummary: status.summary });
+        } catch (error) {
+          console.warn('checkForPackUpdates: could not inspect offline packs:', error);
+        }
+      },
+
+      /**
+       * Global force reload: fetch the fresh index (bypassing caches), apply it,
+       * and refresh every offline-cached pack whose stored checksum is stale.
+       * Stale packs that cannot be re-downloaded keep their cached copy (so
+       * offline play still works) and the banner stays visible for a retry;
+       * packs removed from the catalog are dropped from the cache.
+       */
+      forceReloadPacks: async () => {
+        if (get().isReloadingPacks) return;
+        set({ isReloadingPacks: true });
+        try {
+          const packs = await fetchPackIndex({ forceReload: true });
+          set({ availablePacks: packs });
+          await setCachedPackIndex(packs).catch(err =>
+            console.warn('forceReloadPacks: failed to cache pack index:', err)
+          );
+
+          const indexById = new Map(packs.map(p => [p.id, p]));
+          let offlineIds: string[] = [];
+          try {
+            offlineIds = await getOfflinePackIds();
+          } catch (error) {
+            console.warn('forceReloadPacks: could not list offline packs:', error);
+          }
+
+          let refreshFailures = 0;
+          await Promise.allSettled(offlineIds.map(async (id) => {
+            const entry = indexById.get(id);
+            if (!entry) {
+              await deleteCachedPack(id);
+              return;
+            }
+            const stored = await getCachedPackChecksum(id);
+            // Unknown checksum (implicitly cached while playing): refresh it too,
+            // since it may be stale and there is nothing to compare.
+            if (stored === entry.checksum) return;
+            try {
+              const sep = entry.downloadUrl.includes('?') ? '&' : '?';
+              const res = await fetch(`${entry.downloadUrl}${sep}t=${Date.now()}`, { cache: 'no-store' });
+              if (!res.ok) throw new Error(`HTTP ${res.status}`);
+              const result = QuestionPackSchema.safeParse(await res.json());
+              if (!result.success) throw new Error('Pack validation failed');
+              await setCachedPackQuestions(id, result.data.questions);
+              await setCachedPackChecksum(id, entry.checksum);
+            } catch (error) {
+              // Keep the existing offline copy so offline play still works;
+              // keep the banner up so the user can retry.
+              refreshFailures += 1;
+              console.warn(`forceReloadPacks: could not refresh offline pack ${id}, keeping cached copy:`, error);
+            }
+          }));
+
+          try {
+            set({ offlinePackIds: await getOfflinePackIds() });
+          } catch (error) {
+            console.warn('forceReloadPacks: could not refresh offline pack ids:', error);
+          }
+
+          if (refreshFailures > 0) {
+            set({ hasPackUpdates: true, packUpdateSummary: 'Some downloaded packs could not be updated' });
+          } else {
+            set({ hasPackUpdates: false, packUpdateSummary: null });
+          }
+        } catch (error) {
+          // Keep the current list and banner; the user can retry.
+          console.warn('forceReloadPacks: failed to fetch fresh pack index:', error);
+        } finally {
+          set({ isReloadingPacks: false });
+        }
+
+        // Also check for a pending service worker (app shell) update.
+        try {
+          if (typeof navigator !== 'undefined' && 'serviceWorker' in navigator) {
+            const registration = await navigator.serviceWorker.getRegistration();
+            registration?.update().catch(() => {});
+          }
+        } catch {
+          // ignore
         }
       },
 
