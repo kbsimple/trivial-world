@@ -112,14 +112,12 @@ The fastest way to add a pack is with the [Trivial World pack publishing skill](
 
 Ask a coding agent at the repo root to create a pack using `.agents/skills/trivial-world-pack-publishing/SKILL.md`, and include the topic. This is the canonical workflow. The agent then:
 
-1. Generates the questions (and presents them for your review if you ask)
+1. Generates the questions
 2. Builds the pack JSON with a proper UUID, checksum, and metadata
 3. Installs it to `apps/mobile/public/packs/`
 4. Updates the pack index at `apps/mobile/public/api/v1/packs.json`
 5. Builds and runs tests
 6. Commits and pushes — Netlify redeploys the game site
-
-**To install a pre-made pack JSON file:** ask the agent to use the same skill to install `path/to/mypack.json`. The skill validates the file and runs the install/deploy steps.
 
 #### Generator web app (offline/batch alternative)
 
