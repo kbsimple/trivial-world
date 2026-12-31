@@ -11,6 +11,7 @@ Mobile trivia game for in-person social play.
 | Roadmap | `.planning/ROADMAP.md` |
 | Current State | `.planning/STATE.md` |
 | Research | `.planning/research/` |
+| Question Pack Skill | `.agents/skills/trivial-world-pack-publishing/SKILL.md` |
 
 ## Current Status
 

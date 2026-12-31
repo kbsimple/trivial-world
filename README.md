@@ -16,7 +16,7 @@ Trivial World enables in-person social trivia gameplay where one person acts as 
 
 - **Game Conductor Model**: One person reads questions, everyone plays together
 - **6 Trivia Categories**: Adapted from Trivial Pursuit for modern interests
-- **Custom Question Packs**: Generate packs in Claude chat with `/tw-add-pack` — no Ollama needed
+- **Custom Question Packs**: Generate packs with a coding agent using the [pack publishing skill](.agents/skills/trivial-world-pack-publishing/SKILL.md) — no Ollama needed
 - **Per-Player Packs**: Play from a shared pack, or let each player pick their own pack or combo
 - **Offline-First PWA**: No network required for core gameplay after first load
 - **Growing Pack Library**: 20+ packs available at [trivial-world.netlify.app](https://trivial-world.netlify.app)
@@ -28,7 +28,7 @@ Trivial World enables in-person social trivia gameplay where one person acts as 
 1. **Open the app** on your mobile device
 2. **Select a question pack** from the pack selection screen
    - 20+ packs are available — the Starter Pack is included by default
-   - Add more packs at any time with `/tw-add-pack` in Claude Code
+   - Add more packs at any time with the [pack publishing skill](.agents/skills/trivial-world-pack-publishing/SKILL.md)
    - Choose **Shared** (all players use the same pack) or **Custom** (each player picks their own pack or combo)
 3. **Add participants** — Enter names for each player (1–6 players)
 4. **Tap "Start Game"** to begin
@@ -67,7 +67,7 @@ Complete all of your pack's categories to enter the Championship Round, then ans
 - **Node.js** 18+
 - **pnpm** 9.0+ (`npm install -g pnpm`)
 - **Expo CLI** (installed automatically)
-- **Claude Code** (optional, for generating question packs via `/tw-add-pack`)
+- **Coding agent** (optional, for generating question packs via the [pack publishing skill](.agents/skills/trivial-world-pack-publishing/SKILL.md))
 - **Ollama** (optional, for the standalone generator web app only)
 
 ### Installation
@@ -106,36 +106,22 @@ The mobile app is a static PWA. The included `apps/mobile/netlify.toml` configur
 
 ### Creating Custom Question Packs
 
-The fastest way to add a pack is with the `tw-add-pack` Claude skill — no external tools or Ollama required. Claude generates questions directly in chat, you review and approve them, and the skill installs and deploys the pack automatically.
+The fastest way to add a pack is with the [Trivial World pack publishing skill](.agents/skills/trivial-world-pack-publishing/SKILL.md) — no external tools or Ollama required.
 
-#### Using the `tw-add-pack` skill (recommended)
+#### Using the pack publishing skill (recommended)
 
-In a Claude Code session at the repo root:
+Ask a coding agent at the repo root to create a pack using `.agents/skills/trivial-world-pack-publishing/SKILL.md`, and include the topic. This is the canonical workflow. The agent then:
 
-```
-/tw-add-pack
-```
-
-Claude will ask for a topic, pack name, author, which categories to include, and how many questions per category. It then:
-
-1. Generates all questions in chat for your review
-2. Applies any corrections you request
-3. Builds the pack JSON with a proper UUID, checksum, and metadata
-4. Installs it to `apps/mobile/public/packs/`
-5. Updates the pack index at `apps/mobile/public/api/v1/packs.json`
-6. Commits and pushes — Netlify deploys in ~1 minute
-
-**To install a pre-made pack JSON file:**
-
-```
-/tw-add-pack path/to/mypack.json
-```
-
-The skill validates the file and runs the install/deploy steps.
+1. Generates the questions
+2. Builds the pack JSON with a proper UUID, checksum, and metadata
+3. Installs it to `apps/mobile/public/packs/`
+4. Updates the pack index at `apps/mobile/public/api/v1/packs.json`
+5. Builds and runs tests
+6. Commits and pushes — Netlify redeploys the game site
 
 #### Generator web app (offline/batch alternative)
 
-A standalone Next.js generator app lives at `apps/generator`. It uses Ollama for AI generation and is useful for batch workflows outside of Claude sessions.
+A standalone Next.js generator app lives at `apps/generator`. It uses Ollama for AI generation and is useful for batch workflows outside of agent sessions.
 
 ```bash
 # Requires Ollama running locally
